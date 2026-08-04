@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Petra's Summer School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🎓 Petra's Summer School</h1>
+    <button id="homeBtn" class="linkBtn" hidden>⟵ Switch student</button>
+  </header>
+
+  <main id="app">
+    <!-- Profile picker -->
+    <section id="view-profiles" class="view">
+      <h2>Who's playing?</h2>
+      <div id="profileList" class="profileList"></div>
+    </section>
+
+    <!-- Subject picker -->
+    <section id="view-subjects" class="view" hidden>
+      <div class="studentBanner">
+        <span id="studentGreeting"></span>
+        <span id="studentXp" class="xpPill"></span>
+      </div>
+      <h2>Pick a subject</h2>
+      <div id="subjectList" class="subjectList"></div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="view-quiz" class="view" hidden>
+      <div class="quizHeader">
+        <span id="quizSubject"></span>
+        <div class="progressTrack"><div id="progressBar" class="progressBar"></div></div>
+        <span id="quizProgress"></span>
+      </div>
+      <div id="quizCard" class="quizCard"></div>
+      <button id="nextBtn" class="primaryBtn" disabled>Next</button>
+    </section>
+
+    <!-- Results -->
+    <section id="view-results" class="view" hidden>
+      <div id="resultsSummary" class="resultsSummary"></div>
+      <div id="resultsReview" class="resultsReview"></div>
+      <div class="resultsActions">
+        <button id="retakeBtn" class="primaryBtn">Try Another Subject</button>
+        <button id="switchBtn" class="secondaryBtn">Switch Student</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
