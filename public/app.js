@@ -69,15 +69,21 @@ async function loadProfiles() {
   students.forEach((s) => {
     const card = document.createElement('div');
     card.className = 'profileCard';
+
+    const photoWrap = document.createElement('div');
+    photoWrap.className = 'photoWrap';
     if (AVATAR_IMAGES[s.id]) {
-      card.style.backgroundImage = `url("${AVATAR_IMAGES[s.id]}")`;
+      const img = document.createElement('img');
+      img.src = AVATAR_IMAGES[s.id];
+      img.alt = s.name;
+      photoWrap.appendChild(img);
     } else {
-      card.classList.add('noPhoto');
       const emoji = document.createElement('div');
       emoji.className = 'avatarEmoji';
       emoji.textContent = DEFAULT_AVATAR_EMOJI;
-      card.appendChild(emoji);
+      photoWrap.appendChild(emoji);
     }
+    card.appendChild(photoWrap);
 
     const infoPanel = document.createElement('div');
     infoPanel.className = 'infoPanel';

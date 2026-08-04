@@ -82,65 +82,71 @@ main {
   margin-bottom: 20px;
 }
 
-/* Break out of main's max-width so profile tiles can fill the viewport */
+/* Break out of main's max-width so profile tiles can be nice and big */
 .view-profiles {
   width: 100vw;
   position: relative;
   left: 50%;
   transform: translateX(-50%);
-  padding: 24px 0 0;
+  padding: 24px 20px 40px;
 }
 .view-profiles h2 { padding: 0 20px; }
 
 .profileList {
   display: flex;
-  min-height: calc(100vh - 170px);
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .profileCard {
-  flex: 1;
-  position: relative;
-  min-height: 380px;
+  flex: 1 1 380px;
+  max-width: 480px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 28px rgba(90, 60, 200, 0.12);
   cursor: pointer;
-  background-size: cover;
-  background-position: center;
   overflow: hidden;
-  transition: filter 0.15s ease;
+  border: 3px solid transparent;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+  display: flex;
+  flex-direction: column;
 }
-.profileCard:hover { filter: brightness(1.06); }
-.profileCard:active { filter: brightness(0.94); }
+.profileCard:hover { transform: translateY(-4px); border-color: var(--purple); }
+.profileCard:active { transform: translateY(-1px); }
 
-.profileCard.noPhoto {
-  background: linear-gradient(160deg, var(--purple), var(--pink));
+.profileCard .photoWrap {
+  height: 50vh;
+  max-height: 460px;
+  min-height: 260px;
   display: flex;
   align-items: center;
   justify-content: center;
+  background: linear-gradient(160deg, #f0edff, #eef7ff);
+  padding: 14px;
 }
-.profileCard .avatarEmoji { font-size: 9rem; }
+.profileCard .photoWrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.profileCard .avatarEmoji { font-size: 8rem; }
 
 .profileCard .infoPanel {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 28px 24px 36px;
-  background: linear-gradient(to top, rgba(20, 10, 50, 0.9) 0%, rgba(20, 10, 50, 0.55) 60%, rgba(20, 10, 50, 0) 100%);
-  color: white;
+  padding: 20px 24px 28px;
   text-align: center;
 }
-.profileCard h3 { margin: 0 0 4px; font-size: 2rem; }
-.profileCard .grade { color: rgba(255,255,255,0.85); font-size: 1rem; margin-bottom: 12px; }
+.profileCard h3 { margin: 0 0 4px; font-size: 1.7rem; color: var(--ink); }
+.profileCard .grade { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
 .profileCard .xpPill { display: inline-block; }
 .profileCard .levelText {
   margin-top: 8px;
   font-weight: 700;
-  color: white;
+  color: var(--purple-dark);
   font-size: 1rem;
-}
-
-@media (max-width: 700px) {
-  .profileList { flex-direction: column; min-height: auto; }
-  .profileCard { min-height: 46vh; }
 }
 
 .xpPill {
