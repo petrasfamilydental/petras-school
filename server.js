@@ -46,6 +46,9 @@ function isCorrect(question, submitted) {
     const normalized = submitted.trim().toLowerCase();
     return question.answer.some((accepted) => accepted.trim().toLowerCase() === normalized);
   }
+  if (question.type === 'spell') {
+    return typeof submitted === 'string' && submitted.trim().toLowerCase() === question.word.trim().toLowerCase();
+  }
   return false;
 }
 
@@ -70,12 +73,31 @@ app.get('/api/students/:id/history', async (req, res, next) => {
   }
 });
 
-app.get('/api/subjects', async (req, res, next) => {
+app.get('/api/leaderboard', async (req, res, next) => {
   try {
-    const student = await pool.query('SELECT grade FROM students WHERE id = $1', [req.query.studentId]);
-    if (student.rows.length === 0) return res.status(404).json({ error: 'Unknown student' });
-    const grade = student.rows[0].grade;
-    res.json(Object.keys(questionBanks[grade].subjects));
+    const { rows } = await pool.query(`
+      SELECT s.id, s.name, s.xp,
+        COUNT(t.id)::int AS tests_completed,
+        COALESCE(SUM(t.score), 0)::int AS questions_correct
+      FROM students s
+      LEFT JOIN test_attempts t ON t.student_id = s.id
+      GROUP BY s.id, s.name, s.xp
+      ORDER BY s.xp DESC
+    `);
+    const leaderboard = rows.map((r) => {
+      const questionsTotal = r.tests_completed * 10;
+      const percentCorrect = questionsTotal > 0 ? Math.round((r.questions_correct / questionsTotal) * 100) : 0;
+      return {
+        id: r.id,
+        name: r.name,
+        xp: r.xp,
+        testsCompleted: r.tests_completed,
+        questionsCorrect: r.questions_correct,
+        questionsTotal,
+        percentCorrect
+      };
+    });
+    res.json(leaderboard);
   } catch (err) {
     next(err);
   }
@@ -83,25 +105,45 @@ app.get('/api/subjects', async (req, res, next) => {
 
 app.post('/api/test/start', async (req, res, next) => {
   try {
-    const { studentId, subject } = req.body;
+    const { studentId } = req.body;
     const student = await pool.query('SELECT grade FROM students WHERE id = $1', [studentId]);
     if (student.rows.length === 0) return res.status(404).json({ error: 'Unknown student' });
     const grade = student.rows[0].grade;
-    const subjectPool = questionBanks[grade].subjects[subject];
-    if (!subjectPool) return res.status(400).json({ error: 'Unknown subject' });
 
-    const chosen = shuffle(subjectPool).slice(0, 10);
+    const seenRows = await pool.query('SELECT question_id FROM seen_questions WHERE student_id = $1', [studentId]);
+    const seenIds = new Set(seenRows.rows.map((r) => r.question_id));
+
+    // One question from every subject, so every test covers the whole curriculum.
+    // Prefer questions the student hasn't seen yet; once a subject's pool is
+    // fully exhausted, clear its seen history and start that subject's cycle over.
+    const chosen = [];
+    for (const [subject, subjectPool] of Object.entries(questionBanks[grade].subjects)) {
+      let unseen = subjectPool.filter((q) => !seenIds.has(q.id));
+      if (unseen.length === 0) {
+        await pool.query(
+          'DELETE FROM seen_questions WHERE student_id = $1 AND question_id = ANY($2::text[])',
+          [studentId, subjectPool.map((q) => q.id)]
+        );
+        unseen = subjectPool;
+      }
+      const q = shuffle(unseen)[0];
+      chosen.push({ ...q, subject });
+    }
+    const shuffledChosen = shuffle(chosen);
+
     const testId = crypto.randomUUID();
-    activeTests.set(testId, { studentId, subject, grade, questions: chosen });
+    activeTests.set(testId, { studentId, grade, questions: shuffledChosen });
 
-    const publicQuestions = chosen.map((q) => ({
+    const publicQuestions = shuffledChosen.map((q) => ({
       id: q.id,
       type: q.type,
+      subject: q.subject,
       question: q.question,
-      options: q.options
+      options: q.options,
+      word: q.type === 'spell' ? q.word : undefined
     }));
 
-    res.json({ testId, subject, questions: publicQuestions });
+    res.json({ testId, questions: publicQuestions });
   } catch (err) {
     next(err);
   }
@@ -119,12 +161,16 @@ app.post('/api/test/submit', async (req, res, next) => {
       const submitted = answers ? answers[q.id] : undefined;
       const correct = isCorrect(q, submitted);
       if (correct) score += 1;
+      let correctAnswer = q.answer;
+      if (q.type === 'fill') correctAnswer = q.answer[0];
+      if (q.type === 'spell') correctAnswer = q.word;
       return {
         id: q.id,
+        subject: q.subject,
         question: q.question,
         yourAnswer: submitted,
         correct,
-        correctAnswer: q.type === 'fill' ? q.answer[0] : q.answer
+        correctAnswer
       };
     });
 
@@ -132,7 +178,13 @@ app.post('/api/test/submit', async (req, res, next) => {
 
     await pool.query(
       'INSERT INTO test_attempts (student_id, subject, grade, score, xp_earned) VALUES ($1, $2, $3, $4, $5)',
-      [test.studentId, test.subject, test.grade, score, xpEarned]
+      [test.studentId, 'All Subjects', test.grade, score, xpEarned]
+    );
+    await pool.query(
+      `INSERT INTO seen_questions (student_id, question_id)
+       SELECT $1, unnest($2::text[])
+       ON CONFLICT DO NOTHING`,
+      [test.studentId, test.questions.map((q) => q.id)]
     );
     const updated = await pool.query(
       'UPDATE students SET xp = xp + $1 WHERE id = $2 RETURNING xp',

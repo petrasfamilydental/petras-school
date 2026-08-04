@@ -1,5 +1,5 @@
-const AVATARS = { isabel: '🦋', delila: '🌟' };
-const DEFAULT_AVATAR = '🎈';
+const AVATAR_IMAGES = { isabel: 'images/isabel.png', delila: 'images/delila.png' };
+const DEFAULT_AVATAR_EMOJI = '🎈';
 
 const SUBJECT_ICONS = {
   'Math': '🔢',
@@ -9,14 +9,21 @@ const SUBJECT_ICONS = {
   'Geography': '🌍',
   'Vocabulary': '🔤',
   'Grammar & Spelling': '✍️',
-  'Logic & Brain Teasers': '🧩'
+  'Logic & Brain Teasers': '🧩',
+  'Catholic Religion': '✝️',
+  'Spelling': '🔊'
 };
+
+function levelForXp(xp) {
+  return Math.floor(xp / 100) + 1;
+}
 
 const views = {
   profiles: document.getElementById('view-profiles'),
-  subjects: document.getElementById('view-subjects'),
+  start: document.getElementById('view-start'),
   quiz: document.getElementById('view-quiz'),
-  results: document.getElementById('view-results')
+  results: document.getElementById('view-results'),
+  leaderboard: document.getElementById('view-leaderboard')
 };
 
 const homeBtn = document.getElementById('homeBtn');
@@ -25,7 +32,6 @@ const state = {
   studentId: null,
   studentName: null,
   xp: 0,
-  subject: null,
   testId: null,
   questions: [],
   currentIndex: 0,
@@ -35,13 +41,22 @@ const state = {
 function showView(name) {
   Object.values(views).forEach((v) => (v.hidden = true));
   views[name].hidden = false;
-  homeBtn.hidden = name === 'profiles';
+  homeBtn.hidden = name === 'profiles' || name === 'leaderboard';
+  window.speechSynthesis && window.speechSynthesis.cancel();
 }
 
 async function api(path, options) {
   const res = await fetch(path, options);
   if (!res.ok) throw new Error((await res.json()).error || 'Request failed');
   return res.json();
+}
+
+function speak(text) {
+  if (!window.speechSynthesis) return;
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.rate = 0.85;
+  window.speechSynthesis.speak(utterance);
 }
 
 async function loadProfiles() {
@@ -54,7 +69,14 @@ async function loadProfiles() {
 
     const avatar = document.createElement('div');
     avatar.className = 'avatar';
-    avatar.textContent = AVATARS[s.id] || DEFAULT_AVATAR;
+    if (AVATAR_IMAGES[s.id]) {
+      const img = document.createElement('img');
+      img.src = AVATAR_IMAGES[s.id];
+      img.alt = s.name;
+      avatar.appendChild(img);
+    } else {
+      avatar.textContent = DEFAULT_AVATAR_EMOJI;
+    }
 
     const name = document.createElement('h3');
     name.textContent = s.name;
@@ -67,7 +89,11 @@ async function loadProfiles() {
     xp.className = 'xpPill';
     xp.textContent = `${s.xp} XP`;
 
-    card.append(avatar, name, grade, xp);
+    const level = document.createElement('div');
+    level.className = 'levelText';
+    level.textContent = `Level ${levelForXp(s.xp)}`;
+
+    card.append(avatar, name, grade, xp, level);
     card.addEventListener('click', () => selectStudent(s));
     list.appendChild(card);
   });
@@ -78,42 +104,24 @@ async function selectStudent(student) {
   state.studentId = student.id;
   state.studentName = student.name;
   state.xp = student.xp;
-  await loadSubjects();
-}
-
-async function loadSubjects() {
   document.getElementById('studentGreeting').textContent = `Hi, ${state.studentName}!`;
   document.getElementById('studentXp').textContent = `${state.xp} XP`;
-  const subjects = await api(`/api/subjects?studentId=${encodeURIComponent(state.studentId)}`);
-  const list = document.getElementById('subjectList');
-  list.innerHTML = '';
-  subjects.forEach((subject) => {
-    const card = document.createElement('div');
-    card.className = 'subjectCard';
-
-    const icon = document.createElement('span');
-    icon.className = 'icon';
-    icon.textContent = SUBJECT_ICONS[subject] || '📚';
-
-    card.append(icon, document.createTextNode(subject));
-    card.addEventListener('click', () => startTest(subject));
-    list.appendChild(card);
-  });
-  showView('subjects');
+  document.getElementById('studentLevel').textContent = `Level ${levelForXp(state.xp)}`;
+  showView('start');
 }
 
-async function startTest(subject) {
+document.getElementById('startTestBtn').addEventListener('click', startTest);
+
+async function startTest() {
   const data = await api('/api/test/start', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ studentId: state.studentId, subject })
+    body: JSON.stringify({ studentId: state.studentId })
   });
-  state.subject = subject;
   state.testId = data.testId;
   state.questions = data.questions;
   state.currentIndex = 0;
   state.answers = {};
-  document.getElementById('quizSubject').textContent = `${SUBJECT_ICONS[subject] || '📚'} ${subject}`;
   showView('quiz');
   renderQuestion();
 }
@@ -126,6 +134,12 @@ function renderQuestion() {
 
   const card = document.getElementById('quizCard');
   card.innerHTML = '';
+
+  const subjectTag = document.createElement('div');
+  subjectTag.className = 'subjectTag';
+  subjectTag.textContent = `${SUBJECT_ICONS[q.subject] || '📚'} ${q.subject}`;
+  card.appendChild(subjectTag);
+
   const questionText = document.createElement('div');
   questionText.className = 'questionText';
   questionText.textContent = q.question;
@@ -178,6 +192,30 @@ function renderQuestion() {
       document.getElementById('nextBtn').disabled = state.answers[q.id] === undefined;
     });
     card.appendChild(input);
+  } else if (q.type === 'spell') {
+    const speakBtn = document.createElement('button');
+    speakBtn.className = 'speakBtn';
+    speakBtn.type = 'button';
+    speakBtn.textContent = '🔊 Hear the word again';
+    speakBtn.addEventListener('click', () => speak(q.word));
+    card.appendChild(speakBtn);
+
+    const input = document.createElement('input');
+    input.className = 'fillInput';
+    input.type = 'text';
+    input.placeholder = 'Type the word you heard...';
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.value = state.answers[q.id] || '';
+    input.addEventListener('input', () => {
+      const val = input.value.trim();
+      if (val) state.answers[q.id] = input.value;
+      else delete state.answers[q.id];
+      document.getElementById('nextBtn').disabled = state.answers[q.id] === undefined;
+    });
+    card.appendChild(input);
+
+    speak(q.word);
   }
 }
 
@@ -216,7 +254,7 @@ function renderResults(data) {
     ['div', 'Score'],
     ['div bigScore', `${data.score} / 10`],
     ['div xpGain', `+${data.xpEarned} XP earned`],
-    ['div totalXp', `Total: ${data.totalXp} XP`],
+    ['div totalXp', `Total: ${data.totalXp} XP · Level ${levelForXp(data.totalXp)}`],
     ['div cheer', cheerFor(data.score)]
   ];
   rows.forEach(([tagAndClass, text]) => {
@@ -235,7 +273,7 @@ function renderResults(data) {
 
     const q = document.createElement('div');
     q.className = 'q';
-    q.textContent = `${r.correct ? '✅' : '❌'} ${r.question}`;
+    q.textContent = `${r.correct ? '✅' : '❌'} ${SUBJECT_ICONS[r.subject] || ''} ${r.question}`;
 
     const yourAnswerText = r.yourAnswer === undefined ? '(no answer)' : String(r.yourAnswer);
     const a = document.createElement('div');
@@ -251,7 +289,40 @@ function renderResults(data) {
   showView('results');
 }
 
-document.getElementById('retakeBtn').addEventListener('click', loadSubjects);
+async function loadLeaderboard() {
+  const stats = await api('/api/leaderboard');
+  const body = document.getElementById('leaderboardBody');
+  body.innerHTML = '';
+  stats.forEach((s) => {
+    const row = document.createElement('tr');
+
+    const nameCell = document.createElement('td');
+    nameCell.textContent = s.name;
+
+    const testsCell = document.createElement('td');
+    testsCell.textContent = s.testsCompleted;
+
+    const correctCell = document.createElement('td');
+    correctCell.textContent = `${s.questionsCorrect} / ${s.questionsTotal}`;
+
+    const percentCell = document.createElement('td');
+    percentCell.textContent = `${s.percentCorrect}%`;
+
+    const xpCell = document.createElement('td');
+    xpCell.textContent = `${s.xp} XP`;
+
+    row.append(nameCell, testsCell, correctCell, percentCell, xpCell);
+    body.appendChild(row);
+  });
+  showView('leaderboard');
+}
+
+document.getElementById('leaderboardLink').addEventListener('click', (e) => {
+  e.preventDefault();
+  loadLeaderboard();
+});
+document.getElementById('leaderboardBackBtn').addEventListener('click', loadProfiles);
+document.getElementById('retakeBtn').addEventListener('click', startTest);
 document.getElementById('switchBtn').addEventListener('click', loadProfiles);
 homeBtn.addEventListener('click', loadProfiles);
 

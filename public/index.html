@@ -8,8 +8,11 @@
 </head>
 <body>
   <header class="topbar">
-    <h1>🎓 Petra's Summer School</h1>
-    <button id="homeBtn" class="linkBtn" hidden>⟵ Switch student</button>
+    <h1>Petra's Summer School</h1>
+    <nav class="topbarRight">
+      <button id="homeBtn" class="linkBtn" hidden>⟵ Switch student</button>
+      <a href="#" id="leaderboardLink" class="linkBtn leaderboardLink">🏆 Leaderboard 🏆</a>
+    </nav>
   </header>
 
   <main id="app">
@@ -19,20 +22,20 @@
       <div id="profileList" class="profileList"></div>
     </section>
 
-    <!-- Subject picker -->
-    <section id="view-subjects" class="view" hidden>
+    <!-- Start test -->
+    <section id="view-start" class="view" hidden>
       <div class="studentBanner">
         <span id="studentGreeting"></span>
         <span id="studentXp" class="xpPill"></span>
       </div>
-      <h2>Pick a subject</h2>
-      <div id="subjectList" class="subjectList"></div>
+      <div id="studentLevel" class="levelTextBig"></div>
+      <p class="subtitle">Every test has 10 questions, one from each subject: Math, Reading, Science, Social Studies, Geography, Vocabulary, Grammar &amp; Spelling, Logic, Catholic Religion, and Spelling.</p>
+      <button id="startTestBtn" class="primaryBtn">Start Test</button>
     </section>
 
     <!-- Quiz -->
     <section id="view-quiz" class="view" hidden>
       <div class="quizHeader">
-        <span id="quizSubject"></span>
         <div class="progressTrack"><div id="progressBar" class="progressBar"></div></div>
         <span id="quizProgress"></span>
       </div>
@@ -45,8 +48,28 @@
       <div id="resultsSummary" class="resultsSummary"></div>
       <div id="resultsReview" class="resultsReview"></div>
       <div class="resultsActions">
-        <button id="retakeBtn" class="primaryBtn">Try Another Subject</button>
+        <button id="retakeBtn" class="primaryBtn">Take Another Test</button>
         <button id="switchBtn" class="secondaryBtn">Switch Student</button>
+      </div>
+    </section>
+
+    <!-- Leaderboard -->
+    <section id="view-leaderboard" class="view" hidden>
+      <button id="leaderboardBackBtn" class="linkBtn topLink">⟵ Back to Home</button>
+      <h2>🏆 Leaderboard 🏆</h2>
+      <div class="leaderboardTableWrap">
+        <table class="leaderboardTable">
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>Tests Completed</th>
+              <th>Questions Right</th>
+              <th>% Right</th>
+              <th>Total XP</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody"></tbody>
+        </table>
       </div>
     </section>
   </main>

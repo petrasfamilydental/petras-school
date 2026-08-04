@@ -36,6 +36,12 @@ body {
   font-size: 1.4rem;
 }
 
+.topbarRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .linkBtn {
   background: rgba(255,255,255,0.2);
   border: none;
@@ -44,8 +50,22 @@ body {
   border-radius: 999px;
   cursor: pointer;
   font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-block;
 }
 .linkBtn:hover { background: rgba(255,255,255,0.32); }
+
+.leaderboardLink {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.topLink {
+  margin-bottom: 16px;
+  background: #f0edff;
+  color: var(--purple-dark);
+}
+.topLink:hover { background: #e4ddff; }
 
 main {
   max-width: 760px;
@@ -69,7 +89,7 @@ main {
   background: var(--card);
   border-radius: var(--radius);
   padding: 28px 32px;
-  width: 220px;
+  width: 260px;
   text-align: center;
   box-shadow: 0 10px 28px rgba(90, 60, 200, 0.12);
   cursor: pointer;
@@ -77,10 +97,24 @@ main {
   transition: transform 0.15s ease, border-color 0.15s ease;
 }
 .profileCard:hover { transform: translateY(-4px); border-color: var(--purple); }
-.profileCard .avatar { font-size: 3.2rem; margin-bottom: 6px; }
+.profileCard .avatar { font-size: 3.2rem; margin-bottom: 10px; }
+.profileCard .avatar img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--purple);
+  box-shadow: 0 6px 16px rgba(90, 60, 200, 0.25);
+}
 .profileCard h3 { margin: 6px 0 2px; }
 .profileCard .grade { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
 .profileCard .xpPill { display: inline-block; }
+.profileCard .levelText {
+  margin-top: 6px;
+  font-weight: 700;
+  color: var(--purple-dark);
+  font-size: 0.9rem;
+}
 
 .xpPill {
   background: var(--yellow);
@@ -101,25 +135,20 @@ main {
   font-weight: 600;
 }
 
-.subjectList {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 16px;
+.levelTextBig {
+  text-align: center;
+  font-weight: 700;
+  color: var(--purple-dark);
+  margin-bottom: 18px;
 }
 
-.subjectCard {
-  background: var(--card);
-  border-radius: var(--radius);
-  padding: 22px 14px;
+.subtitle {
   text-align: center;
-  cursor: pointer;
-  box-shadow: 0 8px 20px rgba(90, 60, 200, 0.10);
-  border: 3px solid transparent;
-  transition: transform 0.15s ease, border-color 0.15s ease;
-  font-weight: 600;
+  color: var(--muted);
+  max-width: 520px;
+  margin: 0 auto 28px;
+  line-height: 1.5;
 }
-.subjectCard:hover { transform: translateY(-3px); border-color: var(--blue); }
-.subjectCard .icon { font-size: 2.2rem; display: block; margin-bottom: 8px; }
 
 .quizHeader {
   display: flex;
@@ -128,8 +157,32 @@ main {
   margin-bottom: 20px;
   font-weight: 600;
 }
-.quizHeader #quizSubject { white-space: nowrap; color: var(--purple-dark); }
 .quizHeader #quizProgress { white-space: nowrap; color: var(--muted); font-weight: 500; }
+
+.subjectTag {
+  display: inline-block;
+  background: #f0edff;
+  color: var(--purple-dark);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.speakBtn {
+  display: block;
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+.speakBtn:hover { filter: brightness(1.05); }
 
 .progressTrack {
   flex: 1;
@@ -247,6 +300,48 @@ main {
   gap: 14px;
   justify-content: center;
   flex-wrap: wrap;
+}
+
+.leaderboardTableWrap {
+  overflow-x: auto;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 28px rgba(90, 60, 200, 0.12);
+  padding: 8px;
+}
+
+.leaderboardTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 480px;
+}
+
+.leaderboardTable th,
+.leaderboardTable td {
+  padding: 14px 16px;
+  text-align: center;
+}
+
+.leaderboardTable th:first-child,
+.leaderboardTable td:first-child {
+  text-align: left;
+}
+
+.leaderboardTable thead th {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 2px solid #e4e0ff;
+}
+
+.leaderboardTable tbody tr:nth-child(odd) {
+  background: #f9f8ff;
+}
+
+.leaderboardTable tbody td:first-child {
+  font-weight: 700;
+  color: var(--purple-dark);
 }
 
 @media (max-width: 480px) {
