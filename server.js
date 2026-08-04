@@ -132,7 +132,7 @@ app.post('/api/test/start', async (req, res, next) => {
     const shuffledChosen = shuffle(chosen);
 
     const testId = crypto.randomUUID();
-    activeTests.set(testId, { studentId, grade, questions: shuffledChosen });
+    activeTests.set(testId, { studentId, grade, questions: shuffledChosen, answers: {} });
 
     const publicQuestions = shuffledChosen.map((q) => ({
       id: q.id,
@@ -149,29 +149,40 @@ app.post('/api/test/start', async (req, res, next) => {
   }
 });
 
+app.post('/api/test/answer', (req, res, next) => {
+  try {
+    const { testId, questionId, answer } = req.body;
+    const test = activeTests.get(testId);
+    if (!test) return res.status(404).json({ error: 'Test not found or already submitted' });
+    const question = test.questions.find((q) => q.id === questionId);
+    if (!question) return res.status(400).json({ error: 'Unknown question for this test' });
+
+    const correct = isCorrect(question, answer);
+    test.answers[questionId] = { answer, correct };
+
+    let correctAnswer = question.answer;
+    if (question.type === 'fill') correctAnswer = question.answer[0];
+    if (question.type === 'spell') correctAnswer = question.word;
+
+    res.json({ correct, correctAnswer, explanation: question.explanation || '' });
+  } catch (err) {
+    next(err);
+  }
+});
+
 app.post('/api/test/submit', async (req, res, next) => {
   try {
-    const { testId, answers } = req.body;
+    const { testId } = req.body;
     const test = activeTests.get(testId);
     if (!test) return res.status(404).json({ error: 'Test not found or already submitted' });
     activeTests.delete(testId);
 
     let score = 0;
-    const review = test.questions.map((q) => {
-      const submitted = answers ? answers[q.id] : undefined;
-      const correct = isCorrect(q, submitted);
+    const log = test.questions.map((q, idx) => {
+      const recorded = test.answers[q.id];
+      const correct = !!(recorded && recorded.correct);
       if (correct) score += 1;
-      let correctAnswer = q.answer;
-      if (q.type === 'fill') correctAnswer = q.answer[0];
-      if (q.type === 'spell') correctAnswer = q.word;
-      return {
-        id: q.id,
-        subject: q.subject,
-        question: q.question,
-        yourAnswer: submitted,
-        correct,
-        correctAnswer
-      };
+      return { index: idx + 1, subject: q.subject, correct };
     });
 
     const xpEarned = XP_BY_SCORE(score);
@@ -191,7 +202,7 @@ app.post('/api/test/submit', async (req, res, next) => {
       [xpEarned, test.studentId]
     );
 
-    res.json({ score, xpEarned, totalXp: updated.rows[0].xp, review });
+    res.json({ score, xpEarned, totalXp: updated.rows[0].xp, log });
   } catch (err) {
     next(err);
   }

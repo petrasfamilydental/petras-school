@@ -17,7 +17,7 @@
 
   <main id="app">
     <!-- Profile picker -->
-    <section id="view-profiles" class="view">
+    <section id="view-profiles" class="view view-profiles">
       <h2>Who's playing?</h2>
       <div id="profileList" class="profileList"></div>
     </section>
@@ -57,20 +57,7 @@
     <section id="view-leaderboard" class="view" hidden>
       <button id="leaderboardBackBtn" class="linkBtn topLink">⟵ Back to Home</button>
       <h2>🏆 Leaderboard 🏆</h2>
-      <div class="leaderboardTableWrap">
-        <table class="leaderboardTable">
-          <thead>
-            <tr>
-              <th>Student</th>
-              <th>Tests Completed</th>
-              <th>Questions Right</th>
-              <th>% Right</th>
-              <th>Total XP</th>
-            </tr>
-          </thead>
-          <tbody id="leaderboardBody"></tbody>
-        </table>
-      </div>
+      <div id="leaderboardGrid" class="leaderboardGrid"></div>
     </section>
   </main>
 

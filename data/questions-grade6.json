@@ -12,7 +12,8 @@
           "15",
           "25"
         ],
-        "answer": "5"
+        "answer": "5",
+        "explanation": "Subtract 5 from both sides to get 3x = 15, then divide both sides by 3 to find x = 5."
       },
       {
         "id": "g6-math-02",
@@ -24,7 +25,8 @@
           "43%",
           "57%"
         ],
-        "answer": "75%"
+        "answer": "75%",
+        "explanation": "To convert a fraction to a percent, divide the numerator by the denominator (3 ÷ 4 = 0.75) and multiply by 100: 75%."
       },
       {
         "id": "g6-math-03",
@@ -36,7 +38,8 @@
           "14",
           "24"
         ],
-        "answer": "12"
+        "answer": "12",
+        "explanation": "2³ means 2×2×2 = 8, and following order of operations, exponents come before addition, so 8 + 4 = 12."
       },
       {
         "id": "g6-math-04",
@@ -48,7 +51,8 @@
           "5",
           "6"
         ],
-        "answer": "4"
+        "answer": "4",
+        "explanation": "The ratio 2:3 means for every 3 cups of sugar you need 2 cups of flour. Since 6 is double 3, you need double 2, which is 4 cups of flour."
       },
       {
         "id": "g6-math-05",
@@ -60,7 +64,8 @@
           "Only left to right, ignoring parentheses",
           "Exponents always last"
         ],
-        "answer": "Parentheses, Exponents, Multiplication/Division, Addition/Subtraction"
+        "answer": "Parentheses, Exponents, Multiplication/Division, Addition/Subtraction",
+        "explanation": "PEMDAS reminds you to solve in this order: Parentheses, Exponents, Multiplication/Division (left to right), then Addition/Subtraction (left to right)."
       },
       {
         "id": "g6-math-06",
@@ -72,7 +77,8 @@
           "26 cm²",
           "45 cm²"
         ],
-        "answer": "40 cm²"
+        "answer": "40 cm²",
+        "explanation": "The area of a rectangle equals length times width: 8 cm × 5 cm = 40 cm²."
       },
       {
         "id": "g6-math-07",
@@ -84,7 +90,8 @@
           "5",
           "11"
         ],
-        "answer": "-5"
+        "answer": "-5",
+        "explanation": "Think of it as starting at -8 on a number line and moving 3 steps to the right (toward positive), landing on -5."
       },
       {
         "id": "g6-math-08",
@@ -96,31 +103,36 @@
           "16",
           "13.2"
         ],
-        "answer": "15"
+        "answer": "15",
+        "explanation": "Since the data set is already in order with 5 numbers, the median is the middle value, which is the 3rd number: 15."
       },
       {
         "id": "g6-math-09",
         "type": "tf",
         "question": "The mean of a data set is always one of the values in the data set.",
-        "answer": false
+        "answer": false,
+        "explanation": "The mean is calculated by adding all values and dividing by how many there are, so it often lands on a number that isn't in the original set at all, like an average of 13.2."
       },
       {
         "id": "g6-math-10",
         "type": "tf",
         "question": "A negative number multiplied by a negative number results in a positive number.",
-        "answer": true
+        "answer": true,
+        "explanation": "When multiplying two negative numbers, the negative signs cancel out, so the result is always positive."
       },
       {
         "id": "g6-math-11",
         "type": "tf",
         "question": "The volume of a cube with side length 3 is 27.",
-        "answer": true
+        "answer": true,
+        "explanation": "Volume of a cube is side × side × side, so 3 × 3 × 3 = 27."
       },
       {
         "id": "g6-math-12",
         "type": "tf",
         "question": "0.5 is greater than 1/3.",
-        "answer": true
+        "answer": true,
+        "explanation": "1/3 as a decimal is about 0.33, and 0.5 is larger than 0.33."
       },
       {
         "id": "g6-math-13",
@@ -128,7 +140,8 @@
         "question": "What is 15% of 200?",
         "answer": [
           "30"
-        ]
+        ],
+        "explanation": "To find a percent of a number, convert the percent to a decimal (15% = 0.15) and multiply: 0.15 × 200 = 30."
       },
       {
         "id": "g6-math-14",
@@ -136,7 +149,8 @@
         "question": "Simplify the fraction 8/12 to lowest terms (write it as a fraction, like 2/3).",
         "answer": [
           "2/3"
-        ]
+        ],
+        "explanation": "Divide both the numerator and denominator by their greatest common factor, 4: 8 ÷ 4 = 2 and 12 ÷ 4 = 3, giving 2/3."
       },
       {
         "id": "g6-math-15",
@@ -144,7 +158,8 @@
         "question": "What is the perimeter of a square with side length 9?",
         "answer": [
           "36"
-        ]
+        ],
+        "explanation": "A square's perimeter is 4 times the side length: 4 × 9 = 36."
       },
       {
         "id": "g6-math-16",
@@ -156,7 +171,8 @@
           "18",
           "2"
         ],
-        "answer": "9"
+        "answer": "9",
+        "explanation": "Add 7 to both sides to get 2x = 18, then divide both sides by 2 to find x = 9."
       },
       {
         "id": "g6-math-17",
@@ -168,7 +184,8 @@
           "0.685",
           "0.855"
         ],
-        "answer": "0.625"
+        "answer": "0.625",
+        "explanation": "Divide the numerator by the denominator: 5 ÷ 8 = 0.625."
       },
       {
         "id": "g6-math-18",
@@ -180,7 +197,8 @@
           "45",
           "54"
         ],
-        "answer": "36"
+        "answer": "36",
+        "explanation": "Change 40% to the decimal 0.4 and multiply by 90: 0.4 × 90 = 36."
       },
       {
         "id": "g6-math-19",
@@ -192,7 +210,8 @@
           "60 mph",
           "70 mph"
         ],
-        "answer": "60 mph"
+        "answer": "60 mph",
+        "explanation": "Average speed equals distance divided by time: 240 miles ÷ 4 hours = 60 mph."
       },
       {
         "id": "g6-math-20",
@@ -204,7 +223,8 @@
           "35",
           "60"
         ],
-        "answer": "60"
+        "answer": "60",
+        "explanation": "Volume of a rectangular prism is length × width × height: 4 × 3 × 5 = 60."
       },
       {
         "id": "g6-math-21",
@@ -216,7 +236,8 @@
           "7",
           "17"
         ],
-        "answer": "-17"
+        "answer": "-17",
+        "explanation": "Subtracting 5 from -12 moves further into negative numbers: -12 - 5 = -17."
       },
       {
         "id": "g6-math-22",
@@ -228,7 +249,8 @@
           "7",
           "9"
         ],
-        "answer": "7"
+        "answer": "7",
+        "explanation": "The mode is the number that appears most often in the data set — 7 appears three times, more than any other value."
       },
       {
         "id": "g6-math-23",
@@ -240,31 +262,36 @@
           "3/4",
           "4/5"
         ],
-        "answer": "3/4"
+        "answer": "3/4",
+        "explanation": "0.75 means 75 hundredths, which simplifies to 3/4 (75/100 reduced by dividing by 25)."
       },
       {
         "id": "g6-math-24",
         "type": "tf",
         "question": "Every whole number is also an integer.",
-        "answer": true
+        "answer": true,
+        "explanation": "Integers include all whole numbers along with their negatives, so every whole number (0, 1, 2, 3...) is automatically an integer."
       },
       {
         "id": "g6-math-25",
         "type": "tf",
         "question": "If two fractions have the same numerator, the fraction with the larger denominator is greater than the other.",
-        "answer": false
+        "answer": false,
+        "explanation": "When the numerator is the same, a larger denominator splits the whole into more, smaller pieces, so that fraction is actually smaller, not greater."
       },
       {
         "id": "g6-math-26",
         "type": "tf",
         "question": "-15 is greater than -10.",
-        "answer": false
+        "answer": false,
+        "explanation": "On a number line, -15 is farther to the left than -10, so -15 is actually less than -10, not greater."
       },
       {
         "id": "g6-math-27",
         "type": "tf",
         "question": "A right angle measures 90 degrees.",
-        "answer": true
+        "answer": true,
+        "explanation": "By definition, a right angle measures exactly 90 degrees, like the corner of a square."
       },
       {
         "id": "g6-math-28",
@@ -272,7 +299,8 @@
         "question": "What is 9 x 7?",
         "answer": [
           "63"
-        ]
+        ],
+        "explanation": "Recall the multiplication fact: 9 × 7 = 63."
       },
       {
         "id": "g6-math-29",
@@ -280,7 +308,8 @@
         "question": "What is 144 divided by 12?",
         "answer": [
           "12"
-        ]
+        ],
+        "explanation": "Think of what number times 12 equals 144 — since 12 × 12 = 144, the answer is 12."
       },
       {
         "id": "g6-math-30",
@@ -288,7 +317,8 @@
         "question": "Write 3/10 as a decimal.",
         "answer": [
           "0.3"
-        ]
+        ],
+        "explanation": "The denominator 10 means tenths, so 3/10 is written as 0.3 in decimal form."
       }
     ],
     "Reading & Language Arts": [
@@ -302,7 +332,8 @@
           "Metaphor",
           "Hyperbole"
         ],
-        "answer": "Personification"
+        "answer": "Personification",
+        "explanation": "Giving human actions like 'howling' and 'bowing' to non-human things like wind and trees is personification."
       },
       {
         "id": "g6-read-02",
@@ -314,7 +345,8 @@
           "Betrayal",
           "Jealousy"
         ],
-        "answer": "Courage"
+        "answer": "Courage",
+        "explanation": "Since the girl overcomes her fears, the central message, or theme, the story teaches is about courage."
       },
       {
         "id": "g6-read-03",
@@ -326,7 +358,8 @@
           "Symbolism",
           "Irony"
         ],
-        "answer": "Foreshadowing"
+        "answer": "Foreshadowing",
+        "explanation": "Foreshadowing is when an author drops hints or clues early in a story about events that will happen later."
       },
       {
         "id": "g6-read-04",
@@ -338,7 +371,8 @@
           "Personification",
           "Alliteration"
         ],
-        "answer": "Hyperbole"
+        "answer": "Hyperbole",
+        "explanation": "Saying she could 'eat a horse' is an extreme exaggeration used for effect, which is the definition of hyperbole."
       },
       {
         "id": "g6-read-05",
@@ -350,7 +384,8 @@
           "To give step-by-step instructions",
           "To entertain with a poem"
         ],
-        "answer": "To convince the reader of an opinion"
+        "answer": "To convince the reader of an opinion",
+        "explanation": "A persuasive essay is written specifically to convince readers to agree with the author's opinion or take an action."
       },
       {
         "id": "g6-read-06",
@@ -362,7 +397,8 @@
           "Onomatopoeia",
           "Alliteration"
         ],
-        "answer": "Metaphor"
+        "answer": "Metaphor",
+        "explanation": "This sentence directly states one thing IS another (time IS a thief) without using 'like' or 'as,' which makes it a metaphor rather than a simile."
       },
       {
         "id": "g6-read-07",
@@ -374,7 +410,8 @@
           "Plot",
           "Theme"
         ],
-        "answer": "Point of view"
+        "answer": "Point of view",
+        "explanation": "Point of view describes who is telling the story — first person ('I') or third person ('he/she')."
       },
       {
         "id": "g6-read-08",
@@ -386,31 +423,36 @@
           "She was very tall",
           "He ate his lunch"
         ],
-        "answer": "Peter Picked a Peck of Pickled Peppers"
+        "answer": "Peter Picked a Peck of Pickled Peppers",
+        "explanation": "Alliteration is the repetition of the same beginning sound in nearby words, like the repeated 'p' sound in this tongue twister."
       },
       {
         "id": "g6-read-09",
         "type": "tf",
         "question": "A simile always uses the word \"like\" or \"as\" to compare two things.",
-        "answer": true
+        "answer": true,
+        "explanation": "By definition, a simile is a comparison that uses the connecting words 'like' or 'as' — without one of those words, it isn't technically a simile."
       },
       {
         "id": "g6-read-10",
         "type": "tf",
         "question": "The climax of a story is always at the very beginning.",
-        "answer": false
+        "answer": false,
+        "explanation": "The climax is the most intense turning point of a story, which typically happens near the end of the rising action, not at the very beginning."
       },
       {
         "id": "g6-read-11",
         "type": "tf",
         "question": "An author's tone is the same thing as the setting of a story.",
-        "answer": false
+        "answer": false,
+        "explanation": "Tone is the author's attitude toward the subject, shown through word choice, while setting is simply the time and place of the story — they are different elements."
       },
       {
         "id": "g6-read-12",
         "type": "tf",
         "question": "Nonfiction texts are based on facts and real events.",
-        "answer": true
+        "answer": true,
+        "explanation": "Nonfiction is writing about real people, places, and events, based on facts rather than imagination."
       },
       {
         "id": "g6-read-13",
@@ -418,7 +460,8 @@
         "question": "The struggle between two opposing forces in a story is called ______.",
         "answer": [
           "conflict"
-        ]
+        ],
+        "explanation": "The struggle or problem that drives the story forward, whether between characters or within a character, is called the conflict."
       },
       {
         "id": "g6-read-14",
@@ -426,7 +469,8 @@
         "question": "A word that sounds like the noise it describes (like \"buzz\" or \"boom\") demonstrates ______.",
         "answer": [
           "onomatopoeia"
-        ]
+        ],
+        "explanation": "Words that imitate the sound they describe, like 'buzz' or 'boom,' are examples of onomatopoeia."
       },
       {
         "id": "g6-read-15",
@@ -434,7 +478,8 @@
         "question": "The lesson or message an author wants readers to take away from a story is called the ______.",
         "answer": [
           "theme"
-        ]
+        ],
+        "explanation": "The underlying message or lesson an author wants readers to understand is called the theme."
       },
       {
         "id": "g6-read-16",
@@ -446,7 +491,8 @@
           "Personification",
           "Onomatopoeia"
         ],
-        "answer": "Metaphor"
+        "answer": "Metaphor",
+        "explanation": "Saying the classroom 'was a zoo' directly compares it to a zoo without using 'like' or 'as,' making it a metaphor."
       },
       {
         "id": "g6-read-17",
@@ -458,7 +504,8 @@
           "Prediction",
           "Citation"
         ],
-        "answer": "Inference"
+        "answer": "Inference",
+        "explanation": "An inference is a conclusion you reach by combining clues in the text with what you already know, since it isn't stated outright."
       },
       {
         "id": "g6-read-18",
@@ -470,7 +517,8 @@
           "To inform",
           "To describe feelings"
         ],
-        "answer": "To inform"
+        "answer": "To inform",
+        "explanation": "Explaining how something works, like how volcanoes form, is meant to inform or teach the reader facts."
       },
       {
         "id": "g6-read-19",
@@ -482,7 +530,8 @@
           "Hyperbole",
           "Onomatopoeia"
         ],
-        "answer": "Personification"
+        "answer": "Personification",
+        "explanation": "Stars can't actually dance — giving them this human action is personification."
       },
       {
         "id": "g6-read-20",
@@ -494,7 +543,8 @@
           "Third person",
           "Objective person"
         ],
-        "answer": "Third person"
+        "answer": "Third person",
+        "explanation": "Using 'he' and 'she' instead of 'I' means the narrator is outside the story, describing characters from the third-person point of view."
       },
       {
         "id": "g6-read-21",
@@ -506,7 +556,8 @@
           "Theme",
           "Mood"
         ],
-        "answer": "Setting"
+        "answer": "Setting",
+        "explanation": "The setting is the specific time and place where the events of a story happen."
       },
       {
         "id": "g6-read-22",
@@ -518,7 +569,8 @@
           "The lake sparkled brightly",
           "The lake was very calm"
         ],
-        "answer": "The lake was a mirror"
+        "answer": "The lake was a mirror",
+        "explanation": "This sentence states the lake IS a mirror directly, with no 'like' or 'as,' which is the mark of a metaphor rather than a simile."
       },
       {
         "id": "g6-read-23",
@@ -530,31 +582,36 @@
           "Autobiography",
           "Essay"
         ],
-        "answer": "Fable"
+        "answer": "Fable",
+        "explanation": "A fable is a short story, often with talking animals, written specifically to teach a moral lesson."
       },
       {
         "id": "g6-read-24",
         "type": "tf",
         "question": "An inference is something that is directly stated in the text.",
-        "answer": false
+        "answer": false,
+        "explanation": "An inference is the opposite of something directly stated — it's a conclusion you draw using clues plus your own reasoning."
       },
       {
         "id": "g6-read-25",
         "type": "tf",
         "question": "First-person point of view uses pronouns like \"I\" and \"we.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "First-person narration uses pronouns like 'I' and 'we' because the narrator is a character inside the story."
       },
       {
         "id": "g6-read-26",
         "type": "tf",
         "question": "The setting of a story can influence its mood.",
-        "answer": true
+        "answer": true,
+        "explanation": "Details of the setting, like a dark stormy night versus a sunny beach, help create the story's overall mood or feeling."
       },
       {
         "id": "g6-read-27",
         "type": "tf",
         "question": "A protagonist and an antagonist are always the same character.",
-        "answer": false
+        "answer": false,
+        "explanation": "The protagonist is the main character the story follows, while the antagonist opposes them — they are different roles, not the same character."
       },
       {
         "id": "g6-read-28",
@@ -562,7 +619,8 @@
         "question": "A comparison between two unlike things using \"like\" or \"as\" is called a ______.",
         "answer": [
           "simile"
-        ]
+        ],
+        "explanation": "A comparison using the words 'like' or 'as' to connect two unlike things is called a simile."
       },
       {
         "id": "g6-read-29",
@@ -570,7 +628,8 @@
         "question": "The point in a story where the conflict is resolved is called the ______.",
         "answer": [
           "resolution"
-        ]
+        ],
+        "explanation": "The resolution is the part of the story where the main conflict is finally settled or solved."
       },
       {
         "id": "g6-read-30",
@@ -578,7 +637,8 @@
         "question": "Giving human qualities to non-human things or objects is called ______.",
         "answer": [
           "personification"
-        ]
+        ],
+        "explanation": "Personification is giving human traits or actions, like feeling or speaking, to things that aren't human."
       }
     ],
     "Science": [
@@ -592,7 +652,8 @@
           "Ribosome",
           "Cell wall"
         ],
-        "answer": "Mitochondria"
+        "answer": "Mitochondria",
+        "explanation": "Mitochondria are called the 'powerhouse of the cell' because they convert nutrients into usable energy (ATP) for the cell."
       },
       {
         "id": "g6-sci-02",
@@ -604,7 +665,8 @@
           "Digestion",
           "Evaporation"
         ],
-        "answer": "Photosynthesis"
+        "answer": "Photosynthesis",
+        "explanation": "Photosynthesis is the process plants use to turn sunlight, water, and carbon dioxide into food (glucose) and oxygen."
       },
       {
         "id": "g6-sci-03",
@@ -616,7 +678,8 @@
           "Gas",
           "Plasma"
         ],
-        "answer": "Liquid"
+        "answer": "Liquid",
+        "explanation": "A liquid keeps the same amount of volume but takes the shape of whatever container holds it, unlike a solid, which keeps its own shape."
       },
       {
         "id": "g6-sci-04",
@@ -628,7 +691,8 @@
           "Mixture",
           "Molecule"
         ],
-        "answer": "Mixture"
+        "answer": "Mixture",
+        "explanation": "A mixture combines substances physically, not chemically, so each part keeps its own properties and can usually be separated again."
       },
       {
         "id": "g6-sci-05",
@@ -640,7 +704,8 @@
           "Gravity",
           "Tension"
         ],
-        "answer": "Gravity"
+        "answer": "Gravity",
+        "explanation": "Gravity is the force of attraction that pulls objects toward the center of a mass, like Earth, giving things weight and keeping us on the ground."
       },
       {
         "id": "g6-sci-06",
@@ -652,7 +717,8 @@
           "Transform boundary",
           "Subduction zone"
         ],
-        "answer": "Transform boundary"
+        "answer": "Transform boundary",
+        "explanation": "At a transform boundary, tectonic plates slide horizontally past one another, rather than colliding (convergent) or pulling apart (divergent)."
       },
       {
         "id": "g6-sci-07",
@@ -664,7 +730,8 @@
           "Jupiter",
           "Mercury"
         ],
-        "answer": "Mars"
+        "answer": "Mars",
+        "explanation": "Mars appears red because its surface is covered in iron oxide, or rust, giving it the nickname the Red Planet."
       },
       {
         "id": "g6-sci-08",
@@ -676,31 +743,36 @@
           "Producers",
           "Predators"
         ],
-        "answer": "Producers"
+        "answer": "Producers",
+        "explanation": "Producers, like plants, make their own food through photosynthesis instead of eating other organisms."
       },
       {
         "id": "g6-sci-09",
         "type": "tf",
         "question": "Energy can be created and destroyed.",
-        "answer": false
+        "answer": false,
+        "explanation": "This breaks the Law of Conservation of Energy — energy can only change form (like electrical energy turning into light and heat), never be created or destroyed."
       },
       {
         "id": "g6-sci-10",
         "type": "tf",
         "question": "Water boils at 100°C (212°F) at sea level.",
-        "answer": true
+        "answer": true,
+        "explanation": "At standard sea-level air pressure, water's boiling point is 100°C (212°F); this changes at higher altitudes where air pressure is lower."
       },
       {
         "id": "g6-sci-11",
         "type": "tf",
         "question": "All rocks are the same type, regardless of how they form.",
-        "answer": false
+        "answer": false,
+        "explanation": "Rocks are classified into three different types — igneous, sedimentary, and metamorphic — based on how they form."
       },
       {
         "id": "g6-sci-12",
         "type": "tf",
         "question": "The Sun is a star.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Sun is a massive ball of burning hydrogen and helium gas that produces its own light and heat, which is the definition of a star."
       },
       {
         "id": "g6-sci-13",
@@ -708,7 +780,8 @@
         "question": "The layer of gases surrounding Earth is called the ______.",
         "answer": [
           "atmosphere"
-        ]
+        ],
+        "explanation": "The layer of gases, mostly nitrogen and oxygen, that surrounds and protects Earth is called the atmosphere."
       },
       {
         "id": "g6-sci-14",
@@ -716,7 +789,8 @@
         "question": "An organism that breaks down dead plants and animals is called a ______.",
         "answer": [
           "decomposer"
-        ]
+        ],
+        "explanation": "Decomposers, like fungi and bacteria, break down dead organisms and return nutrients to the soil."
       },
       {
         "id": "g6-sci-15",
@@ -724,7 +798,8 @@
         "question": "The force that opposes motion between two touching surfaces is called ______.",
         "answer": [
           "friction"
-        ]
+        ],
+        "explanation": "Friction is the resistive force created when two surfaces rub against each other, which slows down or stops motion."
       },
       {
         "id": "g6-sci-16",
@@ -736,7 +811,8 @@
           "Molecule",
           "Organ"
         ],
-        "answer": "Cell"
+        "answer": "Cell",
+        "explanation": "The cell is the smallest structural and functional unit that can carry out all the processes of life, making it the basic building block of every living thing."
       },
       {
         "id": "g6-sci-17",
@@ -748,7 +824,8 @@
           "Ribosome",
           "Cytoplasm"
         ],
-        "answer": "Nucleus"
+        "answer": "Nucleus",
+        "explanation": "The nucleus acts as the cell's control center and stores its genetic material, DNA, which contains the instructions for the cell."
       },
       {
         "id": "g6-sci-18",
@@ -760,7 +837,8 @@
           "Ecosystem",
           "Biome"
         ],
-        "answer": "Ecosystem"
+        "answer": "Ecosystem",
+        "explanation": "An ecosystem includes all the living organisms (plants, animals) in an area interacting with each other and their nonliving surroundings (water, soil, air)."
       },
       {
         "id": "g6-sci-19",
@@ -772,7 +850,8 @@
           "Element",
           "Solution"
         ],
-        "answer": "Element"
+        "answer": "Element",
+        "explanation": "An element is a pure substance made of only one type of atom, like oxygen or gold, and cannot be broken down into simpler substances."
       },
       {
         "id": "g6-sci-20",
@@ -784,7 +863,8 @@
           "Gas",
           "Plasma"
         ],
-        "answer": "Gas"
+        "answer": "Gas",
+        "explanation": "Gas particles move freely and spread out to fill whatever container they're in, so gas has neither a fixed shape nor a fixed volume."
       },
       {
         "id": "g6-sci-21",
@@ -796,7 +876,8 @@
           "Thermal energy",
           "Sound energy"
         ],
-        "answer": "Potential energy"
+        "answer": "Potential energy",
+        "explanation": "Potential energy is stored energy based on an object's position or height, like a ball held up high, ready to fall."
       },
       {
         "id": "g6-sci-22",
@@ -808,7 +889,8 @@
           "Germination",
           "Pollination"
         ],
-        "answer": "Metamorphosis"
+        "answer": "Metamorphosis",
+        "explanation": "Metamorphosis is the biological process of dramatic physical transformation, such as a caterpillar developing into a butterfly inside a chrysalis."
       },
       {
         "id": "g6-sci-23",
@@ -820,31 +902,36 @@
           "Outer core",
           "Inner core"
         ],
-        "answer": "Mantle"
+        "answer": "Mantle",
+        "explanation": "The mantle is the thick, mostly solid but slowly flowing layer of hot rock located beneath the crust and above the core."
       },
       {
         "id": "g6-sci-24",
         "type": "tf",
         "question": "Plant cells have a cell wall, but animal cells do not.",
-        "answer": true
+        "answer": true,
+        "explanation": "Plant cells have a rigid cell wall made of cellulose for structure and support, while animal cells only have a flexible cell membrane."
       },
       {
         "id": "g6-sci-25",
         "type": "tf",
         "question": "All matter is made up of atoms.",
-        "answer": true
+        "answer": true,
+        "explanation": "Atoms are the basic building blocks of all matter in the universe, whether solid, liquid, gas, or plasma."
       },
       {
         "id": "g6-sci-26",
         "type": "tf",
         "question": "Sound can travel through a vacuum (empty space with no air).",
-        "answer": false
+        "answer": false,
+        "explanation": "Sound is a vibration that needs a medium like air or water to travel through; in a vacuum there are no particles to carry the vibration."
       },
       {
         "id": "g6-sci-27",
         "type": "tf",
         "question": "Herbivores only eat meat.",
-        "answer": false
+        "answer": false,
+        "explanation": "Herbivores eat only plants; animals that eat only meat are called carnivores."
       },
       {
         "id": "g6-sci-28",
@@ -852,7 +939,8 @@
         "question": "The green pigment in plants that absorbs sunlight for photosynthesis is called ______.",
         "answer": [
           "chlorophyll"
-        ]
+        ],
+        "explanation": "Chlorophyll is the green pigment in plant cells that absorbs sunlight, providing the energy needed for photosynthesis."
       },
       {
         "id": "g6-sci-29",
@@ -860,7 +948,8 @@
         "question": "The outermost layer of the Earth, on which we live, is called the ______.",
         "answer": [
           "crust"
-        ]
+        ],
+        "explanation": "The crust is the thin, outermost solid layer of the Earth where we live, walk, and build."
       },
       {
         "id": "g6-sci-30",
@@ -868,7 +957,8 @@
         "question": "A change of state directly between a solid and a gas, without becoming a liquid, is called ______.",
         "answer": [
           "sublimation"
-        ]
+        ],
+        "explanation": "Sublimation happens when a substance, like dry ice, changes directly from a solid to a gas without ever becoming a liquid."
       }
     ],
     "Social Studies & History": [
@@ -882,7 +972,8 @@
           "Ancient Romans",
           "Ancient Mayans"
         ],
-        "answer": "Ancient Egyptians"
+        "answer": "Ancient Egyptians",
+        "explanation": "The pyramids of Giza were built by the Ancient Egyptians as elaborate tombs for their pharaohs."
       },
       {
         "id": "g6-hist-02",
@@ -894,7 +985,8 @@
           "Vasco da Gama",
           "Marco Polo"
         ],
-        "answer": "Christopher Columbus"
+        "answer": "Christopher Columbus",
+        "explanation": "Christopher Columbus sailed across the Atlantic under the Spanish flag in 1492 and reached the Americas, though he was originally seeking a route to Asia."
       },
       {
         "id": "g6-hist-03",
@@ -906,7 +998,8 @@
           "The Declaration of Independence",
           "The Magna Carta"
         ],
-        "answer": "The Declaration of Independence"
+        "answer": "The Declaration of Independence",
+        "explanation": "The Declaration of Independence, adopted in 1776, formally announced that the thirteen American colonies considered themselves free and independent from British rule."
       },
       {
         "id": "g6-hist-04",
@@ -918,7 +1011,8 @@
           "Legislative",
           "Regional"
         ],
-        "answer": "Legislative"
+        "answer": "Legislative",
+        "explanation": "The Legislative branch (Congress) is responsible for writing and passing laws, while the Executive enforces them and the Judicial interprets them."
       },
       {
         "id": "g6-hist-05",
@@ -930,7 +1024,8 @@
           "Ancient Rome",
           "Ancient China"
         ],
-        "answer": "Ancient Greece"
+        "answer": "Ancient Greece",
+        "explanation": "Ancient Greece, especially the city-state of Athens, developed one of the earliest forms of democracy, where citizens could vote directly on decisions."
       },
       {
         "id": "g6-hist-06",
@@ -942,7 +1037,8 @@
           "Nina",
           "Titanic"
         ],
-        "answer": "Mayflower"
+        "answer": "Mayflower",
+        "explanation": "The Mayflower was the ship that carried the Pilgrims from England across the Atlantic Ocean to America in 1620."
       },
       {
         "id": "g6-hist-07",
@@ -954,7 +1050,8 @@
           "Inca Empire",
           "Roman Empire"
         ],
-        "answer": "Inca Empire"
+        "answer": "Inca Empire",
+        "explanation": "The Inca Empire, centered in the Andes Mountains of South America, built an extensive network of roads connecting their vast territory."
       },
       {
         "id": "g6-hist-08",
@@ -966,31 +1063,36 @@
           "4",
           "5"
         ],
-        "answer": "3"
+        "answer": "3",
+        "explanation": "The U.S. federal government has three branches — Legislative, Executive, and Judicial — designed to balance power among them."
       },
       {
         "id": "g6-hist-09",
         "type": "tf",
         "question": "The Magna Carta was signed in England and helped limit the power of the king.",
-        "answer": true
+        "answer": true,
+        "explanation": "Signed in 1215, the Magna Carta was one of the first documents to limit a king's absolute power and establish that even rulers must follow the law."
       },
       {
         "id": "g6-hist-10",
         "type": "tf",
         "question": "The Great Wall of China was built to help keep out invaders.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Great Wall of China was built over centuries largely to defend Chinese states and empires against invasions from northern nomadic groups."
       },
       {
         "id": "g6-hist-11",
         "type": "tf",
         "question": "The Roman Empire and Ancient Egyptian civilization never existed at the same time in history.",
-        "answer": false
+        "answer": false,
+        "explanation": "Ancient Egyptian civilization lasted for thousands of years and was still around when the Roman Empire rose to power — in fact, Rome eventually conquered Egypt."
       },
       {
         "id": "g6-hist-12",
         "type": "tf",
         "question": "The U.S. Constitution was written before the Declaration of Independence.",
-        "answer": false
+        "answer": false,
+        "explanation": "The Declaration of Independence was written in 1776, while the U.S. Constitution wasn't written until 1787 — more than a decade later."
       },
       {
         "id": "g6-hist-13",
@@ -998,7 +1100,8 @@
         "question": "The system of government where power is divided between a national government and state governments is called ______.",
         "answer": [
           "federalism"
-        ]
+        ],
+        "explanation": "Federalism is the system of government in which power is shared and divided between a central (national) government and individual state governments."
       },
       {
         "id": "g6-hist-14",
@@ -1006,7 +1109,8 @@
         "question": "The ancient Chinese philosopher known for his teachings on morality and relationships is ______.",
         "answer": [
           "confucius"
-        ]
+        ],
+        "explanation": "Confucius was an ancient Chinese philosopher whose teachings emphasized morality, respect, and proper relationships in society."
       },
       {
         "id": "g6-hist-15",
@@ -1014,7 +1118,8 @@
         "question": "The period of renewed art, science, and learning that began in Europe in the 14th century is called the ______.",
         "answer": [
           "renaissance"
-        ]
+        ],
+        "explanation": "The Renaissance was a period beginning in 14th-century Europe marked by a revival of art, science, and classical learning after the Middle Ages."
       },
       {
         "id": "g6-hist-16",
@@ -1026,7 +1131,8 @@
           "Bill of Rights",
           "Emancipation Proclamation"
         ],
-        "answer": "U.S. Constitution"
+        "answer": "U.S. Constitution",
+        "explanation": "The U.S. Constitution's opening line, 'We the People,' emphasizes that the government's authority comes directly from its citizens."
       },
       {
         "id": "g6-hist-17",
@@ -1038,7 +1144,8 @@
           "Federalist Papers",
           "Preamble"
         ],
-        "answer": "Bill of Rights"
+        "answer": "Bill of Rights",
+        "explanation": "The Bill of Rights refers to the first ten amendments added to the Constitution, which protect fundamental individual freedoms like speech and religion."
       },
       {
         "id": "g6-hist-18",
@@ -1050,7 +1157,8 @@
           "Executive",
           "Regional"
         ],
-        "answer": "Executive"
+        "answer": "Executive",
+        "explanation": "The Executive branch, headed by the President, is responsible for enforcing and carrying out the laws passed by Congress."
       },
       {
         "id": "g6-hist-19",
@@ -1062,7 +1170,8 @@
           "Executive",
           "Regional"
         ],
-        "answer": "Judicial"
+        "answer": "Judicial",
+        "explanation": "The Judicial branch, which includes the Supreme Court, interprets laws and determines whether they are constitutional."
       },
       {
         "id": "g6-hist-20",
@@ -1074,7 +1183,8 @@
           "Ancient Greeks",
           "Phoenicians"
         ],
-        "answer": "Sumerians"
+        "answer": "Sumerians",
+        "explanation": "The Sumerians, in ancient Mesopotamia, developed cuneiform, one of the earliest known writing systems, using wedge-shaped marks pressed into clay."
       },
       {
         "id": "g6-hist-21",
@@ -1086,7 +1196,8 @@
           "Vasco da Gama",
           "John Cabot"
         ],
-        "answer": "Ferdinand Magellan"
+        "answer": "Ferdinand Magellan",
+        "explanation": "Ferdinand Magellan's expedition was the first to sail all the way around the globe, although Magellan himself was killed in the Philippines before the voyage finished."
       },
       {
         "id": "g6-hist-22",
@@ -1098,7 +1209,8 @@
           "The Oregon Trail",
           "The Pony Express"
         ],
-        "answer": "The Underground Railroad"
+        "answer": "The Underground Railroad",
+        "explanation": "The Underground Railroad was a secret network of routes and safe houses that helped enslaved people escape to free states and Canada in the 1800s."
       },
       {
         "id": "g6-hist-23",
@@ -1110,31 +1222,36 @@
           "World War I",
           "The War of 1812"
         ],
-        "answer": "The Revolutionary War"
+        "answer": "The Revolutionary War",
+        "explanation": "The Revolutionary War (1775-1783) was fought between the thirteen American colonies and Great Britain, resulting in American independence."
       },
       {
         "id": "g6-hist-24",
         "type": "tf",
         "question": "The U.S. Constitution created a system of checks and balances among the three branches of government.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Constitution divided power among three branches and gave each branch ways to check, or limit, the power of the others, preventing any one branch from becoming too powerful."
       },
       {
         "id": "g6-hist-25",
         "type": "tf",
         "question": "Ancient Rome and Ancient Greece are the exact same civilization.",
-        "answer": false
+        "answer": false,
+        "explanation": "Ancient Rome and Ancient Greece were two distinct civilizations with their own languages, governments, and cultures, though Rome was influenced by Greek ideas."
       },
       {
         "id": "g6-hist-26",
         "type": "tf",
         "question": "The Pilgrims sailed to America seeking religious freedom.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Pilgrims left England and sailed to America largely to escape religious persecution and practice their faith freely."
       },
       {
         "id": "g6-hist-27",
         "type": "tf",
         "question": "The President of the United States can serve an unlimited number of terms.",
-        "answer": false
+        "answer": false,
+        "explanation": "The 22nd Amendment to the Constitution limits a U.S. President to being elected to two terms in office."
       },
       {
         "id": "g6-hist-28",
@@ -1142,7 +1259,8 @@
         "question": "The document written in 1215 in England that limited the power of the king is called the ______.",
         "answer": [
           "magna carta"
-        ]
+        ],
+        "explanation": "This 1215 English document limited royal power and established that even the king was subject to the law — it's called the Magna Carta."
       },
       {
         "id": "g6-hist-29",
@@ -1150,7 +1268,8 @@
         "question": "The war fought between the United States and Britain that began in 1812 is known as the ______.",
         "answer": [
           "war of 1812"
-        ]
+        ],
+        "explanation": "This conflict between the United States and Britain, which began in 1812, is known simply as the War of 1812."
       },
       {
         "id": "g6-hist-30",
@@ -1161,7 +1280,8 @@
           "ancient rome",
           "the roman empire",
           "roman empire"
-        ]
+        ],
+        "explanation": "Ancient Rome built the Colosseum and developed a famous system of roads, aqueducts, and laws that influenced governments for centuries afterward."
       }
     ],
     "Geography": [
@@ -1175,7 +1295,8 @@
           "North America",
           "Europe"
         ],
-        "answer": "Asia"
+        "answer": "Asia",
+        "explanation": "Asia is the largest continent by both land area and population, covering about 30% of Earth's total land."
       },
       {
         "id": "g6-geo-02",
@@ -1187,7 +1308,8 @@
           "Berlin",
           "Rome"
         ],
-        "answer": "Paris"
+        "answer": "Paris",
+        "explanation": "Paris is the capital and largest city of France."
       },
       {
         "id": "g6-geo-03",
@@ -1199,7 +1321,8 @@
           "Mississippi River",
           "Yangtze River"
         ],
-        "answer": "Nile River"
+        "answer": "Nile River",
+        "explanation": "The Nile River, flowing through northeastern Africa, is traditionally taught as the world's longest river at about 4,100 miles."
       },
       {
         "id": "g6-geo-04",
@@ -1211,7 +1334,8 @@
           "Desert",
           "Grassland"
         ],
-        "answer": "Desert"
+        "answer": "Desert",
+        "explanation": "Desert climates are defined by very low precipitation and often high daytime temperatures, unlike wetter zones like rainforests or grasslands."
       },
       {
         "id": "g6-geo-05",
@@ -1223,7 +1347,8 @@
           "Iceland",
           "New Zealand"
         ],
-        "answer": "Australia"
+        "answer": "Australia",
+        "explanation": "Australia is unique in being both a single country and its own continent."
       },
       {
         "id": "g6-geo-06",
@@ -1235,7 +1360,8 @@
           "Tropic of Cancer",
           "International Date Line"
         ],
-        "answer": "Equator"
+        "answer": "Equator",
+        "explanation": "The Equator is the imaginary line at 0 degrees latitude that circles the Earth's middle, dividing it into Northern and Southern Hemispheres."
       },
       {
         "id": "g6-geo-07",
@@ -1247,7 +1373,8 @@
           "Ural Mountains",
           "Alps"
         ],
-        "answer": "Ural Mountains"
+        "answer": "Ural Mountains",
+        "explanation": "The Ural Mountains run north-south through Russia and are commonly used as the geographic boundary separating Europe from Asia."
       },
       {
         "id": "g6-geo-08",
@@ -1259,31 +1386,36 @@
           "Tokyo",
           "Bangkok"
         ],
-        "answer": "Tokyo"
+        "answer": "Tokyo",
+        "explanation": "Tokyo is the capital city of Japan."
       },
       {
         "id": "g6-geo-09",
         "type": "tf",
         "question": "The Sahara Desert is located in Africa.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Sahara, the world's largest hot desert, stretches across much of northern Africa."
       },
       {
         "id": "g6-geo-10",
         "type": "tf",
         "question": "The Pacific Ocean is the smallest ocean on Earth.",
-        "answer": false
+        "answer": false,
+        "explanation": "The Pacific Ocean is actually the largest and deepest ocean on Earth; the Arctic Ocean is the smallest."
       },
       {
         "id": "g6-geo-11",
         "type": "tf",
         "question": "A peninsula is a piece of land surrounded by water on three sides.",
-        "answer": true
+        "answer": true,
+        "explanation": "A peninsula is a landform that is surrounded by water on three sides but still connected to the mainland on one side."
       },
       {
         "id": "g6-geo-12",
         "type": "tf",
         "question": "Mount Everest is located in South America.",
-        "answer": false
+        "answer": false,
+        "explanation": "Mount Everest, the world's tallest mountain, is located in Asia, in the Himalayas on the border of Nepal and Tibet."
       },
       {
         "id": "g6-geo-13",
@@ -1291,7 +1423,8 @@
         "question": "The imaginary line at 0 degrees longitude that passes through Greenwich, England is called the ______.",
         "answer": [
           "prime meridian"
-        ]
+        ],
+        "explanation": "The Prime Meridian is the reference line at 0 degrees longitude, running through Greenwich, England, from which east-west position is measured."
       },
       {
         "id": "g6-geo-14",
@@ -1299,7 +1432,8 @@
         "question": "A large, flat, treeless Arctic region with permanently frozen subsoil is called ______.",
         "answer": [
           "tundra"
-        ]
+        ],
+        "explanation": "Tundra regions are cold, flat, and treeless with permanently frozen ground beneath the surface, called permafrost."
       },
       {
         "id": "g6-geo-15",
@@ -1307,7 +1441,8 @@
         "question": "The seven large landmasses on Earth are called ______.",
         "answer": [
           "continents"
-        ]
+        ],
+        "explanation": "Earth's land surface is divided into seven large landmasses known as continents."
       },
       {
         "id": "g6-geo-16",
@@ -1319,7 +1454,8 @@
           "Athens",
           "Lisbon"
         ],
-        "answer": "Rome"
+        "answer": "Rome",
+        "explanation": "Rome is the capital city of Italy."
       },
       {
         "id": "g6-geo-17",
@@ -1331,7 +1467,8 @@
           "Antarctica",
           "South America"
         ],
-        "answer": "Australia"
+        "answer": "Australia",
+        "explanation": "Australia is the smallest of the seven continents by land area."
       },
       {
         "id": "g6-geo-18",
@@ -1343,7 +1480,8 @@
           "Arctic Ocean",
           "Pacific Ocean"
         ],
-        "answer": "Pacific Ocean"
+        "answer": "Pacific Ocean",
+        "explanation": "The Pacific Ocean is the largest and deepest ocean on Earth, covering more area than all the continents combined."
       },
       {
         "id": "g6-geo-19",
@@ -1355,7 +1493,8 @@
           "Ottawa",
           "Montreal"
         ],
-        "answer": "Ottawa"
+        "answer": "Ottawa",
+        "explanation": "Ottawa is the capital city of Canada, distinct from larger, better-known cities like Toronto or Vancouver."
       },
       {
         "id": "g6-geo-20",
@@ -1367,7 +1506,8 @@
           "Kalahari Desert",
           "Mojave Desert"
         ],
-        "answer": "Sahara Desert"
+        "answer": "Sahara Desert",
+        "explanation": "The Sahara Desert in northern Africa is the largest hot desert in the world."
       },
       {
         "id": "g6-geo-21",
@@ -1379,7 +1519,8 @@
           "Mississippi River",
           "Yangtze River"
         ],
-        "answer": "Amazon River"
+        "answer": "Amazon River",
+        "explanation": "The Amazon River, flowing through South America, is the longest river on that continent and carries more water than any other river in the world."
       },
       {
         "id": "g6-geo-22",
@@ -1391,7 +1532,8 @@
           "Alps",
           "Himalayas"
         ],
-        "answer": "Andes Mountains"
+        "answer": "Andes Mountains",
+        "explanation": "The Andes Mountains form the longest continental mountain range in the world, running along the western edge of South America."
       },
       {
         "id": "g6-geo-23",
@@ -1403,31 +1545,36 @@
           "Kiev",
           "Minsk"
         ],
-        "answer": "Moscow"
+        "answer": "Moscow",
+        "explanation": "Moscow is the capital city of Russia."
       },
       {
         "id": "g6-geo-24",
         "type": "tf",
         "question": "The Nile River flows through Egypt.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Nile River flows northward through Egypt and was central to the growth of ancient Egyptian civilization."
       },
       {
         "id": "g6-geo-25",
         "type": "tf",
         "question": "Antarctica is the driest continent on Earth despite being covered in ice.",
-        "answer": true
+        "answer": true,
+        "explanation": "Despite being covered in ice, Antarctica receives extremely little precipitation, technically making it the driest continent on Earth."
       },
       {
         "id": "g6-geo-26",
         "type": "tf",
         "question": "The Amazon Rainforest is located primarily in Africa.",
-        "answer": false
+        "answer": false,
+        "explanation": "The Amazon Rainforest is located primarily in South America, mainly within Brazil, not Africa."
       },
       {
         "id": "g6-geo-27",
         "type": "tf",
         "question": "A delta is a landform that often forms where a river meets the sea, made of deposited sediment.",
-        "answer": true
+        "answer": true,
+        "explanation": "A delta forms when a river slows down as it meets the sea and deposits the sediment it was carrying, creating new land at the river's mouth."
       },
       {
         "id": "g6-geo-28",
@@ -1435,7 +1582,8 @@
         "question": "The largest ocean on Earth is the ______ Ocean.",
         "answer": [
           "pacific"
-        ]
+        ],
+        "explanation": "The Pacific Ocean is the largest of Earth's oceans, stretching between Asia, Australia, and the Americas."
       },
       {
         "id": "g6-geo-29",
@@ -1443,7 +1591,8 @@
         "question": "A community of plants and animals adapted to a specific climate, such as a rainforest or desert, is called a ______.",
         "answer": [
           "biome"
-        ]
+        ],
+        "explanation": "A biome is a large region defined by its climate and the types of plants and animals adapted to live there, such as a desert or rainforest."
       },
       {
         "id": "g6-geo-30",
@@ -1451,7 +1600,8 @@
         "question": "The imaginary lines that run east to west around the Earth, parallel to the equator, are called lines of ______.",
         "answer": [
           "latitude"
-        ]
+        ],
+        "explanation": "Lines of latitude run east-west around the globe, parallel to the equator, and are used to measure distance north or south."
       }
     ],
     "Vocabulary": [
@@ -1465,7 +1615,8 @@
           "Quiet",
           "Fragile"
         ],
-        "answer": "Huge"
+        "answer": "Huge",
+        "explanation": "'Huge' and 'enormous' both describe something extremely large in size, making them synonyms."
       },
       {
         "id": "g6-voc-02",
@@ -1477,7 +1628,8 @@
           "Wealthy",
           "Helpful"
         ],
-        "answer": "Stingy"
+        "answer": "Stingy",
+        "explanation": "'Generous' means willing to share freely, so its opposite, or antonym, is 'stingy,' meaning unwilling to share."
       },
       {
         "id": "g6-voc-03",
@@ -1489,7 +1641,8 @@
           "Lazy and slow",
           "Confused and lost"
         ],
-        "answer": "Kind and generous"
+        "answer": "Kind and generous",
+        "explanation": "'Benevolent' comes from Latin roots meaning 'well' (bene) and 'wishing' (volent) — literally 'wishing someone well,' which is why it means kind and generous."
       },
       {
         "id": "g6-voc-04",
@@ -1501,7 +1654,8 @@
           "Three",
           "Four"
         ],
-        "answer": "Three"
+        "answer": "Three",
+        "explanation": "The prefix 'tri-' comes from Latin and Greek for 'three,' as seen in words like triangle (three angles) or tricycle (three wheels)."
       },
       {
         "id": "g6-voc-05",
@@ -1513,7 +1667,8 @@
           "Very angry",
           "Extremely happy"
         ],
-        "answer": "Eager to learn"
+        "answer": "Eager to learn",
+        "explanation": "'Curious' describes someone who has a strong desire to learn or know more about something."
       },
       {
         "id": "g6-voc-06",
@@ -1525,7 +1680,8 @@
           "New",
           "Young"
         ],
-        "answer": "Old"
+        "answer": "Old",
+        "explanation": "'Ancient' describes something extremely old, from long ago, making 'old' its closest synonym among the choices."
       },
       {
         "id": "g6-voc-07",
@@ -1537,7 +1693,8 @@
           "Fire",
           "Earth"
         ],
-        "answer": "Life"
+        "answer": "Life",
+        "explanation": "The root 'bio' comes from Greek meaning 'life,' seen in words like biology (the study of life) and biography (an account of a life)."
       },
       {
         "id": "g6-voc-08",
@@ -1549,31 +1706,36 @@
           "Confident",
           "Joyful"
         ],
-        "answer": "Unwilling"
+        "answer": "Unwilling",
+        "explanation": "'Reluctant' describes feeling hesitant or unwilling to do something."
       },
       {
         "id": "g6-voc-09",
         "type": "tf",
         "question": "\"Happy\" and \"joyful\" are synonyms.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Happy' and 'joyful' both describe a feeling of pleasure and contentment, making them synonyms."
       },
       {
         "id": "g6-voc-10",
         "type": "tf",
         "question": "\"Scarce\" means there is a lot of something.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Scarce' actually means there is very little of something, the opposite of plentiful or abundant."
       },
       {
         "id": "g6-voc-11",
         "type": "tf",
         "question": "The word \"audible\" relates to something you can hear.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Audible' comes from the Latin root 'audire,' meaning 'to hear,' so it describes something loud enough to be heard."
       },
       {
         "id": "g6-voc-12",
         "type": "tf",
         "question": "\"Diminish\" means to increase in size.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Diminish' means to become smaller or decrease, the opposite of increasing in size."
       },
       {
         "id": "g6-voc-13",
@@ -1583,7 +1745,8 @@
           "exhausted",
           "weary",
           "fatigued"
-        ]
+        ],
+        "explanation": "Words like 'exhausted,' 'weary,' and 'fatigued' all describe being extremely tired."
       },
       {
         "id": "g6-voc-14",
@@ -1591,7 +1754,8 @@
         "question": "The prefix \"un-\" usually means ______.",
         "answer": [
           "not"
-        ]
+        ],
+        "explanation": "The prefix 'un-' added to a word typically reverses its meaning, signaling 'not,' as in 'unhappy' (not happy)."
       },
       {
         "id": "g6-voc-15",
@@ -1601,7 +1765,8 @@
           "inspect",
           "scrutinize",
           "examine"
-        ]
+        ],
+        "explanation": "'Inspect,' 'scrutinize,' and 'examine' all mean to look at something closely and carefully."
       },
       {
         "id": "g6-voc-16",
@@ -1613,7 +1778,8 @@
           "Boring",
           "Small"
         ],
-        "answer": "Important"
+        "answer": "Important",
+        "explanation": "'Significant' means having importance or a noticeable effect, making 'important' its closest synonym."
       },
       {
         "id": "g6-voc-17",
@@ -1625,7 +1791,8 @@
           "Huge",
           "Rich"
         ],
-        "answer": "Scarce"
+        "answer": "Scarce",
+        "explanation": "'Abundant' means plentiful, so its opposite, or antonym, is 'scarce,' meaning very little."
       },
       {
         "id": "g6-voc-18",
@@ -1637,7 +1804,8 @@
           "Very fast",
           "Extremely loud"
         ],
-        "answer": "Extremely careful and precise"
+        "answer": "Extremely careful and precise",
+        "explanation": "'Meticulous' describes someone who pays extremely close attention to detail and does things with great care and precision."
       },
       {
         "id": "g6-voc-19",
@@ -1649,7 +1817,8 @@
           "Against",
           "Under"
         ],
-        "answer": "Self"
+        "answer": "Self",
+        "explanation": "The prefix 'auto-' comes from Greek meaning 'self,' as in 'automatic' (self-operating) or 'autobiography' (a self-written life story)."
       },
       {
         "id": "g6-voc-20",
@@ -1661,7 +1830,8 @@
           "Angry",
           "Confused"
         ],
-        "answer": "Honest and straightforward"
+        "answer": "Honest and straightforward",
+        "explanation": "'Candid' describes speaking in a truthful, direct, and open way, without hiding anything."
       },
       {
         "id": "g6-voc-21",
@@ -1673,7 +1843,8 @@
           "Faint",
           "Boring"
         ],
-        "answer": "Vibrant"
+        "answer": "Vibrant",
+        "explanation": "'Vivid' describes something bright, intense, and full of life, which is why 'vibrant' is its closest synonym."
       },
       {
         "id": "g6-voc-22",
@@ -1685,7 +1856,8 @@
           "Touching",
           "Tasting"
         ],
-        "answer": "Seeing"
+        "answer": "Seeing",
+        "explanation": "The root 'spect' comes from Latin meaning 'to look' or 'see,' found in words like spectator (one who watches) and inspect (to look closely at)."
       },
       {
         "id": "g6-voc-23",
@@ -1697,31 +1869,36 @@
           "Tired",
           "Bored"
         ],
-        "answer": "Very willing and excited"
+        "answer": "Very willing and excited",
+        "explanation": "'Eager' describes feeling strong enthusiasm and readiness to do something."
       },
       {
         "id": "g6-voc-24",
         "type": "tf",
         "question": "\"Enormous\" and \"gigantic\" are synonyms.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Enormous' and 'gigantic' both describe something extremely large in size, making them synonyms."
       },
       {
         "id": "g6-voc-25",
         "type": "tf",
         "question": "\"Timid\" and \"bold\" are synonyms.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Timid' means shy and fearful, while 'bold' means confident and daring — these are opposites (antonyms), not synonyms."
       },
       {
         "id": "g6-voc-26",
         "type": "tf",
         "question": "The word \"malicious\" describes someone who is kind and helpful.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Malicious' actually describes someone who intends to cause harm to others, the opposite of kind and helpful."
       },
       {
         "id": "g6-voc-27",
         "type": "tf",
         "question": "\"Frugal\" describes someone who spends money carefully and avoids waste.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Frugal' describes being careful and economical with money, avoiding unnecessary spending or waste."
       },
       {
         "id": "g6-voc-28",
@@ -1730,7 +1907,8 @@
         "answer": [
           "improve",
           "enhance"
-        ]
+        ],
+        "explanation": "'Improve' and 'enhance' both mean to make something better."
       },
       {
         "id": "g6-voc-29",
@@ -1741,7 +1919,8 @@
           "elated",
           "overjoyed",
           "thrilled"
-        ]
+        ],
+        "explanation": "Words like 'ecstatic,' 'elated,' 'overjoyed,' and 'thrilled' all describe intense happiness."
       },
       {
         "id": "g6-voc-30",
@@ -1750,7 +1929,8 @@
         "answer": [
           "clarify",
           "explain"
-        ]
+        ],
+        "explanation": "'Clarify' and 'explain' both mean to make something easier to understand."
       }
     ],
     "Grammar & Spelling": [
@@ -1764,7 +1944,8 @@
           "Loudly",
           "The"
         ],
-        "answer": "Barked"
+        "answer": "Barked",
+        "explanation": "A verb expresses an action or state of being; 'barked' is the action the dog performed, making it the verb."
       },
       {
         "id": "g6-gram-02",
@@ -1776,7 +1957,8 @@
           "Its' a beautiful day.",
           "I ts a beautiful day."
         ],
-        "answer": "It's a beautiful day."
+        "answer": "It's a beautiful day.",
+        "explanation": "'It's' is the correct contraction of 'it is,' using an apostrophe to show the missing letter, unlike 'its' (possessive) or 'its'' (not a real word)."
       },
       {
         "id": "g6-gram-03",
@@ -1788,7 +1970,8 @@
           "Preposition",
           "Conjunction"
         ],
-        "answer": "Independent clause"
+        "answer": "Independent clause",
+        "explanation": "An independent clause has both a subject and a verb and expresses a complete thought, so it can stand alone as a sentence."
       },
       {
         "id": "g6-gram-04",
@@ -1800,7 +1983,8 @@
           "Definitly",
           "Deffinitely"
         ],
-        "answer": "Definitely"
+        "answer": "Definitely",
+        "explanation": "'Definitely' comes from 'definite' — remembering the word 'finite' inside it helps avoid the common misspelling 'definately.'"
       },
       {
         "id": "g6-gram-05",
@@ -1812,7 +1996,8 @@
           "Preposition",
           "Interjection"
         ],
-        "answer": "Dependent clause"
+        "answer": "Dependent clause",
+        "explanation": "'Who loves painting' has a subject and verb but doesn't express a complete thought on its own, so it's a dependent clause, not independent."
       },
       {
         "id": "g6-gram-06",
@@ -1824,7 +2009,8 @@
           "Having",
           "Had have"
         ],
-        "answer": "Has"
+        "answer": "Has",
+        "explanation": "'Neither' is treated as singular, so it takes the singular verb 'has,' even though it refers to two boys."
       },
       {
         "id": "g6-gram-07",
@@ -1836,7 +2022,8 @@
           "Children",
           "Childern"
         ],
-        "answer": "Children"
+        "answer": "Children",
+        "explanation": "'Child' has an irregular plural form, 'children,' rather than simply adding -s or -es like regular nouns."
       },
       {
         "id": "g6-gram-08",
@@ -1848,31 +2035,36 @@
           "Lets eat, Grandma",
           "Let's eat Grandma"
         ],
-        "answer": "Let's eat, Grandma!"
+        "answer": "Let's eat, Grandma!",
+        "explanation": "The comma before 'Grandma' shows you're speaking TO Grandma (direct address) — without it, the sentence would humorously suggest eating Grandma!"
       },
       {
         "id": "g6-gram-09",
         "type": "tf",
         "question": "An adverb can describe a verb, an adjective, or another adverb.",
-        "answer": true
+        "answer": true,
+        "explanation": "Adverbs are versatile — they can modify verbs (ran quickly), adjectives (very tall), or other adverbs (extremely quickly)."
       },
       {
         "id": "g6-gram-10",
         "type": "tf",
         "question": "\"Their,\" \"there,\" and \"they're\" all mean the same thing.",
-        "answer": false
+        "answer": false,
+        "explanation": "These are homophones that sound alike but have different meanings: 'their' shows possession, 'there' shows location, and 'they're' means 'they are.'"
       },
       {
         "id": "g6-gram-11",
         "type": "tf",
         "question": "A comma splice is a grammatical error where two independent clauses are joined only by a comma.",
-        "answer": true
+        "answer": true,
+        "explanation": "A comma splice happens when two complete sentences (independent clauses) are incorrectly joined with just a comma instead of a period, semicolon, or conjunction."
       },
       {
         "id": "g6-gram-12",
         "type": "tf",
         "question": "Proper nouns should always be capitalized.",
-        "answer": true
+        "answer": true,
+        "explanation": "Proper nouns name specific people, places, or things (like Sarah or Paris) and should always start with a capital letter."
       },
       {
         "id": "g6-gram-13",
@@ -1880,7 +2072,8 @@
         "question": "The correct spelling of the word meaning \"a large group of ships\" is ______.",
         "answer": [
           "fleet"
-        ]
+        ],
+        "explanation": "The word for a large group of ships is 'fleet' — think of a 'fleet' of vehicles moving together."
       },
       {
         "id": "g6-gram-14",
@@ -1888,7 +2081,8 @@
         "question": "Fill in the correct word: \"You're going to love ______ new house.\" (their/there/they're)",
         "answer": [
           "their"
-        ]
+        ],
+        "explanation": "'Their' shows possession (belonging to them), which fits here since the new house belongs to 'them.'"
       },
       {
         "id": "g6-gram-15",
@@ -1896,7 +2090,8 @@
         "question": "The part of speech that describes a noun is called a(n) ______.",
         "answer": [
           "adjective"
-        ]
+        ],
+        "explanation": "An adjective is a word that describes or modifies a noun, giving more detail about it."
       },
       {
         "id": "g6-gram-16",
@@ -1908,7 +2103,8 @@
           "Concert",
           "She"
         ],
-        "answer": "Beautifully"
+        "answer": "Beautifully",
+        "explanation": "'Beautifully' describes how she sang, modifying the verb 'sang,' which makes it an adverb."
       },
       {
         "id": "g6-gram-17",
@@ -1920,7 +2116,8 @@
           "There going to the store.",
           "Theyre going to the store."
         ],
-        "answer": "They're going to the store."
+        "answer": "They're going to the store.",
+        "explanation": "'They're' is the contraction for 'they are,' which fits the meaning of this sentence."
       },
       {
         "id": "g6-gram-18",
@@ -1932,7 +2129,8 @@
           "Mices",
           "Mouse"
         ],
-        "answer": "Mice"
+        "answer": "Mice",
+        "explanation": "'Mouse' has an irregular plural, 'mice,' rather than adding -s."
       },
       {
         "id": "g6-gram-19",
@@ -1944,7 +2142,8 @@
           "Pizza is my favorite food.",
           "Eating pizza."
         ],
-        "answer": "I like pizza, but she likes pasta."
+        "answer": "I like pizza, but she likes pasta.",
+        "explanation": "A compound sentence joins two independent clauses with a conjunction like 'but,' as seen connecting 'I like pizza' and 'she likes pasta.'"
       },
       {
         "id": "g6-gram-20",
@@ -1956,7 +2155,8 @@
           "more tall",
           "tall"
         ],
-        "answer": "tallest"
+        "answer": "tallest",
+        "explanation": "Superlative forms ending in '-est,' like 'tallest,' show that someone has the highest degree of a quality compared to the rest of the group."
       },
       {
         "id": "g6-gram-21",
@@ -1968,7 +2168,8 @@
           "I; love reading it relaxes me.",
           "I love; reading it relaxes me."
         ],
-        "answer": "I love reading; it relaxes me."
+        "answer": "I love reading; it relaxes me.",
+        "explanation": "A semicolon can join two closely related independent clauses without a conjunction, as in 'I love reading; it relaxes me.'"
       },
       {
         "id": "g6-gram-22",
@@ -1980,7 +2181,8 @@
           "Receeve",
           "Receve"
         ],
-        "answer": "Receive"
+        "answer": "Receive",
+        "explanation": "Follow the 'i before e, except after c' rule — since this word has a 'c' right before, it's spelled 'ei': receive."
       },
       {
         "id": "g6-gram-23",
@@ -1992,31 +2194,36 @@
           "Adverb",
           "Adjective"
         ],
-        "answer": "Adverb"
+        "answer": "Adverb",
+        "explanation": "'Quickly' describes how he ran, modifying the verb 'ran,' which makes it an adverb."
       },
       {
         "id": "g6-gram-24",
         "type": "tf",
         "question": "A noun is a word that names a person, place, thing, or idea.",
-        "answer": true
+        "answer": true,
+        "explanation": "A noun is any word that names a person, place, thing, or idea, like 'dog,' 'city,' 'book,' or 'freedom.'"
       },
       {
         "id": "g6-gram-25",
         "type": "tf",
         "question": "\"Good\" and \"well\" can always be used interchangeably in every sentence.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Good' is an adjective describing nouns (a good dog), while 'well' is usually an adverb describing verbs (she sings well) — they aren't always interchangeable."
       },
       {
         "id": "g6-gram-26",
         "type": "tf",
         "question": "A preposition shows the relationship between a noun (or pronoun) and other words in a sentence.",
-        "answer": true
+        "answer": true,
+        "explanation": "A preposition (like 'in,' 'on,' or 'under') shows how a noun or pronoun relates to another word in the sentence, often showing location or time."
       },
       {
         "id": "g6-gram-27",
         "type": "tf",
         "question": "Every sentence must end with a period.",
-        "answer": false
+        "answer": false,
+        "explanation": "Sentences can end with different punctuation depending on their type — a question ends with a question mark and an exclamation with an exclamation point, not just periods."
       },
       {
         "id": "g6-gram-28",
@@ -2024,7 +2231,8 @@
         "question": "The correct spelling of the word meaning \"something you cannot see through\" is ______.",
         "answer": [
           "opaque"
-        ]
+        ],
+        "explanation": "'Opaque' describes something you cannot see through, like a wall — the opposite of transparent."
       },
       {
         "id": "g6-gram-29",
@@ -2032,7 +2240,8 @@
         "question": "Fill in the correct homophone: I can't decide ______ to go to the party. (weather/whether)",
         "answer": [
           "whether"
-        ]
+        ],
+        "explanation": "'Whether' introduces a choice between options (like 'whether' to go or not), while 'weather' refers to climate conditions like rain or sun."
       },
       {
         "id": "g6-gram-30",
@@ -2040,7 +2249,8 @@
         "question": "A word or phrase that joins two clauses or sentences together, like \"and\" or \"but,\" is called a ______.",
         "answer": [
           "conjunction"
-        ]
+        ],
+        "explanation": "A conjunction is a word like 'and,' 'but,' or 'or' that joins words, phrases, or clauses together."
       }
     ],
     "Logic & Brain Teasers": [
@@ -2054,7 +2264,8 @@
           "32",
           "20"
         ],
-        "answer": "32"
+        "answer": "32",
+        "explanation": "Each number doubles the one before it (×2), so after 16 comes 16 × 2 = 32."
       },
       {
         "id": "g6-logic-02",
@@ -2066,7 +2277,8 @@
           "Neither",
           "Zibs"
         ],
-        "answer": "Zebs"
+        "answer": "Zebs",
+        "explanation": "This follows transitive logic: if Zibs are a type of Zab, and Zabs are a type of Zeb, then Zibs must also be Zebs."
       },
       {
         "id": "g6-logic-03",
@@ -2078,7 +2290,8 @@
           "17",
           "0"
         ],
-        "answer": "9"
+        "answer": "9",
+        "explanation": "'All but 9 die' means 9 sheep survive — the tricky wording is meant to make you subtract, but it's actually telling you directly how many are left."
       },
       {
         "id": "g6-logic-04",
@@ -2090,7 +2303,8 @@
           "9",
           "10"
         ],
-        "answer": "8"
+        "answer": "8",
+        "explanation": "This is the Fibonacci sequence, where each number is the sum of the two before it: 3 + 5 = 8."
       },
       {
         "id": "g6-logic-05",
@@ -2102,7 +2316,8 @@
           "Sunday",
           "Monday"
         ],
-        "answer": "Saturday"
+        "answer": "Saturday",
+        "explanation": "Since a week has 7 days, 10 days later is the same as 3 days later (10 - 7 = 3). Three days after Wednesday is Saturday."
       },
       {
         "id": "g6-logic-06",
@@ -2114,7 +2329,8 @@
           "Carrot",
           "Grape"
         ],
-        "answer": "Carrot"
+        "answer": "Carrot",
+        "explanation": "Apple, banana, and grape are all fruits, while a carrot is a vegetable, so it doesn't belong in the group."
       },
       {
         "id": "g6-logic-07",
@@ -2126,7 +2342,8 @@
           "Triangle",
           "Octagon"
         ],
-        "answer": "Octagon"
+        "answer": "Octagon",
+        "explanation": "An octagon has 8 sides, more than a pentagon (5), hexagon (6), or triangle (3)."
       },
       {
         "id": "g6-logic-08",
@@ -2138,31 +2355,36 @@
           "20 minutes",
           "500 minutes"
         ],
-        "answer": "5 minutes"
+        "answer": "5 minutes",
+        "explanation": "Each machine takes 5 minutes to make 1 widget, so having 100 machines working at the same time (each making its own widget) still only takes 5 minutes, no matter how many machines there are."
       },
       {
         "id": "g6-logic-09",
         "type": "tf",
         "question": "In a valid logical argument, if all the premises are true, the conclusion must also be true.",
-        "answer": true
+        "answer": true,
+        "explanation": "In a valid logical argument, the structure guarantees that true premises lead to a true conclusion — that's what makes it valid."
       },
       {
         "id": "g6-logic-10",
         "type": "tf",
         "question": "A palindrome is a word or phrase that reads the same backward as forward, like \"level.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "A palindrome reads identically forwards and backwards, like 'level' or 'racecar.'"
       },
       {
         "id": "g6-logic-11",
         "type": "tf",
         "question": "The next number in the sequence 3, 6, 12, 24 would be 36.",
-        "answer": false
+        "answer": false,
+        "explanation": "Each number doubles the previous one (×2), so after 24 comes 24 × 2 = 48, not 36."
       },
       {
         "id": "g6-logic-12",
         "type": "tf",
         "question": "If two things are each equal to a third thing, then they must be equal to each other.",
-        "answer": true
+        "answer": true,
+        "explanation": "This is the transitive property: if A equals C and B equals C, then A must equal B as well."
       },
       {
         "id": "g6-logic-13",
@@ -2170,7 +2392,8 @@
         "question": "What has keys but no locks, space but no room, and you can enter but not go inside?",
         "answer": [
           "keyboard"
-        ]
+        ],
+        "explanation": "A keyboard has keys (letter keys, not lock keys) and space (a space bar), and you 'enter' text using it — the riddle plays on multiple meanings of the words."
       },
       {
         "id": "g6-logic-14",
@@ -2178,7 +2401,8 @@
         "question": "I am an odd number. Take away one letter and I become even. What number (word) am I?",
         "answer": [
           "seven"
-        ]
+        ],
+        "explanation": "The number 'seven' is odd, but if you remove the letter 's,' you get 'even' — a play on words rather than actual math."
       },
       {
         "id": "g6-logic-15",
@@ -2186,7 +2410,8 @@
         "question": "What three-digit number is 100 more than 250?",
         "answer": [
           "350"
-        ]
+        ],
+        "explanation": "Add 100 to 250: 250 + 100 = 350."
       },
       {
         "id": "g6-logic-16",
@@ -2198,7 +2423,8 @@
           "16",
           "18"
         ],
-        "answer": "15"
+        "answer": "15",
+        "explanation": "This pattern adds 3 each time, so after 12 comes 12 + 3 = 15."
       },
       {
         "id": "g6-logic-17",
@@ -2210,7 +2436,8 @@
           "Cannot be determined",
           "Only sometimes"
         ],
-        "answer": "Yes"
+        "answer": "Yes",
+        "explanation": "Using transitive logic, if all Bloops are Razzies and all Razzies are Lazzies, then all Bloops must also be Lazzies."
       },
       {
         "id": "g6-logic-18",
@@ -2222,7 +2449,8 @@
           "12",
           "13"
         ],
-        "answer": "7"
+        "answer": "7",
+        "explanation": "All 6 sons share the same one sister, so there are 6 boys plus 1 girl, totaling 7 children."
       },
       {
         "id": "g6-logic-19",
@@ -2234,7 +2462,8 @@
           "20",
           "25"
         ],
-        "answer": "20"
+        "answer": "20",
+        "explanation": "4, 9, 16, and 25 are all perfect squares (2², 3², 4², 5²), but 20 is not a perfect square."
       },
       {
         "id": "g6-logic-20",
@@ -2246,7 +2475,8 @@
           "3",
           "0"
         ],
-        "answer": "2"
+        "answer": "2",
+        "explanation": "The riddle is about the apples YOU took away — if you take 2 apples, you now have those 2 apples in your hand."
       },
       {
         "id": "g6-logic-21",
@@ -2258,7 +2488,8 @@
           "36",
           "49"
         ],
-        "answer": "36"
+        "answer": "36",
+        "explanation": "This sequence is perfect squares (1², 2², 3², 4², 5²), so the next term is 6² = 36."
       },
       {
         "id": "g6-logic-22",
@@ -2270,7 +2501,8 @@
           "A dime and two nickels",
           "Three dimes"
         ],
-        "answer": "A quarter and a nickel"
+        "answer": "A quarter and a nickel",
+        "explanation": "One coin is a quarter (25¢) and the other is a nickel (5¢), totaling 30¢. The riddle says 'one of them is not a nickel' — true, since the quarter isn't a nickel, even though the other coin is."
       },
       {
         "id": "g6-logic-23",
@@ -2282,31 +2514,36 @@
           "Circle",
           "Red"
         ],
-        "answer": "Red"
+        "answer": "Red",
+        "explanation": "Square, triangle, and circle are all shapes, while red is a color, so it doesn't belong in the group."
       },
       {
         "id": "g6-logic-24",
         "type": "tf",
         "question": "In a logical syllogism, if the premises are true and the logic is valid, the conclusion must be true.",
-        "answer": true
+        "answer": true,
+        "explanation": "A valid syllogism guarantees that if the premises are true, the conclusion logically must be true as well."
       },
       {
         "id": "g6-logic-25",
         "type": "tf",
         "question": "A pattern that doubles each time is called an arithmetic sequence.",
-        "answer": false
+        "answer": false,
+        "explanation": "A sequence that doubles each time (like 2, 4, 8, 16) is called a geometric sequence, not an arithmetic sequence (which adds the same amount each time)."
       },
       {
         "id": "g6-logic-26",
         "type": "tf",
         "question": "All squares are rectangles, but not all rectangles are squares.",
-        "answer": true
+        "answer": true,
+        "explanation": "A square meets all the requirements of a rectangle (four right angles), but a rectangle doesn't have to have four equal sides like a square does."
       },
       {
         "id": "g6-logic-27",
         "type": "tf",
         "question": "If A is greater than B, and B is greater than C, then A must be greater than C.",
-        "answer": true
+        "answer": true,
+        "explanation": "This is the transitive property of inequality: if A is greater than B and B is greater than C, then A must also be greater than C."
       },
       {
         "id": "g6-logic-28",
@@ -2317,7 +2554,8 @@
           "a clock",
           "watch",
           "a watch"
-        ]
+        ],
+        "explanation": "A clock has a 'face' (the dial) and 'hands' (the pointers) but no actual arms or legs — a playful riddle using multiple meanings of the words."
       },
       {
         "id": "g6-logic-29",
@@ -2325,7 +2563,8 @@
         "question": "The more you take, the more you leave behind. What am I?",
         "answer": [
           "footsteps"
-        ]
+        ],
+        "explanation": "The more steps you take, the more footprints, or footsteps, you leave behind you on the ground."
       },
       {
         "id": "g6-logic-30",
@@ -2334,7 +2573,8 @@
         "answer": [
           "the letter m",
           "m"
-        ]
+        ],
+        "explanation": "The letter 'm' appears once in the word 'minute,' twice in the word 'moment,' and zero times in the phrase 'a thousand years' — a wordplay riddle about spelling, not time."
       }
     ],
     "Catholic Religion": [
@@ -2348,7 +2588,8 @@
           "The Creed",
           "The Homily"
         ],
-        "answer": "The Eucharist"
+        "answer": "The Eucharist",
+        "explanation": "The Eucharist is the sacrament in which Catholics receive Holy Communion, which they believe becomes the Body and Blood of Christ during Mass."
       },
       {
         "id": "g6-rel-02",
@@ -2360,7 +2601,8 @@
           "Saint Anne",
           "Mary Magdalene"
         ],
-        "answer": "The Blessed Virgin Mary"
+        "answer": "The Blessed Virgin Mary",
+        "explanation": "The Blessed Virgin Mary is honored in Catholic teaching as the mother of Jesus Christ."
       },
       {
         "id": "g6-rel-03",
@@ -2372,7 +2614,8 @@
           "The Missal",
           "The Breviary"
         ],
-        "answer": "The Bible"
+        "answer": "The Bible",
+        "explanation": "The Bible is the sacred scripture of Christianity, made up of the Old Testament and New Testament."
       },
       {
         "id": "g6-rel-04",
@@ -2384,7 +2627,8 @@
           "Never rest on Sunday",
           "Collect as much wealth as possible"
         ],
-        "answer": "Honor your father and mother"
+        "answer": "Honor your father and mother",
+        "explanation": "'Honor your father and mother' is the Fourth Commandment among the Ten Commandments given to Moses."
       },
       {
         "id": "g6-rel-05",
@@ -2396,7 +2640,8 @@
           "A mosque",
           "A temple"
         ],
-        "answer": "A church"
+        "answer": "A church",
+        "explanation": "Catholics call the building where Mass is celebrated a church."
       },
       {
         "id": "g6-rel-06",
@@ -2408,7 +2653,8 @@
           "The Missal",
           "The Breviary"
         ],
-        "answer": "The Rosary"
+        "answer": "The Rosary",
+        "explanation": "The Rosary is a prayer using a string of beads to help count and meditate on events, called Mysteries, from the lives of Jesus and Mary."
       },
       {
         "id": "g6-rel-07",
@@ -2420,7 +2666,8 @@
           "The Pope",
           "The Deacon"
         ],
-        "answer": "The Pope"
+        "answer": "The Pope",
+        "explanation": "The Pope, as the Bishop of Rome, serves as the spiritual leader of the entire worldwide Catholic Church."
       },
       {
         "id": "g6-rel-08",
@@ -2432,31 +2679,36 @@
           "Friday",
           "Sunday"
         ],
-        "answer": "Sunday"
+        "answer": "Sunday",
+        "explanation": "Sunday commemorates the Resurrection of Jesus, and Catholics are obligated to attend Mass that day (or the Saturday evening vigil)."
       },
       {
         "id": "g6-rel-09",
         "type": "tf",
         "question": "Jesus Christ is central to the Catholic faith as the Son of God.",
-        "answer": true
+        "answer": true,
+        "explanation": "Catholic belief holds that Jesus Christ is the Son of God and the central figure of the Christian faith."
       },
       {
         "id": "g6-rel-10",
         "type": "tf",
         "question": "The Catholic Church teaches that there is only one God.",
-        "answer": true
+        "answer": true,
+        "explanation": "Catholicism, like all of Christianity, teaches monotheism — belief in one God, understood as the Trinity of Father, Son, and Holy Spirit."
       },
       {
         "id": "g6-rel-11",
         "type": "tf",
         "question": "Priests in the Catholic Church are able to celebrate Mass and administer most of the sacraments.",
-        "answer": true
+        "answer": true,
+        "explanation": "Ordained priests are able to celebrate Mass and administer most of the sacraments, such as Baptism, Reconciliation, and Anointing of the Sick."
       },
       {
         "id": "g6-rel-12",
         "type": "tf",
         "question": "The Bible is divided into two main parts: the Old Testament and the New Testament.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Bible is organized into two main sections: the Old Testament (before Christ) and the New Testament (about Christ and the early Church)."
       },
       {
         "id": "g6-rel-13",
@@ -2464,7 +2716,8 @@
         "question": "The season of the liturgical year that celebrates the birth of Jesus is called ______.",
         "answer": [
           "christmas"
-        ]
+        ],
+        "explanation": "Christmas is the liturgical season and holy day that celebrates the birth of Jesus Christ."
       },
       {
         "id": "g6-rel-14",
@@ -2472,7 +2725,8 @@
         "question": "The place Catholics believe faithful souls go to be with God forever after death is called ______.",
         "answer": [
           "heaven"
-        ]
+        ],
+        "explanation": "Heaven is the eternal place of joy and union with God that Catholics believe faithful souls reach after death."
       },
       {
         "id": "g6-rel-15",
@@ -2480,7 +2734,8 @@
         "question": "The holy day on which Catholics celebrate Jesus rising from the dead is called ______.",
         "answer": [
           "easter"
-        ]
+        ],
+        "explanation": "Easter is the most important Catholic holy day, celebrating Jesus rising from the dead three days after his crucifixion."
       },
       {
         "id": "g6-rel-16",
@@ -2492,7 +2747,8 @@
           "7",
           "8"
         ],
-        "answer": "7"
+        "answer": "7",
+        "explanation": "The Catholic Church recognizes seven Sacraments: Baptism, Confirmation, Eucharist, Reconciliation, Anointing of the Sick, Holy Orders, and Matrimony."
       },
       {
         "id": "g6-rel-17",
@@ -2504,7 +2760,8 @@
           "Confirmation",
           "Reconciliation"
         ],
-        "answer": "First Holy Communion"
+        "answer": "First Holy Communion",
+        "explanation": "First Holy Communion is the sacrament in which a Catholic receives the Eucharist for the very first time, usually around age 7 or 8."
       },
       {
         "id": "g6-rel-18",
@@ -2516,7 +2773,8 @@
           "Absolution",
           "Adoration"
         ],
-        "answer": "Transubstantiation"
+        "answer": "Transubstantiation",
+        "explanation": "Transubstantiation is the Church's term for the belief that the bread and wine truly become the Body and Blood of Christ during Mass, while still appearing as bread and wine."
       },
       {
         "id": "g6-rel-19",
@@ -2528,7 +2786,8 @@
           "Anointing of the Sick",
           "Holy Orders"
         ],
-        "answer": "Reconciliation"
+        "answer": "Reconciliation",
+        "explanation": "Reconciliation, also called Confession or Penance, is the sacrament in which a Catholic confesses sins to a priest and receives forgiveness."
       },
       {
         "id": "g6-rel-20",
@@ -2540,7 +2799,8 @@
           "Saint John",
           "Saint Matthew"
         ],
-        "answer": "Saint Peter"
+        "answer": "Saint Peter",
+        "explanation": "Saint Peter, one of Jesus's twelve apostles, is considered the first Pope of the Catholic Church."
       },
       {
         "id": "g6-rel-21",
@@ -2552,7 +2812,8 @@
           "10",
           "12"
         ],
-        "answer": "10"
+        "answer": "10",
+        "explanation": "God gave Moses the Ten Commandments on Mount Sinai as a moral guide for the Israelites."
       },
       {
         "id": "g6-rel-22",
@@ -2564,7 +2825,8 @@
           "Luke",
           "John"
         ],
-        "answer": "Luke"
+        "answer": "Luke",
+        "explanation": "The Gospel of Luke is traditionally attributed to Luke, a physician who traveled as a companion of Saint Paul."
       },
       {
         "id": "g6-rel-23",
@@ -2576,31 +2838,36 @@
           "Ascension",
           "Epiphany"
         ],
-        "answer": "Pentecost"
+        "answer": "Pentecost",
+        "explanation": "Pentecost celebrates the day the Holy Spirit descended upon the Apostles, giving them courage to spread the Christian faith."
       },
       {
         "id": "g6-rel-24",
         "type": "tf",
         "question": "The Catholic Church teaches that there are Seven Sacraments.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Catholic Church teaches that there are exactly seven sacraments, each marking an important moment of grace in a believer's life."
       },
       {
         "id": "g6-rel-25",
         "type": "tf",
         "question": "Transubstantiation is the belief that the bread and wine at Mass become the actual Body and Blood of Christ while still appearing as bread and wine.",
-        "answer": true
+        "answer": true,
+        "explanation": "Transubstantiation means that although the bread and wine still look, taste, and feel the same, Catholics believe their substance truly becomes the Body and Blood of Christ."
       },
       {
         "id": "g6-rel-26",
         "type": "tf",
         "question": "The Ten Commandments were given to Moses on Mount Sinai.",
-        "answer": true
+        "answer": true,
+        "explanation": "According to the Bible, God gave Moses the Ten Commandments on Mount Sinai during the Israelites' journey out of Egypt."
       },
       {
         "id": "g6-rel-27",
         "type": "tf",
         "question": "Pentecost celebrates the birth of Jesus.",
-        "answer": false
+        "answer": false,
+        "explanation": "Pentecost celebrates the coming of the Holy Spirit upon the Apostles, not the birth of Jesus — that celebration is Christmas."
       },
       {
         "id": "g6-rel-28",
@@ -2608,7 +2875,8 @@
         "question": "The first book of the Bible, which tells the story of Creation, is called ______.",
         "answer": [
           "genesis"
-        ]
+        ],
+        "explanation": "Genesis, meaning 'origin' or 'beginning,' is the first book of the Bible and tells the story of Creation."
       },
       {
         "id": "g6-rel-29",
@@ -2616,7 +2884,8 @@
         "question": "The last book of the New Testament, which describes visions of the end times, is called the Book of ______.",
         "answer": [
           "revelation"
-        ]
+        ],
+        "explanation": "Revelation, the final book of the New Testament, contains visions about the end times and God's ultimate triumph."
       },
       {
         "id": "g6-rel-30",
@@ -2624,7 +2893,8 @@
         "question": "The Catholic prayer that begins \"Glory be to the Father, and to the Son, and to the Holy Spirit\" is called the ______.",
         "answer": [
           "glory be"
-        ]
+        ],
+        "explanation": "The 'Glory Be' (also called the Doxology) is a short prayer of praise to the Holy Trinity, often said after each decade of the Rosary."
       }
     ],
     "Spelling": [
@@ -2632,181 +2902,211 @@
         "id": "g6-spell-01",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "necessary"
+        "word": "necessary",
+        "explanation": "Remember: one Collar, two Sleeves — one 'c', two 's's. Ne-CES-sary."
       },
       {
         "id": "g6-spell-02",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "definitely"
+        "word": "definitely",
+        "explanation": "Remember 'finite' is hidden inside: defi-NITE-ly. Avoid the common mistake of writing 'definately' with an 'a'."
       },
       {
         "id": "g6-spell-03",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "conscience"
+        "word": "conscience",
+        "explanation": "Break it down as con-science — your conscience is like your inner 'science' of right and wrong, and it shares the 'sci' spelling with the word science."
       },
       {
         "id": "g6-spell-04",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "environment"
+        "word": "environment",
+        "explanation": "Remember there's an 'iron' hiding in the middle: env-IRON-ment. Don't forget the 'n' before 'ment'."
       },
       {
         "id": "g6-spell-05",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "embarrass"
+        "word": "embarrass",
+        "explanation": "Double letters twice: double 'r' and double 's' — em-BARR-ASS. Being embarrassed is doubly uncomfortable!"
       },
       {
         "id": "g6-spell-06",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "rhythm"
+        "word": "rhythm",
+        "explanation": "This word has no regular vowels at all, just 'y' acting as one — rh-y-thm. Try sounding it out slowly: RH-Y-THM."
       },
       {
         "id": "g6-spell-07",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "separate"
+        "word": "separate",
+        "explanation": "Remember there's 'a rat' in the middle: sep-A-RAT-e, not sep-e-rate."
       },
       {
         "id": "g6-spell-08",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "occurrence"
+        "word": "occurrence",
+        "explanation": "Double the 'c' and double the 'r': oc-CUR-RENCE. Think 'occur' plus 'rence'."
       },
       {
         "id": "g6-spell-09",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "privilege"
+        "word": "privilege",
+        "explanation": "Remember there's no 'd' — it's not 'priviledge.' Break it into pri-vil-ege, ending in -lege like the word 'college'."
       },
       {
         "id": "g6-spell-10",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "maintenance"
+        "word": "maintenance",
+        "explanation": "Think of the hidden word 'ten': main-TEN-ance. It comes from 'maintain' but changes the 'ai' to 'e' before -nance."
       },
       {
         "id": "g6-spell-11",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "acquire"
+        "word": "acquire",
+        "explanation": "Remember the silent 'c' after 'a': ac-quire. Many words with the 'kw' sound from Latin roots use 'cqu,' like 'acquaint'."
       },
       {
         "id": "g6-spell-12",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "business"
+        "word": "business",
+        "explanation": "Hidden inside is the word 'busy': busi-ness. 'Business' comes from being 'busy,' just with an added -ness."
       },
       {
         "id": "g6-spell-13",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "calendar"
+        "word": "calendar",
+        "explanation": "Remember it ends in -ar, not -er or -or: cal-en-DAR. Think 'A calendar has All the dAys'."
       },
       {
         "id": "g6-spell-14",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "category"
+        "word": "category",
+        "explanation": "Break it into four syllables: cat-e-go-ry. Remember there's a 'cat' hiding at the start."
       },
       {
         "id": "g6-spell-15",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "cemetery"
+        "word": "cemetery",
+        "explanation": "All three vowels in the middle are 'e's: cem-e-tery. Remember: three e's in a cemetery."
       },
       {
         "id": "g6-spell-16",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "committee"
+        "word": "committee",
+        "explanation": "Double letters three times: double 'm', double 't', double 'e' — com-MIT-TEE."
       },
       {
         "id": "g6-spell-17",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "conscientious"
+        "word": "conscientious",
+        "explanation": "This combines 'conscience' plus 'tious': con-sci-en-tious. Someone conscientious lets their conscience guide their careful actions."
       },
       {
         "id": "g6-spell-18",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "disappearance"
+        "word": "disappearance",
+        "explanation": "Break it down: dis-appear-ance. It's built from the word 'appear' with the prefix 'dis-' (opposite) and suffix '-ance'."
       },
       {
         "id": "g6-spell-19",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "eighth"
+        "word": "eighth",
+        "explanation": "Remember it's 'eight' plus 'h', with no extra letters: eigh-th. It keeps the silent 'gh' from 'eight'."
       },
       {
         "id": "g6-spell-20",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "exaggerate"
+        "word": "exaggerate",
+        "explanation": "Double the 'g': ex-AGG-erate. Think of it as adding an 'extra G' since exaggerating means adding extra to the truth."
       },
       {
         "id": "g6-spell-21",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "existence"
+        "word": "existence",
+        "explanation": "It ends in -ence, not -ance: exist-ENCE. Remember the base word 'exist' plus '-ence'."
       },
       {
         "id": "g6-spell-22",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "familiar"
+        "word": "familiar",
+        "explanation": "Remember 'family' is hidden at the start: famili-AR, not famil-IAR. Think of family members being familiar to you."
       },
       {
         "id": "g6-spell-23",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "fascinate"
+        "word": "fascinate",
+        "explanation": "Remember the silent 'c' after 'fas': fas-CIN-ate. Say each syllable clearly: FAS-CI-NATE."
       },
       {
         "id": "g6-spell-24",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "foreign"
+        "word": "foreign",
+        "explanation": "Breaks the usual 'i before e' rule — remember 'for a foreign land, put the e before the i': for-EIGN."
       },
       {
         "id": "g6-spell-25",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "fourth"
+        "word": "fourth",
+        "explanation": "Remember it comes from 'four' plus 'th,' keeping the 'u': four-th, unlike 'forty,' which drops the 'u'."
       },
       {
         "id": "g6-spell-26",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "government"
+        "word": "government",
+        "explanation": "Remember there's a hidden 'govern' plus 'ment,' and don't forget the silent 'n' before 'ment': govern-ment."
       },
       {
         "id": "g6-spell-27",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "grammar"
+        "word": "grammar",
+        "explanation": "Remember it ends in -ar, not -er: gram-MAR. Think: 'A grAmmAr book has two A's'."
       },
       {
         "id": "g6-spell-28",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "guarantee"
+        "word": "guarantee",
+        "explanation": "Remember the 'gua' at the start (like 'guard'): gua-ran-tee. It ends in double 'e', like 'tee' in golf."
       },
       {
         "id": "g6-spell-29",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "harass"
+        "word": "harass",
+        "explanation": "Only one 'r' but double 's': ha-RASS. Remember: one 'r' is enough to harass, but it takes two 's's."
       },
       {
         "id": "g6-spell-30",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "immediately"
+        "word": "immediately",
+        "explanation": "Double 'm', then 'immediate' plus '-ly': im-MED-iate-ly. 'Immediately' means right this instant, with no delay."
       }
     ]
   }

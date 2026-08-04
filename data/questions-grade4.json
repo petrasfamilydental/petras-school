@@ -12,7 +12,8 @@
           "48",
           "45"
         ],
-        "answer": "42"
+        "answer": "42",
+        "explanation": "6 x 7 means 6 groups of 7. You can also think of it as 6 x 5 + 6 x 2 = 30 + 12 = 42."
       },
       {
         "id": "g4-math-02",
@@ -24,7 +25,8 @@
           "6",
           "9"
         ],
-        "answer": "5"
+        "answer": "5",
+        "explanation": "Think: what number times 9 equals 45? Since 9 x 5 = 45, the answer is 5."
       },
       {
         "id": "g4-math-03",
@@ -36,7 +38,8 @@
           "185",
           "170"
         ],
-        "answer": "175"
+        "answer": "175",
+        "explanation": "Add the ones first: 8 + 7 = 15, so write 5 and carry the 1. Then add the tens: 2 + 4 + 1 = 7. That gives 175."
       },
       {
         "id": "g4-math-04",
@@ -48,7 +51,8 @@
           "64",
           "56"
         ],
-        "answer": "54"
+        "answer": "54",
+        "explanation": "Break it apart: 90 - 36 is the same as 90 - 30 - 6 = 60 - 6 = 54."
       },
       {
         "id": "g4-math-05",
@@ -60,7 +64,8 @@
           "3/8",
           "1/5"
         ],
-        "answer": "2/4"
+        "answer": "2/4",
+        "explanation": "2/4 means 2 out of 4 equal parts. That's the same amount as 1 out of 2 parts, which is one half."
       },
       {
         "id": "g4-math-06",
@@ -72,7 +77,8 @@
           "3:12",
           "12:15"
         ],
-        "answer": "3:00"
+        "answer": "3:00",
+        "explanation": "When the minute hand points straight to the 12, that means it's exactly on the hour, so the time is 3:00."
       },
       {
         "id": "g4-math-07",
@@ -84,7 +90,8 @@
           "7",
           "8"
         ],
-        "answer": "6"
+        "answer": "6",
+        "explanation": "'Hex' means six, so a hexagon always has 6 sides."
       },
       {
         "id": "g4-math-08",
@@ -96,31 +103,36 @@
           "75 cents",
           "80 cents"
         ],
-        "answer": "75 cents"
+        "answer": "75 cents",
+        "explanation": "Each quarter is worth 25 cents, so 3 quarters equal 25 + 25 + 25 = 75 cents."
       },
       {
         "id": "g4-math-09",
         "type": "tf",
         "question": "An even number can always be divided evenly by 2.",
-        "answer": true
+        "answer": true,
+        "explanation": "That's exactly what makes a number even — it can always be split into two equal groups with nothing left over."
       },
       {
         "id": "g4-math-10",
         "type": "tf",
         "question": "A triangle has four sides.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Tri' means three, so a triangle always has exactly 3 sides, never 4."
       },
       {
         "id": "g4-math-11",
         "type": "tf",
         "question": "100 cents equal one dollar.",
-        "answer": true
+        "answer": true,
+        "explanation": "Just like 100 pennies make one dollar, 100 cents also equal $1.00."
       },
       {
         "id": "g4-math-12",
         "type": "tf",
         "question": "7 x 8 = 54.",
-        "answer": false
+        "answer": false,
+        "explanation": "7 x 8 actually equals 56, not 54. Try counting by 7s eight times: 7, 14, 21, 28, 35, 42, 49, 56."
       },
       {
         "id": "g4-math-13",
@@ -128,7 +140,8 @@
         "question": "What is 9 x 6?",
         "answer": [
           "54"
-        ]
+        ],
+        "explanation": "9 x 6 is the same as 6 x 9. Try 9 x 5 = 45, then add one more 9: 45 + 9 = 54."
       },
       {
         "id": "g4-math-14",
@@ -136,7 +149,8 @@
         "question": "What is the perimeter of a square with sides that are each 4 inches long?",
         "answer": [
           "16"
-        ]
+        ],
+        "explanation": "Perimeter means adding up all the sides. A square has 4 equal sides, so 4 + 4 + 4 + 4 = 16 inches."
       },
       {
         "id": "g4-math-15",
@@ -144,7 +158,8 @@
         "question": "What is half of 20?",
         "answer": [
           "10"
-        ]
+        ],
+        "explanation": "Half means splitting into 2 equal parts, so you divide by 2. 20 divided by 2 is 10."
       },
       {
         "id": "g4-math-16",
@@ -156,7 +171,8 @@
           "81",
           "64"
         ],
-        "answer": "72"
+        "answer": "72",
+        "explanation": "8 x 9 is one less group of 8 than 8 x 10. Since 8 x 10 = 80, subtract one more 8: 80 - 8 = 72."
       },
       {
         "id": "g4-math-17",
@@ -168,7 +184,8 @@
           "8",
           "9"
         ],
-        "answer": "8"
+        "answer": "8",
+        "explanation": "Think: what number times 7 equals 56? Since 7 x 8 = 56, the answer is 8."
       },
       {
         "id": "g4-math-18",
@@ -180,7 +197,8 @@
           "402",
           "412"
         ],
-        "answer": "392"
+        "answer": "392",
+        "explanation": "Add the ones: 4 + 8 = 12, write 2, carry 1. Add the tens: 3 + 5 + 1 = 9. Add the hundreds: 2 + 1 = 3. That's 392."
       },
       {
         "id": "g4-math-19",
@@ -192,7 +210,8 @@
           "235",
           "245"
         ],
-        "answer": "225"
+        "answer": "225",
+        "explanation": "Break it apart: 500 - 275 is the same as 500 - 200 = 300, then 300 - 75 = 225."
       },
       {
         "id": "g4-math-20",
@@ -204,7 +223,8 @@
           "3/4",
           "2/3"
         ],
-        "answer": "2/8"
+        "answer": "2/8",
+        "explanation": "2/8 can be simplified by dividing the top and bottom both by 2: 2 ÷ 2 = 1 and 8 ÷ 2 = 4, giving 1/4."
       },
       {
         "id": "g4-math-21",
@@ -216,7 +236,8 @@
           "7:12",
           "12:00"
         ],
-        "answer": "7:00"
+        "answer": "7:00",
+        "explanation": "When the minute hand points straight to the 12, the time is exactly on the hour, so it's 7:00."
       },
       {
         "id": "g4-math-22",
@@ -228,7 +249,8 @@
           "8",
           "9"
         ],
-        "answer": "8"
+        "answer": "8",
+        "explanation": "'Oct' means eight, just like an octopus has eight legs — an octagon has 8 sides."
       },
       {
         "id": "g4-math-23",
@@ -240,31 +262,36 @@
           "55 cents",
           "60 cents"
         ],
-        "answer": "55 cents"
+        "answer": "55 cents",
+        "explanation": "4 dimes are worth 4 x 10 = 40 cents, and 3 nickels are worth 3 x 5 = 15 cents. Together that's 40 + 15 = 55 cents."
       },
       {
         "id": "g4-math-24",
         "type": "tf",
         "question": "Any number multiplied by zero equals zero.",
-        "answer": true
+        "answer": true,
+        "explanation": "Multiplying by zero always gives zero, because you end up with zero groups of that number."
       },
       {
         "id": "g4-math-25",
         "type": "tf",
         "question": "9 x 9 = 81.",
-        "answer": true
+        "answer": true,
+        "explanation": "9 x 9 = 81. A quick trick: 10 x 9 = 90, then subtract one more 9 to get 81."
       },
       {
         "id": "g4-math-26",
         "type": "tf",
         "question": "A rectangle always has 4 right angles.",
-        "answer": true
+        "answer": true,
+        "explanation": "By definition, a rectangle always has four square (90-degree) corners."
       },
       {
         "id": "g4-math-27",
         "type": "tf",
         "question": "One quarter is worth 20 cents.",
-        "answer": false
+        "answer": false,
+        "explanation": "A quarter is actually worth 25 cents, not 20 — that's why 4 quarters make a dollar."
       },
       {
         "id": "g4-math-28",
@@ -272,7 +299,8 @@
         "question": "What is 9 x 8?",
         "answer": [
           "72"
-        ]
+        ],
+        "explanation": "9 x 8 is the same as 10 x 8 minus one more 8: 80 - 8 = 72."
       },
       {
         "id": "g4-math-29",
@@ -280,7 +308,8 @@
         "question": "What is 144 ÷ 12?",
         "answer": [
           "12"
-        ]
+        ],
+        "explanation": "Think: what number times 12 equals 144? Since 12 x 12 = 144, the answer is 12."
       },
       {
         "id": "g4-math-30",
@@ -288,7 +317,8 @@
         "question": "How many minutes are in one hour?",
         "answer": [
           "60"
-        ]
+        ],
+        "explanation": "There are always 60 minutes in one hour — that's why a clock face has 60 little tick marks around it."
       }
     ],
     "Reading & Language Arts": [
@@ -302,7 +332,8 @@
           "The name of the author",
           "The number of pages in the book"
         ],
-        "answer": "The most important point the author wants you to understand"
+        "answer": "The most important point the author wants you to understand",
+        "explanation": "The main idea is the big, most important point the author wants you to take away, not a small detail."
       },
       {
         "id": "g4-read-02",
@@ -314,7 +345,8 @@
           "Plot",
           "Theme"
         ],
-        "answer": "Character"
+        "answer": "Character",
+        "explanation": "A character is whoever (or whatever) the story is about — a person, animal, or even a talking object."
       },
       {
         "id": "g4-read-03",
@@ -326,7 +358,8 @@
           "Plot",
           "Climax"
         ],
-        "answer": "Setting"
+        "answer": "Setting",
+        "explanation": "Setting tells you where and when the story happens, like 'a castle long ago.'"
       },
       {
         "id": "g4-read-04",
@@ -338,7 +371,8 @@
           "Question",
           "Rhyme"
         ],
-        "answer": "Simile"
+        "answer": "Simile",
+        "explanation": "This sentence uses the word 'as' to compare a smile to the sun, which makes it a simile."
       },
       {
         "id": "g4-read-05",
@@ -350,7 +384,8 @@
           "Character",
           "Genre"
         ],
-        "answer": "Sequence of events"
+        "answer": "Sequence of events",
+        "explanation": "Sequence means the order that things happen in a story: first, next, then, and last."
       },
       {
         "id": "g4-read-06",
@@ -362,7 +397,8 @@
           "Grammar rules",
           "Punctuation only"
         ],
-        "answer": "Description"
+        "answer": "Description",
+        "explanation": "Good description uses details about sights, sounds, and feelings so the reader can imagine being there."
       },
       {
         "id": "g4-read-07",
@@ -374,7 +410,8 @@
           "Biography",
           "Newspaper"
         ],
-        "answer": "Fiction"
+        "answer": "Fiction",
+        "explanation": "'Fiction' comes from a word meaning 'made up' — it's a story created from the author's imagination."
       },
       {
         "id": "g4-read-08",
@@ -386,31 +423,36 @@
           "Nonfiction",
           "Fairy tale"
         ],
-        "answer": "Nonfiction"
+        "answer": "Nonfiction",
+        "explanation": "'Nonfiction' means 'not fiction' — it's writing about real people, places, and true facts."
       },
       {
         "id": "g4-read-09",
         "type": "tf",
         "question": "The plot of a story is what happens in the story, from beginning to end.",
-        "answer": true
+        "answer": true,
+        "explanation": "That's the definition of plot: the full chain of events in a story from beginning to end."
       },
       {
         "id": "g4-read-10",
         "type": "tf",
         "question": "A character can only be a person, never an animal.",
-        "answer": false
+        "answer": false,
+        "explanation": "Characters can be animals, robots, or objects too — not just people. Think of talking animals in fables!"
       },
       {
         "id": "g4-read-11",
         "type": "tf",
         "question": "Guessing what will happen next in a story using clues is called making a prediction.",
-        "answer": true
+        "answer": true,
+        "explanation": "Making a prediction means using clues from the story so far to guess what will happen next."
       },
       {
         "id": "g4-read-12",
         "type": "tf",
         "question": "A rhyme is when two words have completely different sounds.",
-        "answer": false
+        "answer": false,
+        "explanation": "Rhyming words actually sound alike at the end, like 'cat' and 'hat' — not different sounds."
       },
       {
         "id": "g4-read-13",
@@ -419,7 +461,8 @@
         "answer": [
           "problem",
           "conflict"
-        ]
+        ],
+        "explanation": "The conflict is the problem a character faces — it's what makes the story interesting and drives it forward."
       },
       {
         "id": "g4-read-14",
@@ -427,7 +470,8 @@
         "question": "A word that means the same as another word is called a ______.",
         "answer": [
           "synonym"
-        ]
+        ],
+        "explanation": "A synonym is a word that means almost the same thing as another word, like 'happy' and 'glad.'"
       },
       {
         "id": "g4-read-15",
@@ -436,7 +480,8 @@
         "answer": [
           "resolution",
           "ending"
-        ]
+        ],
+        "explanation": "The resolution happens near the end of a story, when the main problem finally gets solved."
       },
       {
         "id": "g4-read-16",
@@ -448,7 +493,8 @@
           "Rhyme",
           "Fact"
         ],
-        "answer": "Simile"
+        "answer": "Simile",
+        "explanation": "A simile compares two different things using the words 'like' or 'as.'"
       },
       {
         "id": "g4-read-17",
@@ -460,7 +506,8 @@
           "Question",
           "Sequence"
         ],
-        "answer": "Simile"
+        "answer": "Simile",
+        "explanation": "This sentence compares the wind to a wolf using the word 'like,' so it's a simile."
       },
       {
         "id": "g4-read-18",
@@ -472,7 +519,8 @@
           "Second person",
           "No person"
         ],
-        "answer": "First person"
+        "answer": "First person",
+        "explanation": "When a narrator uses 'I' to tell their own story, that's called first person point of view."
       },
       {
         "id": "g4-read-19",
@@ -484,7 +532,8 @@
           "Second person",
           "Fourth person"
         ],
-        "answer": "Third person"
+        "answer": "Third person",
+        "explanation": "When a story is told using 'he' or 'she' about a character, that's called third person point of view."
       },
       {
         "id": "g4-read-20",
@@ -496,7 +545,8 @@
           "Character",
           "Plot"
         ],
-        "answer": "Theme"
+        "answer": "Theme",
+        "explanation": "The theme is the lesson or big idea a story teaches, like 'be kind' or 'never give up.'"
       },
       {
         "id": "g4-read-21",
@@ -508,7 +558,8 @@
           "Math words",
           "Silent words"
         ],
-        "answer": "Descriptive words"
+        "answer": "Descriptive words",
+        "explanation": "Words describing how something looks, sounds, feels, tastes, or smells are descriptive words — they help paint a picture in your mind."
       },
       {
         "id": "g4-read-22",
@@ -520,7 +571,8 @@
           "Fable",
           "Poem"
         ],
-        "answer": "Biography"
+        "answer": "Biography",
+        "explanation": "A biography is the true story of someone's life written by another person, not by that person themselves."
       },
       {
         "id": "g4-read-23",
@@ -532,31 +584,36 @@
           "Biography",
           "Recipe"
         ],
-        "answer": "Fable"
+        "answer": "Fable",
+        "explanation": "A fable is a short story, often starring talking animals, that teaches a moral lesson."
       },
       {
         "id": "g4-read-24",
         "type": "tf",
         "question": "A summary should include every single detail from the story.",
-        "answer": false
+        "answer": false,
+        "explanation": "A good summary picks out only the most important parts of a story, not every tiny detail."
       },
       {
         "id": "g4-read-25",
         "type": "tf",
         "question": "Nonfiction books are based on facts and real events.",
-        "answer": true
+        "answer": true,
+        "explanation": "Nonfiction is writing that is based on facts and real events, not made up."
       },
       {
         "id": "g4-read-26",
         "type": "tf",
         "question": "The setting of a story can be a real or made-up place.",
-        "answer": true
+        "answer": true,
+        "explanation": "A setting can be a real place, like New York City, or an imaginary one, like a magical kingdom."
       },
       {
         "id": "g4-read-27",
         "type": "tf",
         "question": "A simile always uses the word \"like\" or \"as.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "A simile is a comparison that uses the word 'like' or 'as' to connect two things."
       },
       {
         "id": "g4-read-28",
@@ -564,7 +621,8 @@
         "question": "A story with talking animals that teaches a lesson is called a ______.",
         "answer": [
           "fable"
-        ]
+        ],
+        "explanation": "A story that stars talking animals and teaches a lesson is called a fable."
       },
       {
         "id": "g4-read-29",
@@ -573,7 +631,8 @@
         "answer": [
           "theme",
           "moral"
-        ]
+        ],
+        "explanation": "The message or lesson a story teaches is called the theme (sometimes called the moral)."
       },
       {
         "id": "g4-read-30",
@@ -581,7 +640,8 @@
         "question": "The most exciting part of a story is called the ______.",
         "answer": [
           "climax"
-        ]
+        ],
+        "explanation": "The climax is the most thrilling, tense moment in the story, right before the problem gets solved."
       }
     ],
     "Science": [
@@ -595,7 +655,8 @@
           "Dog",
           "Fish"
         ],
-        "answer": "Dog"
+        "answer": "Dog",
+        "explanation": "Mammals have fur or hair and feed their babies milk. A dog fits that description, but snakes, frogs, and fish don't."
       },
       {
         "id": "g4-sci-02",
@@ -607,7 +668,8 @@
           "Only sand",
           "Only ice"
         ],
-        "answer": "Sunlight, water, and soil"
+        "answer": "Sunlight, water, and soil",
+        "explanation": "Plants need sunlight for energy, water to drink, and soil for nutrients and a place for roots to grip."
       },
       {
         "id": "g4-sci-03",
@@ -619,7 +681,8 @@
           "Vapor",
           "Gas"
         ],
-        "answer": "Ice"
+        "answer": "Ice",
+        "explanation": "When water gets cold enough to freeze solid, it turns into ice."
       },
       {
         "id": "g4-sci-04",
@@ -631,7 +694,8 @@
           "Hearing",
           "Taste"
         ],
-        "answer": "Hearing"
+        "answer": "Hearing",
+        "explanation": "Your ears let you use the sense of hearing to notice sounds around you."
       },
       {
         "id": "g4-sci-05",
@@ -643,7 +707,8 @@
           "Flower",
           "Stem"
         ],
-        "answer": "Roots"
+        "answer": "Roots",
+        "explanation": "Roots grow underground and soak up water like a straw, sending it up through the rest of the plant."
       },
       {
         "id": "g4-sci-06",
@@ -655,7 +720,8 @@
           "Evaporation",
           "Condensation"
         ],
-        "answer": "Evaporation"
+        "answer": "Evaporation",
+        "explanation": "Evaporation happens when heat turns liquid water into an invisible gas called water vapor."
       },
       {
         "id": "g4-sci-07",
@@ -667,7 +733,8 @@
           "Bird",
           "Horse"
         ],
-        "answer": "Bird"
+        "answer": "Bird",
+        "explanation": "Birds hatch from eggs, while dogs, cats, and horses are born live, already looking like mini versions of their parents."
       },
       {
         "id": "g4-sci-08",
@@ -679,31 +746,36 @@
           "Spring",
           "Winter again"
         ],
-        "answer": "Spring"
+        "answer": "Spring",
+        "explanation": "The seasons go winter, spring, summer, fall — so spring always comes right after winter."
       },
       {
         "id": "g4-sci-09",
         "type": "tf",
         "question": "Fish breathe using gills.",
-        "answer": true
+        "answer": true,
+        "explanation": "Gills let fish pull oxygen out of water, the same way your lungs pull oxygen out of the air."
       },
       {
         "id": "g4-sci-10",
         "type": "tf",
         "question": "The Sun is a planet.",
-        "answer": false
+        "answer": false,
+        "explanation": "The Sun is actually a star — it makes its own light and heat! Planets, like Earth, orbit around stars."
       },
       {
         "id": "g4-sci-11",
         "type": "tf",
         "question": "Solid, liquid, and gas are all states of matter.",
-        "answer": true
+        "answer": true,
+        "explanation": "Almost everything around us is a solid, liquid, or gas — these are the three common states of matter."
       },
       {
         "id": "g4-sci-12",
         "type": "tf",
         "question": "Plants make their own food.",
-        "answer": true
+        "answer": true,
+        "explanation": "Plants use sunlight, water, and air to make their own food through a process called photosynthesis."
       },
       {
         "id": "g4-sci-13",
@@ -711,7 +783,8 @@
         "question": "The process of a caterpillar turning into a butterfly is called ______.",
         "answer": [
           "metamorphosis"
-        ]
+        ],
+        "explanation": "Metamorphosis is the big word for a dramatic change in body shape, like a caterpillar turning into a butterfly."
       },
       {
         "id": "g4-sci-14",
@@ -719,7 +792,8 @@
         "question": "The star at the center of our solar system is the ______.",
         "answer": [
           "sun"
-        ]
+        ],
+        "explanation": "The Sun is the star at the very center of our solar system, and every planet orbits around it."
       },
       {
         "id": "g4-sci-15",
@@ -727,7 +801,8 @@
         "question": "Animals that only eat plants are called ______.",
         "answer": [
           "herbivores"
-        ]
+        ],
+        "explanation": "'Herb' relates to plants, so herbivores are animals that eat only plants."
       },
       {
         "id": "g4-sci-16",
@@ -739,7 +814,8 @@
           "Omnivore",
           "Producer"
         ],
-        "answer": "Carnivore"
+        "answer": "Carnivore",
+        "explanation": "Carnivores eat only meat — think of predators like lions, which are carnivorous hunters."
       },
       {
         "id": "g4-sci-17",
@@ -751,7 +827,8 @@
           "Omnivore",
           "Decomposer"
         ],
-        "answer": "Omnivore"
+        "answer": "Omnivore",
+        "explanation": "'Omni' means 'all,' so omnivores eat everything — both plants and meat."
       },
       {
         "id": "g4-sci-18",
@@ -763,7 +840,8 @@
           "Gas",
           "Energy"
         ],
-        "answer": "Energy"
+        "answer": "Energy",
+        "explanation": "Energy isn't a form of matter at all — solid, liquid, and gas are the three common states of matter."
       },
       {
         "id": "g4-sci-19",
@@ -775,7 +853,8 @@
           "Freezing",
           "Melting"
         ],
-        "answer": "Condensation"
+        "answer": "Condensation",
+        "explanation": "Condensation happens when a gas cools down and turns back into a liquid, like dew forming on grass."
       },
       {
         "id": "g4-sci-20",
@@ -787,7 +866,8 @@
           "Boiling",
           "Evaporating"
         ],
-        "answer": "Freezing"
+        "answer": "Freezing",
+        "explanation": "Freezing is when a liquid gets cold enough to turn into a solid."
       },
       {
         "id": "g4-sci-21",
@@ -799,7 +879,8 @@
           "Inclined plane",
           "Pulley"
         ],
-        "answer": "Inclined plane"
+        "answer": "Inclined plane",
+        "explanation": "An inclined plane is just a fancy science name for a ramp, which makes lifting or moving things easier."
       },
       {
         "id": "g4-sci-22",
@@ -811,7 +892,8 @@
           "Wedge",
           "Lever"
         ],
-        "answer": "Pulley"
+        "answer": "Pulley",
+        "explanation": "A pulley uses a wheel and a rope to change the direction of a pull, making it easier to lift heavy things."
       },
       {
         "id": "g4-sci-23",
@@ -823,31 +905,36 @@
           "Rotation",
           "Eclipse"
         ],
-        "answer": "Orbit"
+        "answer": "Orbit",
+        "explanation": "Orbit is the curved path a planet travels as it circles around the Sun."
       },
       {
         "id": "g4-sci-24",
         "type": "tf",
         "question": "A magnet can attract objects made of iron.",
-        "answer": true
+        "answer": true,
+        "explanation": "Magnets pull on certain metals, like iron, because of their invisible magnetic force."
       },
       {
         "id": "g4-sci-25",
         "type": "tf",
         "question": "Sound cannot travel through water.",
-        "answer": false
+        "answer": false,
+        "explanation": "Sound actually travels very well through water — even better than it does through air."
       },
       {
         "id": "g4-sci-26",
         "type": "tf",
         "question": "The Moon is a star.",
-        "answer": false
+        "answer": false,
+        "explanation": "The Moon is not a star — it's a rocky object that orbits Earth and doesn't make its own light."
       },
       {
         "id": "g4-sci-27",
         "type": "tf",
         "question": "All animals are either mammals or reptiles.",
-        "answer": false
+        "answer": false,
+        "explanation": "There are many other animal groups too, like birds, fish, amphibians, and insects — not just mammals and reptiles."
       },
       {
         "id": "g4-sci-28",
@@ -855,7 +942,8 @@
         "question": "The process of a plant making food using sunlight is called ______.",
         "answer": [
           "photosynthesis"
-        ]
+        ],
+        "explanation": "Photosynthesis is how plants use sunlight to turn water and air into food and oxygen."
       },
       {
         "id": "g4-sci-29",
@@ -863,7 +951,8 @@
         "question": "An animal that eats only plants is called a ______.",
         "answer": [
           "herbivore"
-        ]
+        ],
+        "explanation": "An animal that eats only plants is called a herbivore."
       },
       {
         "id": "g4-sci-30",
@@ -871,7 +960,8 @@
         "question": "An animal that eats only meat is called a ______.",
         "answer": [
           "carnivore"
-        ]
+        ],
+        "explanation": "An animal that eats only meat is called a carnivore."
       }
     ],
     "Social Studies & History": [
@@ -885,7 +975,8 @@
           "Abraham Lincoln",
           "John Adams"
         ],
-        "answer": "George Washington"
+        "answer": "George Washington",
+        "explanation": "George Washington led the American army during the Revolution and became the first President in 1789."
       },
       {
         "id": "g4-hist-02",
@@ -897,7 +988,8 @@
           "Halloween",
           "Memorial Day"
         ],
-        "answer": "Thanksgiving"
+        "answer": "Thanksgiving",
+        "explanation": "Thanksgiving celebrates the harvest feast the Pilgrims shared with Native Americans back in 1621."
       },
       {
         "id": "g4-hist-03",
@@ -909,7 +1001,8 @@
           "A map",
           "A calendar"
         ],
-        "answer": "The Bill of Rights"
+        "answer": "The Bill of Rights",
+        "explanation": "The Bill of Rights lists important freedoms, like speech and religion, that are protected for U.S. citizens."
       },
       {
         "id": "g4-hist-04",
@@ -921,7 +1014,8 @@
           "Mayor",
           "Senator"
         ],
-        "answer": "Mayor"
+        "answer": "Mayor",
+        "explanation": "A mayor is the elected leader in charge of running a city."
       },
       {
         "id": "g4-hist-05",
@@ -933,7 +1027,8 @@
           "Visitor",
           "Stranger"
         ],
-        "answer": "Community helper"
+        "answer": "Community helper",
+        "explanation": "People like police officers and firefighters who help keep neighborhoods safe are called community helpers."
       },
       {
         "id": "g4-hist-06",
@@ -945,7 +1040,8 @@
           "Los Angeles",
           "Chicago"
         ],
-        "answer": "Washington, D.C."
+        "answer": "Washington, D.C.",
+        "explanation": "Washington, D.C. was specially built to be the nation's capital, where the President and Congress work."
       },
       {
         "id": "g4-hist-07",
@@ -957,7 +1053,8 @@
           "The first day of winter",
           "A new year"
         ],
-        "answer": "Independence Day"
+        "answer": "Independence Day",
+        "explanation": "July 4th celebrates the day in 1776 when America declared its independence from Britain."
       },
       {
         "id": "g4-hist-08",
@@ -969,31 +1066,36 @@
           "President",
           "Principal"
         ],
-        "answer": "President"
+        "answer": "President",
+        "explanation": "The President is the elected leader of the entire United States, not just one city or state."
       },
       {
         "id": "g4-hist-09",
         "type": "tf",
         "question": "Native Americans were the first people to live in America.",
-        "answer": true
+        "answer": true,
+        "explanation": "Native American peoples lived across the land for thousands of years before European settlers arrived."
       },
       {
         "id": "g4-hist-10",
         "type": "tf",
         "question": "A map usually shows north at the top.",
-        "answer": true
+        "answer": true,
+        "explanation": "By convention, mapmakers almost always draw north at the top of a map."
       },
       {
         "id": "g4-hist-11",
         "type": "tf",
         "question": "A globe is a flat picture of the Earth.",
-        "answer": false
+        "answer": false,
+        "explanation": "A globe is actually a round model of the Earth, not flat like a paper map."
       },
       {
         "id": "g4-hist-12",
         "type": "tf",
         "question": "The American flag has 50 stars, one for each state.",
-        "answer": true
+        "answer": true,
+        "explanation": "Each of the 50 stars on the American flag stands for one of the 50 states."
       },
       {
         "id": "g4-hist-13",
@@ -1001,7 +1103,8 @@
         "question": "The compass direction that is opposite of North is ______.",
         "answer": [
           "south"
-        ]
+        ],
+        "explanation": "North and south are opposite directions on a compass, just like up and down."
       },
       {
         "id": "g4-hist-14",
@@ -1009,7 +1112,8 @@
         "question": "The compass direction that is opposite of East is ______.",
         "answer": [
           "west"
-        ]
+        ],
+        "explanation": "East and west are opposite directions on a compass, just like left and right."
       },
       {
         "id": "g4-hist-15",
@@ -1017,7 +1121,8 @@
         "question": "The leader of an entire state (like Texas or Ohio) is called the ______.",
         "answer": [
           "governor"
-        ]
+        ],
+        "explanation": "A governor is elected to lead an entire state, while a mayor only leads a city."
       },
       {
         "id": "g4-hist-16",
@@ -1029,7 +1134,8 @@
           "Benjamin Franklin",
           "John Adams"
         ],
-        "answer": "Thomas Jefferson"
+        "answer": "Thomas Jefferson",
+        "explanation": "Thomas Jefferson was the main author who wrote the Declaration of Independence in 1776."
       },
       {
         "id": "g4-hist-17",
@@ -1041,7 +1147,8 @@
           "The Titanic",
           "The Nina"
         ],
-        "answer": "The Mayflower"
+        "answer": "The Mayflower",
+        "explanation": "The Mayflower was the ship that carried the Pilgrims across the ocean to America in 1620."
       },
       {
         "id": "g4-hist-18",
@@ -1053,7 +1160,8 @@
           "The New World",
           "The Union"
         ],
-        "answer": "The Thirteen Colonies"
+        "answer": "The Thirteen Colonies",
+        "explanation": "The first 13 British colonies later became the first 13 states of the new United States."
       },
       {
         "id": "g4-hist-19",
@@ -1065,7 +1173,8 @@
           "Benjamin Franklin",
           "John Hancock"
         ],
-        "answer": "Paul Revere"
+        "answer": "Paul Revere",
+        "explanation": "Paul Revere rode through the night warning colonists that 'The British are coming!'"
       },
       {
         "id": "g4-hist-20",
@@ -1077,7 +1186,8 @@
           "World War I",
           "The Cold War"
         ],
-        "answer": "The American Revolution"
+        "answer": "The American Revolution",
+        "explanation": "The American Revolution was the war the colonists fought to win independence from Britain."
       },
       {
         "id": "g4-hist-21",
@@ -1089,7 +1199,8 @@
           "The Bill of Rights",
           "The Mayflower Compact"
         ],
-        "answer": "The Constitution"
+        "answer": "The Constitution",
+        "explanation": "The Constitution begins with 'We the People' because it explains how a government run by the people works."
       },
       {
         "id": "g4-hist-22",
@@ -1101,7 +1212,8 @@
           "Thomas Jefferson",
           "Theodore Roosevelt"
         ],
-        "answer": "Abraham Lincoln"
+        "answer": "Abraham Lincoln",
+        "explanation": "Abraham Lincoln served as President during the Civil War, from 1861 to 1865."
       },
       {
         "id": "g4-hist-23",
@@ -1113,31 +1225,36 @@
           "Judge",
           "Senator"
         ],
-        "answer": "Firefighter"
+        "answer": "Firefighter",
+        "explanation": "Firefighters are trained to put out fires and rescue people, keeping communities safe."
       },
       {
         "id": "g4-hist-24",
         "type": "tf",
         "question": "The United States declared independence from Great Britain.",
-        "answer": true
+        "answer": true,
+        "explanation": "In 1776, the American colonies declared themselves free and independent from British rule."
       },
       {
         "id": "g4-hist-25",
         "type": "tf",
         "question": "The President is elected by the citizens of the United States.",
-        "answer": true
+        "answer": true,
+        "explanation": "Citizens vote in elections to choose who becomes President — that's how the President is elected."
       },
       {
         "id": "g4-hist-26",
         "type": "tf",
         "question": "A mayor leads an entire country.",
-        "answer": false
+        "answer": false,
+        "explanation": "A mayor only leads a city — the President is the one who leads the whole country."
       },
       {
         "id": "g4-hist-27",
         "type": "tf",
         "question": "Voting is a way citizens can choose their leaders.",
-        "answer": true
+        "answer": true,
+        "explanation": "Voting lets citizens have a direct say in choosing the leaders who represent them."
       },
       {
         "id": "g4-hist-28",
@@ -1145,7 +1262,8 @@
         "question": "The document that declared America's freedom from Britain in 1776 is called the Declaration of ______.",
         "answer": [
           "independence"
-        ]
+        ],
+        "explanation": "The Declaration of Independence was the document announcing that the colonies were free from British rule."
       },
       {
         "id": "g4-hist-29",
@@ -1153,7 +1271,8 @@
         "question": "The first President of the United States was George ______.",
         "answer": [
           "washington"
-        ]
+        ],
+        "explanation": "George Washington was the first President of the United States, serving from 1789 to 1797."
       },
       {
         "id": "g4-hist-30",
@@ -1161,7 +1280,8 @@
         "question": "A person elected to lead a city is called the ______.",
         "answer": [
           "mayor"
-        ]
+        ],
+        "explanation": "A mayor is the elected leader in charge of a city."
       }
     ],
     "Geography": [
@@ -1175,7 +1295,8 @@
           "7",
           "8"
         ],
-        "answer": "7"
+        "answer": "7",
+        "explanation": "Earth has seven continents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia."
       },
       {
         "id": "g4-geo-02",
@@ -1187,7 +1308,8 @@
           "Indian Ocean",
           "Arctic Ocean"
         ],
-        "answer": "Pacific Ocean"
+        "answer": "Pacific Ocean",
+        "explanation": "The Pacific Ocean is so enormous it covers more area than all the continents put together."
       },
       {
         "id": "g4-geo-03",
@@ -1199,7 +1321,8 @@
           "Island",
           "Desert"
         ],
-        "answer": "Mountain"
+        "answer": "Mountain",
+        "explanation": "A mountain is a tall, rocky landform that rises much higher than the land around it."
       },
       {
         "id": "g4-geo-04",
@@ -1211,7 +1334,8 @@
           "Mountain",
           "Valley"
         ],
-        "answer": "Island"
+        "answer": "Island",
+        "explanation": "An island is a piece of land that has water all the way around it."
       },
       {
         "id": "g4-geo-05",
@@ -1223,7 +1347,8 @@
           "North America",
           "Africa"
         ],
-        "answer": "North America"
+        "answer": "North America",
+        "explanation": "The United States sits on the continent of North America."
       },
       {
         "id": "g4-geo-06",
@@ -1235,7 +1360,8 @@
           "Calculator",
           "Clock"
         ],
-        "answer": "Compass"
+        "answer": "Compass",
+        "explanation": "A compass has a needle that always points north, helping you figure out which direction you're facing."
       },
       {
         "id": "g4-geo-07",
@@ -1247,7 +1373,8 @@
           "Ocean",
           "Glacier"
         ],
-        "answer": "Desert"
+        "answer": "Desert",
+        "explanation": "A desert is defined by how little rain it gets, not just how hot it is — some deserts are even cold!"
       },
       {
         "id": "g4-geo-08",
@@ -1259,31 +1386,36 @@
           "Europe",
           "Australia"
         ],
-        "answer": "Asia"
+        "answer": "Asia",
+        "explanation": "Asia is the largest continent, both by land area and by the number of people who live there."
       },
       {
         "id": "g4-geo-09",
         "type": "tf",
         "question": "The United States has 50 states.",
-        "answer": true
+        "answer": true,
+        "explanation": "The United States is made up of 50 states."
       },
       {
         "id": "g4-geo-10",
         "type": "tf",
         "question": "A river is a large body of salty water.",
-        "answer": false
+        "answer": false,
+        "explanation": "Rivers are actually freshwater, not salty — it's oceans that are filled with salt water."
       },
       {
         "id": "g4-geo-11",
         "type": "tf",
         "question": "Antarctica is the coldest continent on Earth.",
-        "answer": true
+        "answer": true,
+        "explanation": "Antarctica sits at the South Pole and is covered in thick ice, making it the coldest continent on Earth."
       },
       {
         "id": "g4-geo-12",
         "type": "tf",
         "question": "There are five oceans on Earth.",
-        "answer": true
+        "answer": true,
+        "explanation": "Earth has five oceans: the Pacific, Atlantic, Indian, Southern, and Arctic."
       },
       {
         "id": "g4-geo-13",
@@ -1291,7 +1423,8 @@
         "question": "The low area of land between hills or mountains is called a ______.",
         "answer": [
           "valley"
-        ]
+        ],
+        "explanation": "A valley is the low land found between hills or mountains."
       },
       {
         "id": "g4-geo-14",
@@ -1299,7 +1432,8 @@
         "question": "The name of the continent where lions, giraffes, and elephants live in the wild is ______.",
         "answer": [
           "africa"
-        ]
+        ],
+        "explanation": "Africa is home to wild lions, giraffes, and elephants roaming across its grasslands."
       },
       {
         "id": "g4-geo-15",
@@ -1307,7 +1441,8 @@
         "question": "The frozen continent at the very bottom of the world is called ______.",
         "answer": [
           "antarctica"
-        ]
+        ],
+        "explanation": "Antarctica sits at the South Pole and is covered almost entirely in thick ice."
       },
       {
         "id": "g4-geo-16",
@@ -1319,7 +1454,8 @@
           "Indian Ocean",
           "Arctic Ocean"
         ],
-        "answer": "Atlantic Ocean"
+        "answer": "Atlantic Ocean",
+        "explanation": "The Atlantic Ocean lies between the Americas on one side and Europe and Africa on the other."
       },
       {
         "id": "g4-geo-17",
@@ -1331,7 +1467,8 @@
           "Los Angeles",
           "Chicago"
         ],
-        "answer": "Washington, D.C."
+        "answer": "Washington, D.C.",
+        "explanation": "Washington, D.C. was built specifically to be the capital city of the United States."
       },
       {
         "id": "g4-geo-18",
@@ -1343,7 +1480,8 @@
           "California",
           "Ohio"
         ],
-        "answer": "Florida"
+        "answer": "Florida",
+        "explanation": "Florida's warm, sunny weather all year long earned it the nickname the Sunshine State."
       },
       {
         "id": "g4-geo-19",
@@ -1355,7 +1493,8 @@
           "California",
           "Montana"
         ],
-        "answer": "Alaska"
+        "answer": "Alaska",
+        "explanation": "Even though it's far away from the other states, Alaska covers more land area than any other U.S. state."
       },
       {
         "id": "g4-geo-20",
@@ -1367,7 +1506,8 @@
           "Europe",
           "Africa"
         ],
-        "answer": "Australia"
+        "answer": "Australia",
+        "explanation": "Australia is the smallest continent — it's also the only continent that is just one single country."
       },
       {
         "id": "g4-geo-21",
@@ -1379,7 +1519,8 @@
           "Asia",
           "Europe"
         ],
-        "answer": "Antarctica"
+        "answer": "Antarctica",
+        "explanation": "Antarctica sits entirely in the far Southern Hemisphere and is covered in thick ice year-round."
       },
       {
         "id": "g4-geo-22",
@@ -1391,7 +1532,8 @@
           "Plateau",
           "Canyon"
         ],
-        "answer": "Isthmus"
+        "answer": "Isthmus",
+        "explanation": "An isthmus is a thin strip of land with water on both sides, connecting two bigger areas of land, like Panama."
       },
       {
         "id": "g4-geo-23",
@@ -1403,31 +1545,36 @@
           "Isthmus",
           "Plateau"
         ],
-        "answer": "Peninsula"
+        "answer": "Peninsula",
+        "explanation": "A peninsula is land that is surrounded by water on three sides, like the state of Florida."
       },
       {
         "id": "g4-geo-24",
         "type": "tf",
         "question": "The Pacific Ocean is the largest ocean on Earth.",
-        "answer": true
+        "answer": true,
+        "explanation": "The Pacific Ocean is the biggest ocean on Earth, covering about a third of the planet's surface."
       },
       {
         "id": "g4-geo-25",
         "type": "tf",
         "question": "Africa is a country.",
-        "answer": false
+        "answer": false,
+        "explanation": "Africa is actually a whole continent made up of 54 different countries, not one single country."
       },
       {
         "id": "g4-geo-26",
         "type": "tf",
         "question": "The equator divides the Earth into a Northern Hemisphere and a Southern Hemisphere.",
-        "answer": true
+        "answer": true,
+        "explanation": "The equator is an imaginary line circling the middle of the Earth, splitting it into northern and southern halves."
       },
       {
         "id": "g4-geo-27",
         "type": "tf",
         "question": "Mount Everest is the tallest mountain in the world.",
-        "answer": true
+        "answer": true,
+        "explanation": "Mount Everest, located in the Himalayas, is the tallest mountain above sea level on Earth."
       },
       {
         "id": "g4-geo-28",
@@ -1435,7 +1582,8 @@
         "question": "The name of the largest ocean on Earth is the ______ Ocean.",
         "answer": [
           "pacific"
-        ]
+        ],
+        "explanation": "The Pacific Ocean is the largest ocean on Earth."
       },
       {
         "id": "g4-geo-29",
@@ -1443,7 +1591,8 @@
         "question": "A narrow piece of land surrounded by water on three sides is called a ______.",
         "answer": [
           "peninsula"
-        ]
+        ],
+        "explanation": "A narrow piece of land with water on three sides is called a peninsula."
       },
       {
         "id": "g4-geo-30",
@@ -1451,7 +1600,8 @@
         "question": "The imaginary line that divides the Earth into northern and southern halves is called the ______.",
         "answer": [
           "equator"
-        ]
+        ],
+        "explanation": "The equator is the imaginary line that divides the Earth into a northern half and a southern half."
       }
     ],
     "Vocabulary": [
@@ -1465,7 +1615,8 @@
           "Angry",
           "Tired"
         ],
-        "answer": "Glad"
+        "answer": "Glad",
+        "explanation": "A synonym has almost the same meaning as another word — 'glad' means about the same as 'happy.'"
       },
       {
         "id": "g4-voc-02",
@@ -1477,7 +1628,8 @@
           "Small",
           "Tall"
         ],
-        "answer": "Small"
+        "answer": "Small",
+        "explanation": "An antonym is the opposite of a word — 'small' is the opposite of 'big.'"
       },
       {
         "id": "g4-voc-03",
@@ -1489,7 +1641,8 @@
           "Quiet",
           "Loud"
         ],
-        "answer": "Fast"
+        "answer": "Fast",
+        "explanation": "'Quick' and 'fast' both describe moving with a lot of speed."
       },
       {
         "id": "g4-voc-04",
@@ -1501,7 +1654,8 @@
           "Sleepy",
           "Bored"
         ],
-        "answer": "Clever"
+        "answer": "Clever",
+        "explanation": "'Clever' means about the same as 'smart' — both describe someone who thinks well."
       },
       {
         "id": "g4-voc-05",
@@ -1513,7 +1667,8 @@
           "Before",
           "Under"
         ],
-        "answer": "Again"
+        "answer": "Again",
+        "explanation": "The prefix 're-' usually means 'again,' so 'redo' means to do something again."
       },
       {
         "id": "g4-voc-06",
@@ -1525,7 +1680,8 @@
           "Sunny",
           "Dry"
         ],
-        "answer": "Cold"
+        "answer": "Cold",
+        "explanation": "'Cold' is the opposite of 'hot' on the temperature scale, making them antonyms."
       },
       {
         "id": "g4-voc-07",
@@ -1537,7 +1693,8 @@
           "Very large",
           "Very quiet"
         ],
-        "answer": "Very large"
+        "answer": "Very large",
+        "explanation": "'Gigantic' comes from the word 'giant,' so it describes something huge or very large."
       },
       {
         "id": "g4-voc-08",
@@ -1549,31 +1706,36 @@
           "Excited",
           "Calm"
         ],
-        "answer": "Scared"
+        "answer": "Scared",
+        "explanation": "'Scared' and 'afraid' both describe the feeling of fear."
       },
       {
         "id": "g4-voc-09",
         "type": "tf",
         "question": "\"Begin\" and \"start\" are synonyms.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Begin' and 'start' both mean to get something going, so they are synonyms."
       },
       {
         "id": "g4-voc-10",
         "type": "tf",
         "question": "\"Empty\" and \"full\" are antonyms.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Empty' means having nothing inside, while 'full' means completely filled — that makes them opposites, or antonyms."
       },
       {
         "id": "g4-voc-11",
         "type": "tf",
         "question": "The suffix \"-ful\" added to a word usually means \"full of,\" like in \"joyful.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "The suffix '-ful' means 'full of,' so 'joyful' means full of joy."
       },
       {
         "id": "g4-voc-12",
         "type": "tf",
         "question": "\"Quiet\" and \"loud\" mean the same thing.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Quiet' and 'loud' are actually opposites, not the same thing — they're antonyms."
       },
       {
         "id": "g4-voc-13",
@@ -1583,7 +1745,8 @@
           "glad",
           "joyful",
           "delighted"
-        ]
+        ],
+        "explanation": "Words like 'glad,' 'joyful,' and 'delighted' are all synonyms that describe being very happy."
       },
       {
         "id": "g4-voc-14",
@@ -1591,7 +1754,8 @@
         "question": "A word that means the opposite of \"up\" is ______.",
         "answer": [
           "down"
-        ]
+        ],
+        "explanation": "'Down' is the opposite of 'up,' making them antonyms."
       },
       {
         "id": "g4-voc-15",
@@ -1601,7 +1765,8 @@
           "watch",
           "observe",
           "examine"
-        ]
+        ],
+        "explanation": "Words like 'watch,' 'observe,' and 'examine' all mean to look at something closely."
       },
       {
         "id": "g4-voc-16",
@@ -1613,7 +1778,8 @@
           "Simple",
           "Fun"
         ],
-        "answer": "Hard"
+        "answer": "Hard",
+        "explanation": "'Hard' and 'difficult' both describe something that takes a lot of effort to do."
       },
       {
         "id": "g4-voc-17",
@@ -1625,7 +1791,8 @@
           "Easy",
           "Complex"
         ],
-        "answer": "Easy"
+        "answer": "Easy",
+        "explanation": "'Easy' is the opposite of 'difficult' — something simple that takes little effort."
       },
       {
         "id": "g4-voc-18",
@@ -1637,7 +1804,8 @@
           "Very quiet",
           "Very fast"
         ],
-        "answer": "Very large"
+        "answer": "Very large",
+        "explanation": "'Enormous' describes something extremely big, like a synonym for 'huge.'"
       },
       {
         "id": "g4-voc-19",
@@ -1649,7 +1817,8 @@
           "Tall",
           "Wide"
         ],
-        "answer": "Small"
+        "answer": "Small",
+        "explanation": "'Small' and 'tiny' both describe something little in size."
       },
       {
         "id": "g4-voc-20",
@@ -1661,7 +1830,8 @@
           "Open",
           "Create"
         ],
-        "answer": "End"
+        "answer": "End",
+        "explanation": "'End' is the opposite of 'begin' — one starts something and the other finishes it."
       },
       {
         "id": "g4-voc-21",
@@ -1673,7 +1843,8 @@
           "Very tired",
           "Very hungry"
         ],
-        "answer": "Very angry"
+        "answer": "Very angry",
+        "explanation": "'Furious' describes feeling extremely angry, much stronger than just 'upset.'"
       },
       {
         "id": "g4-voc-22",
@@ -1685,7 +1856,8 @@
           "Sing",
           "Sleep"
         ],
-        "answer": "Yell"
+        "answer": "Yell",
+        "explanation": "'Yell' and 'shout' both mean to speak very loudly."
       },
       {
         "id": "g4-voc-23",
@@ -1697,31 +1869,36 @@
           "Historic",
           "Antique"
         ],
-        "answer": "Modern"
+        "answer": "Modern",
+        "explanation": "'Modern' means new or current, which is the opposite of 'ancient,' meaning very old."
       },
       {
         "id": "g4-voc-24",
         "type": "tf",
         "question": "\"Enormous\" and \"tiny\" are antonyms.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Enormous' means huge and 'tiny' means very small — total opposites, so they are antonyms."
       },
       {
         "id": "g4-voc-25",
         "type": "tf",
         "question": "\"Furious\" and \"calm\" are synonyms.",
-        "answer": false
+        "answer": false,
+        "explanation": "'Furious' means very angry, while 'calm' means peaceful — they're actually opposites, not synonyms."
       },
       {
         "id": "g4-voc-26",
         "type": "tf",
         "question": "The prefix \"re-\" means \"again,\" like in \"rewrite.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "The prefix 're-' means 'again,' so 'rewrite' means to write something again."
       },
       {
         "id": "g4-voc-27",
         "type": "tf",
         "question": "\"Brave\" and \"courageous\" mean almost the same thing.",
-        "answer": true
+        "answer": true,
+        "explanation": "'Brave' and 'courageous' both describe someone who isn't afraid to face danger."
       },
       {
         "id": "g4-voc-28",
@@ -1730,7 +1907,8 @@
         "answer": [
           "exhausted",
           "tired"
-        ]
+        ],
+        "explanation": "'Exhausted' and 'tired' both describe feeling very worn out and needing rest."
       },
       {
         "id": "g4-voc-29",
@@ -1739,7 +1917,8 @@
         "answer": [
           "end",
           "finish"
-        ]
+        ],
+        "explanation": "'End' and 'finish' are both the opposite of 'begin.'"
       },
       {
         "id": "g4-voc-30",
@@ -1748,7 +1927,8 @@
         "answer": [
           "furious",
           "angry"
-        ]
+        ],
+        "explanation": "'Furious' and 'angry' both describe strong feelings of anger."
       }
     ],
     "Grammar & Spelling": [
@@ -1762,7 +1942,8 @@
           "Dog",
           "Quickly"
         ],
-        "answer": "Dog"
+        "answer": "Dog",
+        "explanation": "A noun names a person, place, thing, or idea — 'dog' is a thing (an animal), so it's a noun."
       },
       {
         "id": "g4-gram-02",
@@ -1774,7 +1955,8 @@
           "Blue",
           "Slow"
         ],
-        "answer": "Jump"
+        "answer": "Jump",
+        "explanation": "A verb shows an action — 'jump' is something you do, so it's a verb."
       },
       {
         "id": "g4-gram-03",
@@ -1786,7 +1968,8 @@
           "Sing",
           "Eat"
         ],
-        "answer": "Red"
+        "answer": "Red",
+        "explanation": "An adjective describes a noun — 'red' tells you what color something is."
       },
       {
         "id": "g4-gram-04",
@@ -1798,7 +1981,8 @@
           "what is your name?",
           "What is your name!"
         ],
-        "answer": "What is your name?"
+        "answer": "What is your name?",
+        "explanation": "Questions need a question mark at the end, and the first word must be capitalized: 'What is your name?'"
       },
       {
         "id": "g4-gram-05",
@@ -1810,7 +1994,8 @@
           "Doges",
           "Dogs'"
         ],
-        "answer": "Dogs"
+        "answer": "Dogs",
+        "explanation": "Most nouns become plural by simply adding 's,' so 'dog' becomes 'dogs.'"
       },
       {
         "id": "g4-gram-06",
@@ -1822,7 +2007,8 @@
           "Friend",
           "Frined"
         ],
-        "answer": "Friend"
+        "answer": "Friend",
+        "explanation": "Remember the classic rule 'i before e except after c' — 'friend' is spelled f-r-i-e-n-d."
       },
       {
         "id": "g4-gram-07",
@@ -1834,7 +2020,8 @@
           "Number",
           "Question mark"
         ],
-        "answer": "Capital letter"
+        "answer": "Capital letter",
+        "explanation": "Every sentence starts with a capital letter to show where a new sentence begins."
       },
       {
         "id": "g4-gram-08",
@@ -1846,31 +2033,36 @@
           "Question mark",
           "Exclamation point"
         ],
-        "answer": "Question mark"
+        "answer": "Question mark",
+        "explanation": "A question mark (?) goes at the end of a sentence that asks something."
       },
       {
         "id": "g4-gram-09",
         "type": "tf",
         "question": "A noun is a person, place, thing, or idea.",
-        "answer": true
+        "answer": true,
+        "explanation": "That's the exact definition of a noun — it names a person, place, thing, or idea."
       },
       {
         "id": "g4-gram-10",
         "type": "tf",
         "question": "All sentences should end with a comma.",
-        "answer": false
+        "answer": false,
+        "explanation": "Sentences should end with a period, question mark, or exclamation point — not a comma."
       },
       {
         "id": "g4-gram-11",
         "type": "tf",
         "question": "\"Cats\" is the plural form of \"cat.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "Adding 's' to 'cat' makes it plural: 'cats.'"
       },
       {
         "id": "g4-gram-12",
         "type": "tf",
         "question": "Verbs are words that show action.",
-        "answer": true
+        "answer": true,
+        "explanation": "Verbs are action words, like 'run,' 'jump,' or 'eat' — they show what someone or something does."
       },
       {
         "id": "g4-gram-13",
@@ -1878,7 +2070,8 @@
         "question": "The plural of \"box\" is ______.",
         "answer": [
           "boxes"
-        ]
+        ],
+        "explanation": "Words ending in 'x' usually add 'es' to make them plural, so 'box' becomes 'boxes.'"
       },
       {
         "id": "g4-gram-14",
@@ -1886,7 +2079,8 @@
         "question": "A word that describes a noun is called an ______.",
         "answer": [
           "adjective"
-        ]
+        ],
+        "explanation": "A word that describes a noun, like its color, size, or shape, is called an adjective."
       },
       {
         "id": "g4-gram-15",
@@ -1894,7 +2088,8 @@
         "question": "The correct spelling of the color that grass usually is is ______.",
         "answer": [
           "green"
-        ]
+        ],
+        "explanation": "Grass is usually green, spelled g-r-e-e-n."
       },
       {
         "id": "g4-gram-16",
@@ -1906,7 +2101,8 @@
           "Quickly",
           "Table"
         ],
-        "answer": "She"
+        "answer": "She",
+        "explanation": "A pronoun takes the place of a noun — 'she' can stand in for a girl's name."
       },
       {
         "id": "g4-gram-17",
@@ -1918,7 +2114,8 @@
           "Happy",
           "Dog"
         ],
-        "answer": "Quickly"
+        "answer": "Quickly",
+        "explanation": "Adverbs often end in '-ly' and describe how an action happens, like 'quickly.'"
       },
       {
         "id": "g4-gram-18",
@@ -1930,7 +2127,8 @@
           "My Dog Likes To Run In The Park.",
           "MY DOG LIKES TO RUN"
         ],
-        "answer": "My dog likes to run in the park."
+        "answer": "My dog likes to run in the park.",
+        "explanation": "Only the first word of a sentence (and any proper nouns) should be capitalized — the rest stays lowercase."
       },
       {
         "id": "g4-gram-19",
@@ -1942,7 +2140,8 @@
           "Childes",
           "Childrens"
         ],
-        "answer": "Children"
+        "answer": "Children",
+        "explanation": "'Child' has an irregular plural — it becomes 'children,' not 'childs.'"
       },
       {
         "id": "g4-gram-20",
@@ -1954,7 +2153,8 @@
           "Mice",
           "Mouse"
         ],
-        "answer": "Mice"
+        "answer": "Mice",
+        "explanation": "'Mouse' has an irregular plural — it becomes 'mice,' not 'mouses.'"
       },
       {
         "id": "g4-gram-21",
@@ -1966,7 +2166,8 @@
           "Beleve",
           "Belive"
         ],
-        "answer": "Believe"
+        "answer": "Believe",
+        "explanation": "Remember 'i before e except after c' — b-e-l-i-e-v-e."
       },
       {
         "id": "g4-gram-22",
@@ -1978,7 +2179,8 @@
           "Beutiful",
           "Beautifull"
         ],
-        "answer": "Beautiful"
+        "answer": "Beautiful",
+        "explanation": "Break it into parts: beau-ti-ful. It starts with 'beau,' just like the word 'beauty.'"
       },
       {
         "id": "g4-gram-23",
@@ -1990,31 +2192,36 @@
           "Exclamation point",
           "Question mark"
         ],
-        "answer": "Exclamation point"
+        "answer": "Exclamation point",
+        "explanation": "An exclamation point (!) shows strong feelings, like excitement or surprise."
       },
       {
         "id": "g4-gram-24",
         "type": "tf",
         "question": "A pronoun can take the place of a noun, like \"he\" or \"they.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "Pronouns like 'he,' 'she,' and 'they' replace nouns so we don't have to repeat names over and over."
       },
       {
         "id": "g4-gram-25",
         "type": "tf",
         "question": "An adverb often describes a verb and can end in \"-ly.\"",
-        "answer": true
+        "answer": true,
+        "explanation": "Many adverbs are made by adding '-ly' to an adjective, like 'quick' becomes 'quickly.'"
       },
       {
         "id": "g4-gram-26",
         "type": "tf",
         "question": "Every sentence needs both a subject and a verb to be complete.",
-        "answer": true
+        "answer": true,
+        "explanation": "Every complete sentence needs a subject (who or what) and a verb (the action) to make sense."
       },
       {
         "id": "g4-gram-27",
         "type": "tf",
         "question": "A contraction is formed by joining two words and removing letters, using an apostrophe.",
-        "answer": true
+        "answer": true,
+        "explanation": "A contraction, like 'don't,' joins two words together and uses an apostrophe to show where letters are missing."
       },
       {
         "id": "g4-gram-28",
@@ -2022,7 +2229,8 @@
         "question": "The plural of \"child\" is ______.",
         "answer": [
           "children"
-        ]
+        ],
+        "explanation": "'Child' has an irregular plural form — it becomes 'children,' not 'childs.'"
       },
       {
         "id": "g4-gram-29",
@@ -2030,7 +2238,8 @@
         "question": "A word that takes the place of a noun, like \"he\" or \"she,\" is called a ______.",
         "answer": [
           "pronoun"
-        ]
+        ],
+        "explanation": "A word that takes the place of a noun, like 'he' or 'she,' is called a pronoun."
       },
       {
         "id": "g4-gram-30",
@@ -2038,7 +2247,8 @@
         "question": "A word that describes a verb, often ending in \"-ly,\" is called an ______.",
         "answer": [
           "adverb"
-        ]
+        ],
+        "explanation": "A word that describes a verb, often ending in '-ly,' is called an adverb."
       }
     ],
     "Logic & Brain Teasers": [
@@ -2052,7 +2262,8 @@
           "11",
           "12"
         ],
-        "answer": "10"
+        "answer": "10",
+        "explanation": "Each number goes up by 2, so after 8 comes 10."
       },
       {
         "id": "g4-logic-02",
@@ -2064,7 +2275,8 @@
           "Bird",
           "Chair"
         ],
-        "answer": "Chair"
+        "answer": "Chair",
+        "explanation": "Dog, cat, and bird are all living animals, but a chair is not alive, so it doesn't belong."
       },
       {
         "id": "g4-logic-03",
@@ -2076,7 +2288,8 @@
           "Wednesday",
           "Friday"
         ],
-        "answer": "Tuesday"
+        "answer": "Tuesday",
+        "explanation": "The days of the week go in order: Monday, Tuesday, Wednesday... so Tuesday comes right after Monday."
       },
       {
         "id": "g4-logic-04",
@@ -2088,7 +2301,8 @@
           "Yellow",
           "Purple"
         ],
-        "answer": "Red"
+        "answer": "Red",
+        "explanation": "The pattern alternates red, blue, red, blue — since it just ended on blue, red comes next."
       },
       {
         "id": "g4-logic-05",
@@ -2100,7 +2314,8 @@
           "Circle",
           "Rectangle"
         ],
-        "answer": "Triangle"
+        "answer": "Triangle",
+        "explanation": "'Tri' means three, so a triangle is the shape with 3 sides."
       },
       {
         "id": "g4-logic-06",
@@ -2112,7 +2327,8 @@
           "6",
           "3"
         ],
-        "answer": "5"
+        "answer": "5",
+        "explanation": "Add the two groups together: 2 apples plus 3 more apples equals 5 apples."
       },
       {
         "id": "g4-logic-07",
@@ -2124,7 +2340,8 @@
           "A",
           "Z"
         ],
-        "answer": "E"
+        "answer": "E",
+        "explanation": "These are letters in alphabetical order, so E comes right after D."
       },
       {
         "id": "g4-logic-08",
@@ -2136,31 +2353,36 @@
           "27",
           "39"
         ],
-        "answer": "54"
+        "answer": "54",
+        "explanation": "Compare the tens digit of each number first — 54 has the highest tens digit, so it's the biggest."
       },
       {
         "id": "g4-logic-09",
         "type": "tf",
         "question": "A pattern is something that repeats in a predictable way.",
-        "answer": true
+        "answer": true,
+        "explanation": "A pattern follows a rule that keeps repeating, which lets you predict what comes next."
       },
       {
         "id": "g4-logic-10",
         "type": "tf",
         "question": "10 is bigger than 100.",
-        "answer": false
+        "answer": false,
+        "explanation": "100 is actually much bigger than 10 — it has three digits instead of two."
       },
       {
         "id": "g4-logic-11",
         "type": "tf",
         "question": "A week has 7 days.",
-        "answer": true
+        "answer": true,
+        "explanation": "A week always has exactly 7 days: Sunday through Saturday."
       },
       {
         "id": "g4-logic-12",
         "type": "tf",
         "question": "Sorting things by color, size, or shape is a way of organizing them.",
-        "answer": true
+        "answer": true,
+        "explanation": "Grouping things by a shared trait, like color, size, or shape, is exactly what sorting means."
       },
       {
         "id": "g4-logic-13",
@@ -2168,7 +2390,8 @@
         "question": "What do you call a shape with 4 equal sides?",
         "answer": [
           "square"
-        ]
+        ],
+        "explanation": "A square is a shape with four sides that are all the same length."
       },
       {
         "id": "g4-logic-14",
@@ -2177,7 +2400,8 @@
         "answer": [
           "10",
           "ten"
-        ]
+        ],
+        "explanation": "Counting up from 9: 9, 10, 11 — so the number that comes between them is 10."
       },
       {
         "id": "g4-logic-15",
@@ -2185,7 +2409,8 @@
         "question": "Going backward like Z, Y, X, what letter comes next?",
         "answer": [
           "w"
-        ]
+        ],
+        "explanation": "Going backward through the alphabet from X, the next letter is W."
       },
       {
         "id": "g4-logic-16",
@@ -2197,7 +2422,8 @@
           "25",
           "30"
         ],
-        "answer": "25"
+        "answer": "25",
+        "explanation": "Each number goes up by 5, so after 20 comes 25."
       },
       {
         "id": "g4-logic-17",
@@ -2209,7 +2435,8 @@
           "15",
           "16"
         ],
-        "answer": "15"
+        "answer": "15",
+        "explanation": "Each number goes up by 3, so after 12 comes 15."
       },
       {
         "id": "g4-logic-18",
@@ -2221,7 +2448,8 @@
           "Carrot",
           "Grape"
         ],
-        "answer": "Carrot"
+        "answer": "Carrot",
+        "explanation": "Apple, banana, and grape are all fruits, but a carrot is a vegetable, so it doesn't belong."
       },
       {
         "id": "g4-logic-19",
@@ -2233,7 +2461,8 @@
           "Triangle",
           "Red"
         ],
-        "answer": "Red"
+        "answer": "Red",
+        "explanation": "Circle, square, and triangle are all shapes, but 'red' is a color, not a shape, so it doesn't belong."
       },
       {
         "id": "g4-logic-20",
@@ -2245,7 +2474,8 @@
           "25",
           "36"
         ],
-        "answer": "25"
+        "answer": "25",
+        "explanation": "These are square numbers: 1x1, 2x2, 3x3, 4x4, and the next one is 5x5 = 25."
       },
       {
         "id": "g4-logic-21",
@@ -2257,7 +2487,8 @@
           "A robot",
           "A puppet"
         ],
-        "answer": "A glove"
+        "answer": "A glove",
+        "explanation": "A glove has a thumb and four finger spots but isn't alive — it's something you wear on your hand."
       },
       {
         "id": "g4-logic-22",
@@ -2269,7 +2500,8 @@
           "Sunday",
           "Thursday"
         ],
-        "answer": "Saturday"
+        "answer": "Saturday",
+        "explanation": "Counting forward from Wednesday: Thursday, Friday, Saturday — three days later is Saturday."
       },
       {
         "id": "g4-logic-23",
@@ -2281,31 +2513,36 @@
           "W",
           "T"
         ],
-        "answer": "V"
+        "answer": "V",
+        "explanation": "Going backward through the alphabet from W, the next letter is V."
       },
       {
         "id": "g4-logic-24",
         "type": "tf",
         "question": "A square is also a type of rectangle.",
-        "answer": true
+        "answer": true,
+        "explanation": "A square has 4 right angles and equal opposite sides, which fits the definition of a rectangle too."
       },
       {
         "id": "g4-logic-25",
         "type": "tf",
         "question": "In a pattern of odd numbers, every number can be divided evenly by 2.",
-        "answer": false
+        "answer": false,
+        "explanation": "Odd numbers can't be split evenly into two equal groups — that's exactly what makes them odd, not even."
       },
       {
         "id": "g4-logic-26",
         "type": "tf",
         "question": "If A is bigger than B, and B is bigger than C, then A is bigger than C.",
-        "answer": true
+        "answer": true,
+        "explanation": "If A is bigger than B, and B is bigger than C, then A must also be bigger than C — this kind of step-by-step reasoning always works."
       },
       {
         "id": "g4-logic-27",
         "type": "tf",
         "question": "Zero is an even number.",
-        "answer": true
+        "answer": true,
+        "explanation": "Zero is even because it can be divided evenly by 2 with nothing left over."
       },
       {
         "id": "g4-logic-28",
@@ -2313,7 +2550,8 @@
         "question": "What comes next in the pattern: 6, 12, 18, 24, ___?",
         "answer": [
           "30"
-        ]
+        ],
+        "explanation": "Each number goes up by 6, so after 24 comes 30."
       },
       {
         "id": "g4-logic-29",
@@ -2321,7 +2559,8 @@
         "question": "I am a shape with no sides and no corners. What am I?",
         "answer": [
           "circle"
-        ]
+        ],
+        "explanation": "A circle is a round shape with no straight sides and no corners."
       },
       {
         "id": "g4-logic-30",
@@ -2329,7 +2568,8 @@
         "question": "What number comes right before 50?",
         "answer": [
           "49"
-        ]
+        ],
+        "explanation": "Counting backward from 50 by one, the number right before it is 49."
       }
     ],
     "Catholic Religion": [
@@ -2343,7 +2583,8 @@
           "3",
           "4"
         ],
-        "answer": "3"
+        "answer": "3",
+        "explanation": "The Holy Trinity is one God who exists as three Persons: Father, Son, and Holy Spirit."
       },
       {
         "id": "g4-rel-02",
@@ -2355,7 +2596,8 @@
           "Adam, Eve, and Noah",
           "Peter, Paul, and John"
         ],
-        "answer": "Father, Son, and Holy Spirit"
+        "answer": "Father, Son, and Holy Spirit",
+        "explanation": "The three Persons of the Holy Trinity are the Father, the Son (Jesus), and the Holy Spirit."
       },
       {
         "id": "g4-rel-03",
@@ -2367,7 +2609,8 @@
           "Martha",
           "Anna"
         ],
-        "answer": "Mary"
+        "answer": "Mary",
+        "explanation": "Mary is honored as the Mother of Jesus, God's Son."
       },
       {
         "id": "g4-rel-04",
@@ -2379,7 +2622,8 @@
           "The Apostles' Creed",
           "Grace"
         ],
-        "answer": "The Our Father"
+        "answer": "The Our Father",
+        "explanation": "Jesus taught this prayer to his followers himself, which is why it's called the Our Father."
       },
       {
         "id": "g4-rel-05",
@@ -2391,7 +2635,8 @@
           "Confirmation",
           "Reconciliation"
         ],
-        "answer": "The Eucharist"
+        "answer": "The Eucharist",
+        "explanation": "At Mass, the bread and wine become the Body and Blood of Jesus — Catholics call this the Eucharist."
       },
       {
         "id": "g4-rel-06",
@@ -2403,7 +2648,8 @@
           "A priest",
           "A deacon"
         ],
-        "answer": "The Pope"
+        "answer": "The Pope",
+        "explanation": "The Pope is the leader of the entire worldwide Catholic Church."
       },
       {
         "id": "g4-rel-07",
@@ -2415,7 +2661,8 @@
           "Matrimony",
           "Holy Orders"
         ],
-        "answer": "Baptism"
+        "answer": "Baptism",
+        "explanation": "Baptism is usually the first sacrament a person receives — it welcomes them into the Church and washes away original sin."
       },
       {
         "id": "g4-rel-08",
@@ -2427,7 +2674,8 @@
           "7",
           "8"
         ],
-        "answer": "7"
+        "answer": "7",
+        "explanation": "The Catholic Church has 7 sacraments: Baptism, Confirmation, Eucharist, Reconciliation, Anointing of the Sick, Holy Orders, and Matrimony."
       },
       {
         "id": "g4-rel-09",
@@ -2439,7 +2687,8 @@
           "A hymnal",
           "A missal"
         ],
-        "answer": "The Bible"
+        "answer": "The Bible",
+        "explanation": "The Bible is the sacred book that contains God's word, made up of the Old and New Testaments."
       },
       {
         "id": "g4-rel-10",
@@ -2451,7 +2700,8 @@
           "Easter",
           "Ordinary Time"
         ],
-        "answer": "Advent"
+        "answer": "Advent",
+        "explanation": "Advent is the season before Christmas when Catholics prepare their hearts for Jesus's birth."
       },
       {
         "id": "g4-rel-11",
@@ -2463,7 +2713,8 @@
           "Christmas",
           "Pentecost"
         ],
-        "answer": "Lent"
+        "answer": "Lent",
+        "explanation": "Lent is the 40-day season of prayer, fasting, and giving before Easter."
       },
       {
         "id": "g4-rel-12",
@@ -2475,7 +2726,8 @@
           "Pentecost",
           "Ash Wednesday"
         ],
-        "answer": "Easter"
+        "answer": "Easter",
+        "explanation": "Easter celebrates the day Jesus rose from the dead, three days after he was crucified."
       },
       {
         "id": "g4-rel-13",
@@ -2487,7 +2739,8 @@
           "Pentecost",
           "Epiphany"
         ],
-        "answer": "Christmas"
+        "answer": "Christmas",
+        "explanation": "Christmas celebrates the day Jesus was born in Bethlehem."
       },
       {
         "id": "g4-rel-14",
@@ -2499,7 +2752,8 @@
           "The Sacraments",
           "The Gospels"
         ],
-        "answer": "The Ten Commandments"
+        "answer": "The Ten Commandments",
+        "explanation": "God gave Moses the Ten Commandments on Mount Sinai as rules for how to love God and others."
       },
       {
         "id": "g4-rel-15",
@@ -2511,7 +2765,8 @@
           "Abraham",
           "Jonah"
         ],
-        "answer": "Noah"
+        "answer": "Noah",
+        "explanation": "Noah built the ark to save his family and pairs of animals from the great flood, as told in Genesis."
       },
       {
         "id": "g4-rel-16",
@@ -2523,7 +2778,8 @@
           "David",
           "Joseph"
         ],
-        "answer": "Moses"
+        "answer": "Moses",
+        "explanation": "Moses led the Israelites out of slavery in Egypt, as told in the book of Exodus."
       },
       {
         "id": "g4-rel-17",
@@ -2535,7 +2791,8 @@
           "Solomon",
           "Samuel"
         ],
-        "answer": "David"
+        "answer": "David",
+        "explanation": "The young shepherd David defeated the giant Goliath with just a sling and a stone, trusting in God."
       },
       {
         "id": "g4-rel-18",
@@ -2547,7 +2804,8 @@
           "Peter",
           "Andrew"
         ],
-        "answer": "Joseph"
+        "answer": "Joseph",
+        "explanation": "Joseph was Mary's husband and served as Jesus's earthly, adoptive father."
       },
       {
         "id": "g4-rel-19",
@@ -2559,7 +2817,8 @@
           "12",
           "14"
         ],
-        "answer": "12"
+        "answer": "12",
+        "explanation": "Jesus chose 12 apostles to follow him closely and spread his teachings."
       },
       {
         "id": "g4-rel-20",
@@ -2571,7 +2830,8 @@
           "James",
           "Judas"
         ],
-        "answer": "Peter"
+        "answer": "Peter",
+        "explanation": "Jesus called Simon 'Peter,' meaning 'rock,' saying he would build his Church on him — Catholics consider Peter the first Pope."
       },
       {
         "id": "g4-rel-21",
@@ -2583,7 +2843,8 @@
           "The Glory Be",
           "The Apostles' Creed"
         ],
-        "answer": "The Hail Mary"
+        "answer": "The Hail Mary",
+        "explanation": "This prayer honoring Mary begins with the words 'Hail Mary, full of grace.'"
       },
       {
         "id": "g4-rel-22",
@@ -2595,7 +2856,8 @@
           "Confirmation",
           "Anointing of the Sick"
         ],
-        "answer": "Reconciliation"
+        "answer": "Reconciliation",
+        "explanation": "Reconciliation (also called Confession) is the sacrament where a person's sins are forgiven through a priest."
       },
       {
         "id": "g4-rel-23",
@@ -2607,31 +2869,36 @@
           "A wave",
           "A handshake"
         ],
-        "answer": "The Sign of the Cross"
+        "answer": "The Sign of the Cross",
+        "explanation": "Catholics touch their forehead, chest, and shoulders while naming the Father, Son, and Holy Spirit — this gesture is the Sign of the Cross."
       },
       {
         "id": "g4-rel-24",
         "type": "tf",
         "question": "Catholics believe there is only one God.",
-        "answer": true
+        "answer": true,
+        "explanation": "Catholics believe in one God, who exists as three Persons in the Holy Trinity."
       },
       {
         "id": "g4-rel-25",
         "type": "tf",
         "question": "Jesus rose from the dead on Easter Sunday.",
-        "answer": true
+        "answer": true,
+        "explanation": "Jesus rose from the dead on Easter Sunday, which Catholics celebrate as the most important holy day of the year."
       },
       {
         "id": "g4-rel-26",
         "type": "tf",
         "question": "The Pope lives in Vatican City.",
-        "answer": true
+        "answer": true,
+        "explanation": "Vatican City, a tiny city-state inside Rome, is where the Pope lives and leads the Church."
       },
       {
         "id": "g4-rel-27",
         "type": "tf",
         "question": "Lent lasts for forty days.",
-        "answer": true
+        "answer": true,
+        "explanation": "Lent lasts 40 days, recalling the 40 days Jesus spent fasting and praying in the desert."
       },
       {
         "id": "g4-rel-28",
@@ -2639,7 +2906,8 @@
         "question": "The Mother of Jesus is named ______.",
         "answer": [
           "mary"
-        ]
+        ],
+        "explanation": "The Mother of Jesus is named Mary."
       },
       {
         "id": "g4-rel-29",
@@ -2647,7 +2915,8 @@
         "question": "The leader of the whole Catholic Church is called the ______.",
         "answer": [
           "pope"
-        ]
+        ],
+        "explanation": "The leader of the whole Catholic Church is called the Pope."
       },
       {
         "id": "g4-rel-30",
@@ -2655,7 +2924,8 @@
         "question": "The season of preparing for Christmas is called ______.",
         "answer": [
           "advent"
-        ]
+        ],
+        "explanation": "The season of preparing for Christmas is called Advent."
       }
     ],
     "Spelling": [
@@ -2663,181 +2933,211 @@
         "id": "g4-spell-01",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "friend"
+        "word": "friend",
+        "explanation": "Remember: 'fri-END' — a friend is with you until the end! Watch out for the tricky 'ie' in the middle."
       },
       {
         "id": "g4-spell-02",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "believe"
+        "word": "believe",
+        "explanation": "Remember 'i before e except after c': b-e-l-i-e-v-e. You'll never believe a lie about this rule!"
       },
       {
         "id": "g4-spell-03",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "beautiful"
+        "word": "beautiful",
+        "explanation": "Break it into three parts to say it: beau-ti-ful. It starts with 'beau,' just like the word 'beauty.'"
       },
       {
         "id": "g4-spell-04",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "different"
+        "word": "different",
+        "explanation": "Say it in parts: dif-fer-ent. Notice the double 'f,' just like in the word 'differ.'"
       },
       {
         "id": "g4-spell-05",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "important"
+        "word": "important",
+        "explanation": "Break it into syllables: im-por-tant. It ends in '-tant,' not '-tent.'"
       },
       {
         "id": "g4-spell-06",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "favorite"
+        "word": "favorite",
+        "explanation": "Spot the word 'favor' hiding at the start: FAVOR-ite. There's only one 'r.'"
       },
       {
         "id": "g4-spell-07",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "because"
+        "word": "because",
+        "explanation": "Try this trick: 'Big Elephants Can Always Understand Small Elephants' — the first letters spell b-e-c-a-u-s-e."
       },
       {
         "id": "g4-spell-08",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "people"
+        "word": "people",
+        "explanation": "Remember it's p-e-o-p-l-e — say the tricky middle part slowly: 'p-EO-ple.'"
       },
       {
         "id": "g4-spell-09",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "thought"
+        "word": "thought",
+        "explanation": "It has a silent 'gh': th-OUGHT, the same tricky pattern found in 'bought' and 'brought.'"
       },
       {
         "id": "g4-spell-10",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "through"
+        "word": "through",
+        "explanation": "This word shares the same silent 'ough' pattern as 'thought': t-h-r-o-u-g-h."
       },
       {
         "id": "g4-spell-11",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "enough"
+        "word": "enough",
+        "explanation": "Here the letters 'ough' make an 'uff' sound: e-n-o-u-g-h, just like in 'tough' and 'rough.'"
       },
       {
         "id": "g4-spell-12",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "remember"
+        "word": "remember",
+        "explanation": "Break it into parts: re-MEMBER, like remembering you're a member of a club."
       },
       {
         "id": "g4-spell-13",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "sentence"
+        "word": "sentence",
+        "explanation": "Break it into syllables: sen-tence. Notice it ends in '-tence,' not '-tense.'"
       },
       {
         "id": "g4-spell-14",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "science"
+        "word": "science",
+        "explanation": "Remember the silent 'c' after s: s-c-i-e-n-c-e, spelled the same way as the 'sci' in 'scissors.'"
       },
       {
         "id": "g4-spell-15",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "library"
+        "word": "library",
+        "explanation": "Say all three syllables clearly to remember them: li-brar-y — don't drop the middle 'r' and 'a.'"
       },
       {
         "id": "g4-spell-16",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "wonderful"
+        "word": "wonderful",
+        "explanation": "Break it into two parts: WONDER + FUL. It means full of wonder!"
       },
       {
         "id": "g4-spell-17",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "birthday"
+        "word": "birthday",
+        "explanation": "It's just two small words stuck together: BIRTH + DAY = birthday."
       },
       {
         "id": "g4-spell-18",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "together"
+        "word": "together",
+        "explanation": "Break it into parts: to-GETH-er. Spot the word 'get' hiding in the middle."
       },
       {
         "id": "g4-spell-19",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "picture"
+        "word": "picture",
+        "explanation": "Remember the 'ct' in the middle: pic-TURE. You take a picture with a quick click!"
       },
       {
         "id": "g4-spell-20",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "answer"
+        "word": "answer",
+        "explanation": "This word has a silent 'w': an-SWER, just like the silent 'w' in 'sword.'"
       },
       {
         "id": "g4-spell-21",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "sudden"
+        "word": "sudden",
+        "explanation": "Double the 'd' in the middle: sud-DEN — something sudden happens fast!"
       },
       {
         "id": "g4-spell-22",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "special"
+        "word": "special",
+        "explanation": "Break it into parts: spe-cial. It ends in '-cial,' the same ending as 'social.'"
       },
       {
         "id": "g4-spell-23",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "traveled"
+        "word": "traveled",
+        "explanation": "It's just 'travel' plus 'ed': TRAVEL + ED = traveled, with only one 'l.'"
       },
       {
         "id": "g4-spell-24",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "weather"
+        "word": "weather",
+        "explanation": "Don't mix it up with 'whether' — spot the word 'EAT' hiding inside: w-EAT-her."
       },
       {
         "id": "g4-spell-25",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "neighbor"
+        "word": "neighbor",
+        "explanation": "Remember 'ei' after the n, and the silent 'gh': n-EIGH-bor, just like a horse's neigh!"
       },
       {
         "id": "g4-spell-26",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "mountain"
+        "word": "mountain",
+        "explanation": "Break it into parts: moun-tain. The ending 'tain' sounds just like the word 'tin.'"
       },
       {
         "id": "g4-spell-27",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "daughter"
+        "word": "daughter",
+        "explanation": "It has a silent 'gh' in the middle: daugh-ter, the same pattern as in 'caught' and 'naughty.'"
       },
       {
         "id": "g4-spell-28",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "hundred"
+        "word": "hundred",
+        "explanation": "Remember the 'd' before the last syllable: hun-DRED, not 'hunderd.'"
       },
       {
         "id": "g4-spell-29",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "minute"
+        "word": "minute",
+        "explanation": "Think of it as a 'mini' unit of time hiding inside: min-UTE."
       },
       {
         "id": "g4-spell-30",
         "type": "spell",
         "question": "Spell the word you hear.",
-        "word": "September"
+        "word": "September",
+        "explanation": "It's a proper noun for a month, so always capitalize it: September. Remember 'Sept' relates to seven, since it used to be the 7th month long ago."
       }
     ]
   }

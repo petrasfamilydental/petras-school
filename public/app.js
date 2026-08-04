@@ -35,7 +35,9 @@ const state = {
   testId: null,
   questions: [],
   currentIndex: 0,
-  answers: {}
+  currentAnswer: undefined,
+  phase: 'answering', // 'answering' | 'feedback'
+  feedback: null
 };
 
 function showView(name) {
@@ -43,6 +45,7 @@ function showView(name) {
   views[name].hidden = false;
   homeBtn.hidden = name === 'profiles' || name === 'leaderboard';
   window.speechSynthesis && window.speechSynthesis.cancel();
+  window.scrollTo(0, 0);
 }
 
 async function api(path, options) {
@@ -66,17 +69,18 @@ async function loadProfiles() {
   students.forEach((s) => {
     const card = document.createElement('div');
     card.className = 'profileCard';
-
-    const avatar = document.createElement('div');
-    avatar.className = 'avatar';
     if (AVATAR_IMAGES[s.id]) {
-      const img = document.createElement('img');
-      img.src = AVATAR_IMAGES[s.id];
-      img.alt = s.name;
-      avatar.appendChild(img);
+      card.style.backgroundImage = `url("${AVATAR_IMAGES[s.id]}")`;
     } else {
-      avatar.textContent = DEFAULT_AVATAR_EMOJI;
+      card.classList.add('noPhoto');
+      const emoji = document.createElement('div');
+      emoji.className = 'avatarEmoji';
+      emoji.textContent = DEFAULT_AVATAR_EMOJI;
+      card.appendChild(emoji);
     }
+
+    const infoPanel = document.createElement('div');
+    infoPanel.className = 'infoPanel';
 
     const name = document.createElement('h3');
     name.textContent = s.name;
@@ -93,7 +97,8 @@ async function loadProfiles() {
     level.className = 'levelText';
     level.textContent = `Level ${levelForXp(s.xp)}`;
 
-    card.append(avatar, name, grade, xp, level);
+    infoPanel.append(name, grade, xp, level);
+    card.appendChild(infoPanel);
     card.addEventListener('click', () => selectStudent(s));
     list.appendChild(card);
   });
@@ -121,9 +126,15 @@ async function startTest() {
   state.testId = data.testId;
   state.questions = data.questions;
   state.currentIndex = 0;
-  state.answers = {};
+  state.currentAnswer = undefined;
+  state.phase = 'answering';
+  state.feedback = null;
   showView('quiz');
   renderQuestion();
+}
+
+function updateSubmitButton() {
+  document.getElementById('nextBtn').disabled = state.currentAnswer === undefined;
 }
 
 function renderQuestion() {
@@ -145,83 +156,117 @@ function renderQuestion() {
   questionText.textContent = q.question;
   card.appendChild(questionText);
 
+  const locked = state.phase === 'feedback';
   const nextBtn = document.getElementById('nextBtn');
-  nextBtn.textContent = state.currentIndex === total - 1 ? 'Finish' : 'Next';
-  nextBtn.disabled = state.answers[q.id] === undefined;
 
-  if (q.type === 'mc') {
+  if (q.type === 'mc' || q.type === 'tf') {
+    const options = q.type === 'mc' ? q.options.map((o) => [o, o]) : [['True', true], ['False', false]];
     const grid = document.createElement('div');
     grid.className = 'optionGrid';
-    q.options.forEach((opt) => {
-      const btn = document.createElement('button');
-      btn.className = 'optionBtn';
-      btn.textContent = opt;
-      if (state.answers[q.id] === opt) btn.classList.add('selected');
-      btn.addEventListener('click', () => {
-        state.answers[q.id] = opt;
-        renderQuestion();
-      });
-      grid.appendChild(btn);
-    });
-    card.appendChild(grid);
-  } else if (q.type === 'tf') {
-    const grid = document.createElement('div');
-    grid.className = 'optionGrid';
-    [['True', true], ['False', false]].forEach(([label, val]) => {
+    options.forEach(([label, val]) => {
       const btn = document.createElement('button');
       btn.className = 'optionBtn';
       btn.textContent = label;
-      if (state.answers[q.id] === val) btn.classList.add('selected');
-      btn.addEventListener('click', () => {
-        state.answers[q.id] = val;
-        renderQuestion();
-      });
+      if (state.currentAnswer === val) btn.classList.add('selected');
+      if (locked) {
+        btn.disabled = true;
+        if (val === state.feedback.correctAnswer) btn.classList.add('correctChoice');
+        else if (val === state.currentAnswer) btn.classList.add('wrongChoice');
+      } else {
+        btn.addEventListener('click', () => {
+          state.currentAnswer = val;
+          renderQuestion();
+        });
+      }
       grid.appendChild(btn);
     });
     card.appendChild(grid);
-  } else if (q.type === 'fill') {
-    const input = document.createElement('input');
-    input.className = 'fillInput';
-    input.type = 'text';
-    input.placeholder = 'Type your answer...';
-    input.value = state.answers[q.id] || '';
-    input.addEventListener('input', () => {
-      const val = input.value.trim();
-      if (val) state.answers[q.id] = input.value;
-      else delete state.answers[q.id];
-      document.getElementById('nextBtn').disabled = state.answers[q.id] === undefined;
-    });
-    card.appendChild(input);
-  } else if (q.type === 'spell') {
-    const speakBtn = document.createElement('button');
-    speakBtn.className = 'speakBtn';
-    speakBtn.type = 'button';
-    speakBtn.textContent = '🔊 Hear the word again';
-    speakBtn.addEventListener('click', () => speak(q.word));
-    card.appendChild(speakBtn);
+  } else if (q.type === 'fill' || q.type === 'spell') {
+    if (q.type === 'spell') {
+      const speakBtn = document.createElement('button');
+      speakBtn.className = 'speakBtn';
+      speakBtn.type = 'button';
+      speakBtn.textContent = '🔊 Hear the word again';
+      speakBtn.disabled = locked;
+      speakBtn.addEventListener('click', () => speak(q.word));
+      card.appendChild(speakBtn);
+    }
 
     const input = document.createElement('input');
     input.className = 'fillInput';
     input.type = 'text';
-    input.placeholder = 'Type the word you heard...';
-    input.autocomplete = 'off';
-    input.spellcheck = false;
-    input.value = state.answers[q.id] || '';
-    input.addEventListener('input', () => {
-      const val = input.value.trim();
-      if (val) state.answers[q.id] = input.value;
-      else delete state.answers[q.id];
-      document.getElementById('nextBtn').disabled = state.answers[q.id] === undefined;
-    });
+    input.placeholder = q.type === 'spell' ? 'Type the word you heard...' : 'Type your answer...';
+    if (q.type === 'spell') {
+      input.autocomplete = 'off';
+      input.spellcheck = false;
+    }
+    input.value = state.currentAnswer || '';
+    input.disabled = locked;
+    if (!locked) {
+      input.addEventListener('input', () => {
+        const val = input.value.trim();
+        state.currentAnswer = val ? input.value : undefined;
+        updateSubmitButton();
+      });
+    }
     card.appendChild(input);
 
-    speak(q.word);
+    if (q.type === 'spell' && !locked) speak(q.word);
+  }
+
+  if (locked) {
+    const resultIcon = document.createElement('div');
+    resultIcon.className = 'resultIcon ' + (state.feedback.correct ? 'correct' : 'incorrect');
+    resultIcon.textContent = state.feedback.correct ? '✅' : '❌';
+    card.appendChild(resultIcon);
+
+    if (!state.feedback.correct) {
+      const correctLine = document.createElement('div');
+      correctLine.className = 'correctAnswerLine';
+      const correctText = typeof state.feedback.correctAnswer === 'boolean'
+        ? (state.feedback.correctAnswer ? 'True' : 'False')
+        : state.feedback.correctAnswer;
+      correctLine.textContent = `Correct answer: ${correctText}`;
+      card.appendChild(correctLine);
+    }
+
+    if (state.feedback.explanation) {
+      const explanation = document.createElement('div');
+      explanation.className = 'explanationBox';
+      explanation.textContent = state.feedback.explanation;
+      card.appendChild(explanation);
+    }
+
+    nextBtn.textContent = state.currentIndex === total - 1 ? 'See Results' : 'Next Question';
+    nextBtn.disabled = false;
+  } else {
+    nextBtn.textContent = 'Submit Answer';
+    updateSubmitButton();
   }
 }
 
+async function submitAnswer() {
+  const q = state.questions[state.currentIndex];
+  const data = await api('/api/test/answer', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ testId: state.testId, questionId: q.id, answer: state.currentAnswer })
+  });
+  state.feedback = data;
+  state.phase = 'feedback';
+  renderQuestion();
+}
+
 document.getElementById('nextBtn').addEventListener('click', async () => {
+  if (state.phase === 'answering') {
+    await submitAnswer();
+    return;
+  }
   if (state.currentIndex < state.questions.length - 1) {
     state.currentIndex += 1;
+    state.currentAnswer = undefined;
+    state.phase = 'answering';
+    state.feedback = null;
     renderQuestion();
   } else {
     await finishTest();
@@ -233,7 +278,7 @@ async function finishTest() {
   const data = await api('/api/test/submit', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ testId: state.testId, answers: state.answers })
+    body: JSON.stringify({ testId: state.testId })
   });
   state.xp = data.totalXp;
   renderResults(data);
@@ -267,53 +312,87 @@ function renderResults(data) {
 
   const review = document.getElementById('resultsReview');
   review.innerHTML = '';
-  data.review.forEach((r) => {
+  data.log.forEach((entry) => {
     const item = document.createElement('div');
-    item.className = 'reviewItem' + (r.correct ? '' : ' wrong');
-
-    const q = document.createElement('div');
-    q.className = 'q';
-    q.textContent = `${r.correct ? '✅' : '❌'} ${SUBJECT_ICONS[r.subject] || ''} ${r.question}`;
-
-    const yourAnswerText = r.yourAnswer === undefined ? '(no answer)' : String(r.yourAnswer);
-    const a = document.createElement('div');
-    a.className = 'a';
-    a.textContent = r.correct
-      ? `Your answer: ${yourAnswerText}`
-      : `Your answer: ${yourAnswerText} — Correct answer: ${r.correctAnswer}`;
-
-    item.append(q, a);
+    item.className = 'reviewItem' + (entry.correct ? '' : ' wrong');
+    item.textContent = `Question #${entry.index} - ${SUBJECT_ICONS[entry.subject] || ''} ${entry.subject} - ${entry.correct ? 'Correct' : 'Incorrect'}`;
     review.appendChild(item);
   });
 
   showView('results');
 }
 
+const LEADERBOARD_CATEGORIES = [
+  { key: 'testsCompleted', label: 'Tests Completed', format: (v) => String(v) },
+  { key: 'questionsCorrect', label: 'Questions Right', format: (v) => String(v) },
+  { key: 'percentCorrect', label: '% Right', format: (v) => `${v}%` },
+  { key: 'xp', label: 'Total XP', format: (v) => `${v} XP` }
+];
+
+function rankWithMedals(list, key) {
+  const sorted = list.slice().sort((a, b) => b[key] - a[key]);
+  if (sorted.length === 0) return sorted;
+  const maxVal = sorted[0][key];
+  const silverEntry = sorted.find((s) => s[key] < maxVal);
+  const silverVal = silverEntry ? silverEntry[key] : null;
+  return sorted.map((s) => ({
+    ...s,
+    medal: s[key] === maxVal ? '🥇' : (silverVal !== null && s[key] === silverVal ? '🥈' : '')
+  }));
+}
+
 async function loadLeaderboard() {
   const stats = await api('/api/leaderboard');
-  const body = document.getElementById('leaderboardBody');
-  body.innerHTML = '';
-  stats.forEach((s) => {
-    const row = document.createElement('tr');
+  const grid = document.getElementById('leaderboardGrid');
+  grid.innerHTML = '';
 
-    const nameCell = document.createElement('td');
-    nameCell.textContent = s.name;
+  LEADERBOARD_CATEGORIES.forEach(({ key, label, format }) => {
+    const ranked = rankWithMedals(stats, key);
 
-    const testsCell = document.createElement('td');
-    testsCell.textContent = s.testsCompleted;
+    const block = document.createElement('div');
+    block.className = 'leaderboardBlock';
 
-    const correctCell = document.createElement('td');
-    correctCell.textContent = `${s.questionsCorrect} / ${s.questionsTotal}`;
+    const heading = document.createElement('h3');
+    heading.textContent = label;
+    block.appendChild(heading);
 
-    const percentCell = document.createElement('td');
-    percentCell.textContent = `${s.percentCorrect}%`;
+    const table = document.createElement('table');
+    table.className = 'leaderboardTable';
 
-    const xpCell = document.createElement('td');
-    xpCell.textContent = `${s.xp} XP`;
+    const thead = document.createElement('thead');
+    const headRow = document.createElement('tr');
+    const studentTh = document.createElement('th');
+    studentTh.textContent = 'Student';
+    const valueTh = document.createElement('th');
+    valueTh.textContent = label;
+    headRow.append(studentTh, valueTh);
+    thead.appendChild(headRow);
+    table.appendChild(thead);
 
-    row.append(nameCell, testsCell, correctCell, percentCell, xpCell);
-    body.appendChild(row);
+    const tbody = document.createElement('tbody');
+    ranked.forEach((s) => {
+      const row = document.createElement('tr');
+
+      const nameCell = document.createElement('td');
+      if (s.medal) {
+        const medal = document.createElement('span');
+        medal.className = 'medal';
+        medal.textContent = s.medal;
+        nameCell.appendChild(medal);
+      }
+      nameCell.appendChild(document.createTextNode(s.name));
+
+      const valueCell = document.createElement('td');
+      valueCell.textContent = format(s[key]);
+
+      row.append(nameCell, valueCell);
+      tbody.appendChild(row);
+    });
+    table.appendChild(tbody);
+    block.appendChild(table);
+    grid.appendChild(block);
   });
+
   showView('leaderboard');
 }
 
