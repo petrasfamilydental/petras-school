@@ -3,7 +3,7 @@
 <!-- BEGIN:petras-hub-protocol -->
 ## Shared rules for every AI tool (Claude, Codex, Gemini)
 
-Dennis works on this repo from several PCs with Claude, Codex and Gemini. `STATUS.md` is how one tool hands off to the next, and it feeds the cross-project list in `petrasfamilydental/petras-hub` (`MASTER.md`). Don't edit the hub from here.
+Dennis works on this repo from several PCs with Claude, Codex and Gemini. `STATUS.md` is how one tool hands off to the next, and it feeds the cross-project list in `petrasfamilydental/Petras-Coding` (`MASTER.md`). Don't edit the hub from here.
 
 1. **Start:** run `git pull`, then read `STATUS.md` before changing anything.
 2. **Finish:** before your last commit, update `STATUS.md` and include it in that same commit. Never push a commit that only changes `STATUS.md`: services deployed from this repo redeploy on every push.
